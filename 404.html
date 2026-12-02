@@ -1,4 +1,4 @@
-<!DOCTYPE HTML>
+﻿<!DOCTYPE HTML>
 <!--
 	Massively by HTML5 UP · 404 页
 -->
@@ -32,6 +32,17 @@
 		<script src="/assets/js/breakpoints.min.js"></script>
 		<script src="/assets/js/util.js"></script>
 		<script src="/assets/js/main.js"></script>
+
+		<!-- 防止白屏：DOM 就绪立即显示，最迟 1.2 秒兜底 -->
+		<script>
+		(function () {
+			var b = document.body;
+			function show() { if (b) b.classList.remove('is-preload'); }
+			if (document.readyState !== 'loading') { show(); }
+			else { document.addEventListener('DOMContentLoaded', show); }
+			setTimeout(show, 1200);
+		})();
+		</script>
 
 	</body>
 </html>

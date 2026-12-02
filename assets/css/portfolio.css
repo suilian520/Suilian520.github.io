@@ -1,0 +1,427 @@
+/* ==========================================================
+   Portfolio 补充样式 · 配合 Massively (main.css) 使用
+   注意：#main 是白底，因此正文用深色，只有 #intro 才是深色
+   ========================================================== */
+
+:root {
+	--pf-accent: #18bfef;
+	--pf-accent-deep: #0b7f9e;   /* 白底上可读的强调色 */
+	--pf-ink: #212931;
+	--pf-body: #3d454e;
+	--pf-muted: #6c757d;
+	--pf-line: rgba(33, 41, 49, 0.12);
+	--pf-card: #f6f8f9;
+	--pf-warn: #b98a00;
+}
+
+/* ---------- 区块 ---------- */
+#main > .pf-section {
+	padding: 4.5rem 3rem;
+	border-top: solid 1px var(--pf-line);
+}
+
+#main > .pf-section:first-child { border-top: 0; }
+
+.pf-kicker {
+	display: inline-block;
+	font-size: 0.72rem;
+	letter-spacing: 0.18em;
+	text-transform: uppercase;
+	color: var(--pf-accent-deep);
+	margin-bottom: 0.9rem;
+	font-weight: 700;
+}
+
+.pf-h2 {
+	font-size: 1.9rem;
+	line-height: 1.25;
+	margin: 0 0 1rem 0;
+	letter-spacing: -0.01em;
+	color: var(--pf-ink);
+}
+
+.pf-lead {
+	color: var(--pf-muted);
+	font-size: 1.02rem;
+	max-width: 46rem;
+	margin: 0 0 2.4rem 0;
+	line-height: 1.8;
+}
+
+/* ---------- 能力格 ---------- */
+.pf-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+	gap: 1rem;
+}
+
+.pf-card {
+	background: var(--pf-card);
+	border: solid 1px var(--pf-line);
+	border-radius: 6px;
+	padding: 1.4rem 1.35rem;
+	transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.pf-card:hover {
+	border-color: rgba(24, 191, 239, 0.55);
+	transform: translateY(-2px);
+}
+
+.pf-card h3 {
+	font-size: 1.02rem;
+	margin: 0 0 0.55rem 0;
+	color: var(--pf-ink);
+}
+
+.pf-card p {
+	font-size: 0.9rem;
+	line-height: 1.65;
+	color: var(--pf-body);
+	margin: 0;
+}
+
+.pf-card .pf-proof {
+	display: block;
+	margin-top: 0.85rem;
+	padding-top: 0.75rem;
+	border-top: dashed 1px var(--pf-line);
+	font-size: 0.82rem;
+	color: var(--pf-muted);
+}
+
+/* ---------- 项目大卡 ---------- */
+.pf-project {
+	display: grid;
+	grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+	border: solid 1px var(--pf-line);
+	border-radius: 6px;
+	overflow: hidden;
+	background: #fff;
+	margin-bottom: 1.15rem;
+	transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pf-project:hover {
+	border-color: rgba(24, 191, 239, 0.55);
+	box-shadow: 0 6px 24px rgba(33, 41, 49, 0.07);
+}
+
+.pf-project .pf-thumb {
+	position: relative;
+	min-height: 13rem;
+	background: #eef1f3 center / cover no-repeat;
+}
+
+.pf-project .pf-thumb img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	display: block;
+}
+
+.pf-project .pf-body { padding: 1.5rem 1.6rem; }
+
+.pf-project h3 {
+	font-size: 1.22rem;
+	margin: 0 0 0.35rem 0;
+	color: var(--pf-ink);
+}
+
+.pf-project h3 a { color: var(--pf-ink); border-bottom: 0; }
+
+.pf-project h3 a:hover { color: var(--pf-accent-deep); }
+
+.pf-role {
+	font-size: 0.76rem;
+	letter-spacing: 0.06em;
+	color: var(--pf-accent-deep);
+	font-weight: 700;
+	margin-bottom: 0.8rem;
+	display: block;
+}
+
+.pf-project p {
+	color: var(--pf-body);
+	font-size: 0.93rem;
+	line-height: 1.7;
+	margin: 0 0 1rem 0;
+}
+
+.pf-tags {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.4rem;
+	margin-bottom: 1.1rem;
+}
+
+.pf-tags span {
+	font-size: 0.72rem;
+	padding: 0.22rem 0.55rem;
+	border: solid 1px var(--pf-line);
+	border-radius: 3px;
+	color: var(--pf-muted);
+	background: #fbfcfd;
+}
+
+.pf-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.6rem;
+}
+
+/* ---------- 按钮 ---------- */
+.pf-btn {
+	display: inline-block;
+	font-size: 0.78rem;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	padding: 0.62rem 1.1rem;
+	border: solid 1px rgba(33, 41, 49, 0.3);
+	border-radius: 4px;
+	color: var(--pf-ink);
+	border-bottom-width: 1px;
+	transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.pf-btn:hover {
+	background: var(--pf-ink);
+	border-color: var(--pf-ink);
+	color: #fff;
+}
+
+.pf-btn--solid {
+	background: var(--pf-ink);
+	border-color: var(--pf-ink);
+	color: #fff;
+	font-weight: 600;
+}
+
+.pf-btn--solid:hover {
+	background: var(--pf-accent-deep);
+	border-color: var(--pf-accent-deep);
+	color: #fff;
+}
+
+/* ---------- 表格 ---------- */
+.pf-table {
+	width: 100%;
+	border-collapse: collapse;
+	font-size: 0.9rem;
+	margin: 1.2rem 0;
+}
+
+.pf-table th,
+.pf-table td {
+	text-align: left;
+	padding: 0.8rem 0.75rem;
+	border-bottom: solid 1px var(--pf-line);
+	vertical-align: top;
+}
+
+.pf-table th {
+	font-size: 0.72rem;
+	letter-spacing: 0.14em;
+	text-transform: uppercase;
+	color: var(--pf-muted);
+	font-weight: 600;
+}
+
+.pf-table td { color: var(--pf-body); }
+
+.pf-table td:first-child {
+	color: var(--pf-ink);
+	font-weight: 600;
+	white-space: nowrap;
+}
+
+.pf-table a { color: var(--pf-accent-deep); border-bottom: solid 1px rgba(11, 127, 158, 0.35); }
+
+/* ---------- 案例页章节 ---------- */
+.pf-step {
+	border-top: solid 1px var(--pf-line);
+	padding: 3rem 0 0.5rem 0;
+	margin-top: 3rem;
+}
+
+.pf-step:first-of-type { border-top: 0; margin-top: 0; padding-top: 0; }
+
+.pf-step-no {
+	display: inline-block;
+	font-family: ui-monospace, "SFMono-Regular", Consolas, monospace;
+	font-size: 0.78rem;
+	color: var(--pf-accent-deep);
+	letter-spacing: 0.1em;
+	margin-bottom: 0.6rem;
+	font-weight: 700;
+}
+
+.pf-step h2 {
+	font-size: 1.45rem;
+	margin: 0 0 1rem 0;
+	color: var(--pf-ink);
+}
+
+.pf-step h3 {
+	font-size: 1rem;
+	margin: 1.8rem 0 0.6rem 0;
+	color: var(--pf-ink);
+}
+
+.pf-step p {
+	color: var(--pf-body);
+	font-size: 0.97rem;
+	line-height: 1.85;
+	margin: 0 0 1rem 0;
+}
+
+.pf-step ul,
+.pf-step ol {
+	color: var(--pf-body);
+	font-size: 0.95rem;
+	line-height: 1.85;
+	padding-left: 1.35rem;
+	margin: 0 0 1rem 0;
+}
+
+.pf-step li { margin-bottom: 0.35rem; }
+
+/* ---------- 引用 / 提示 ---------- */
+.pf-quote {
+	border-left: solid 3px var(--pf-accent);
+	background: #f2fbfe;
+	padding: 1rem 1.25rem;
+	margin: 1.2rem 0;
+	font-size: 0.95rem;
+	color: var(--pf-body);
+	line-height: 1.8;
+}
+
+.pf-note {
+	border: dashed 1px rgba(185, 138, 0, 0.5);
+	background: #fffbea;
+	padding: 1rem 1.25rem;
+	margin: 1.2rem 0;
+	font-size: 0.9rem;
+	color: #5b5128;
+	line-height: 1.75;
+	border-radius: 4px;
+}
+
+.pf-note strong { color: var(--pf-warn); }
+
+/* ---------- 图片 ---------- */
+.pf-figure { margin: 1.6rem 0; }
+
+.pf-figure img {
+	width: 100%;
+	height: auto;
+	display: block;
+	border-radius: 5px;
+	border: solid 1px var(--pf-line);
+}
+
+.pf-figure figcaption {
+	font-size: 0.8rem;
+	color: var(--pf-muted);
+	margin-top: 0.6rem;
+	line-height: 1.6;
+}
+
+/* ---------- 数据条 ---------- */
+.pf-stats {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr));
+	gap: 1px;
+	background: var(--pf-line);
+	border: solid 1px var(--pf-line);
+	border-radius: 6px;
+	overflow: hidden;
+	margin: 1.6rem 0;
+}
+
+.pf-stats div {
+	background: #f6f8f9;
+	padding: 1.1rem 1rem;
+}
+
+.pf-stats strong {
+	display: block;
+	font-size: 1.3rem;
+	color: var(--pf-ink);
+	line-height: 1.2;
+}
+
+.pf-stats span {
+	font-size: 0.76rem;
+	color: var(--pf-muted);
+	letter-spacing: 0.04em;
+}
+
+/* ---------- 问题-解决 ---------- */
+.pf-issue {
+	border: solid 1px var(--pf-line);
+	border-left: solid 3px var(--pf-warn);
+	border-radius: 4px;
+	padding: 1.15rem 1.3rem;
+	margin-bottom: 1rem;
+	background: #fbfcfd;
+}
+
+.pf-issue h4 {
+	font-size: 0.95rem;
+	margin: 0 0 0.7rem 0;
+	color: var(--pf-ink);
+}
+
+.pf-issue dl {
+	margin: 0;
+	font-size: 0.9rem;
+	line-height: 1.75;
+}
+
+.pf-issue dt {
+	color: var(--pf-accent-deep);
+	font-size: 0.72rem;
+	letter-spacing: 0.1em;
+	text-transform: uppercase;
+	margin-top: 0.6rem;
+	font-weight: 700;
+}
+
+.pf-issue dt:first-child { margin-top: 0; }
+
+.pf-issue dd {
+	margin: 0.15rem 0 0 0;
+	color: var(--pf-body);
+}
+
+/* ---------- 上下页 ---------- */
+.pf-pager {
+	display: flex;
+	justify-content: space-between;
+	gap: 1rem;
+	border-top: solid 1px var(--pf-line);
+	padding: 2rem 0 0 0;
+	margin-top: 3rem;
+	font-size: 0.85rem;
+}
+
+.pf-pager a { color: var(--pf-accent-deep); }
+
+/* ---------- 响应式 ---------- */
+@media screen and (max-width: 736px) {
+
+	#main > .pf-section { padding: 3rem 1.5rem; }
+
+	.pf-project { grid-template-columns: 1fr; }
+
+	.pf-project .pf-thumb { min-height: 11rem; }
+
+	.pf-h2 { font-size: 1.5rem; }
+
+	.pf-table { font-size: 0.84rem; }
+
+	.pf-table th:nth-child(3),
+	.pf-table td:nth-child(3) { display: none; }
+}

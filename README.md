@@ -1,33 +1,64 @@
 # suilian520.github.io
 
-个人主页，基于 [HTML5 UP · Massively](https://html5up.net/massively) 模板改造（CCA 3.0 授权）。
+游戏设计与制作作品集。基于 [HTML5 UP · Massively](https://html5up.net/massively) 改造（CCA 3.0 授权）。
 
 🔗 **线上站点：<https://suilian520.github.io/>**
 
-## 展示内容
+## 结构：双入口
 
-| 类型 | 作品 | 入口 |
-|---|---|---|
-| 🎮 游戏 | 我的鱼会打人 / Fish Slap Defense —— 16-bit 像素风抛物线海防射击 | [itch.io](https://suilian520.itch.io/my-fish-can-fight) · [源码](https://github.com/suilian520/my-fish-can-fight) |
-| 🎬 视频 | 和·绫·实我·互动 —— AI 图生视频互动短片 + 提示词包 | [仓库](https://github.com/suilian520/aya) |
+同一批内容，两套浏览方式：
 
-## 目录结构
+- **按项目看**：每个游戏从创意到成品的完整过程（问题 → 判断 → 做法 → 踩坑 → 结果 → 复盘）
+- **按能力看**：首页「能力索引」直接跳到某个项目的某个章节
+
+## 页面
 
 ```
 .
-├── index.html          主页
-├── 404.html            自定义 404
-├── favicon.svg         站点图标（像素鱼）
+├── index.html                        首页（定位 / 我能做什么 / 四个项目 / 能力索引 / 方法 / 关于）
+├── 404.html                          自定义 404
+├── favicon.svg                       站点图标
+├── projects/
+│   ├── fish-slap-defense.html        01 · 已上线（内容完整：像素管线 + 5 个真实 bug）
+│   ├── chuanwaishan.html             02 · 已上线（内容完整：平台限制折中 + 29 结局收敛）
+│   ├── imposter-hero.html            03 · 开发中（结构就绪，待填）
+│   └── yandere-3d.html               04 · 制作中（结构就绪，待填）
 ├── assets/
-│   ├── css/            样式（含 FontAwesome）
-│   ├── js/             jQuery + 模板脚本
-│   └── webfonts/       图标字体
+│   ├── css/main.css                  模板样式
+│   ├── css/portfolio.css             作品集补充样式（白底配色，勿改回深色）
+│   ├── js/                           模板脚本
+│   └── webfonts/
 └── images/
-    ├── game-shot-1v1.png    游戏截图 · 双人
-    ├── game-shot-solo.png   游戏截图 · 单人
-    ├── aya-cover.jpg        视频封面
-    └── bg.jpg 等            模板背景图
+    ├── game-shot-1v1.png             游戏截图 · 双人
+    ├── game-shot-solo.png            游戏截图 · 单人
+    ├── cover-chuanwai.svg            川外山上封面
+    ├── cover-imposter.svg            魔王假装勇者封面
+    ├── cover-3d.svg                  3D 角色封面
+    └── bg.jpg 等                     模板背景
 ```
+
+## 案例页的固定结构
+
+每一页都按同一顺序，方便招聘方横向对照：
+
+| 章节 | 回答的问题 |
+|---|---|
+| 00 项目概述 | 这是什么，我负责哪一段 |
+| 01 创意来源 | 我看到了什么问题 |
+| 02 目标与方案 | 想给什么体验，为什么选这条路线，放弃了什么 |
+| 03 设计与制作 | 具体怎么做的 |
+| 04 问题与解决 | 现象 → 原因 → 尝试 → 结论 |
+| 05 测试与迭代 | 哪里不理想，怎么改的 |
+| 06 成果 | 可验证的交付物 |
+| 07 复盘 | 重做会改什么，边界在哪 |
+| 附 贡献表 | 个人原创 / AI 辅助 / 外部资源 / 个人处理 |
+
+## 修改指引
+
+- **填内容**：打开 `projects/*.html`，搜索 `【待填】` 逐个替换
+- **换图**：覆盖 `images/` 下同名文件，不用改 HTML
+- **加新项目**：复制 `projects/imposter-hero.html`，改文件名与内容，再在 `index.html` 加一张 `.pf-project` 卡片和「能力索引」里的对应行
+- **改配色**：`assets/css/portfolio.css` 顶部 `:root` 里的变量
 
 ## 本地预览
 
@@ -36,12 +67,24 @@ python -m http.server 8000
 # 打开 http://127.0.0.1:8000/
 ```
 
-## 修改指引
+## 注意
 
-- **换作品图**：覆盖 `images/` 下同名文件即可，不用改 HTML
-- **改文案**：直接编辑 `index.html` 中对应 `<article>` 块
-- **加新作品**：复制一个 `<article>` 块，改标题、图片、链接
+- `#main` 是**白底**，正文必须用深色。`portfolio.css` 已按白底配色，改成白字会看不见。
+- 所有 HTML 保存为 **UTF-8 with BOM + CRLF**，否则 Windows 记事本可能显示空白。
+- 页脚保留 HTML5 UP 署名（CCA 3.0 要求）。
 
-## 授权
+## 内容来源
 
-站点模板部分遵循 [CCA 3.0](https://html5up.net/license)，页脚保留 HTML5 UP 署名。
+案例页的事实来自项目开发记录，不是事后补写：
+
+- **我的鱼会打人**：40 余轮像素化改造记录（渲染管线、描边膨胀 bug、55 色 LUT、后处理 0.896 ms/帧），
+  以及钩子覆盖范围的探针实测（出屏帧 23.9% → 0.0%，钓获 34.9 → 55.3–58.1）
+- **川外山上**：造世界编辑器的平台限制清单（无场景加载 API、凸包碰撞、物理层、按钮生命周期）
+  与工程快照（715 节点 / 27 runtimeScripts / 77 模型 / 4 UI / 8 区域 / 29 结局）
+- **定位与岗位方向**：参考过一份针对本简历的第三方诊断，三条方向已写进首页
+
+## 三条求职方向（首页已写）
+
+1. 小游戏策划 —— 玩法与数值
+2. 互动叙事策划 —— 轻喜剧 / 校园日常 / 多分支事件
+3. AIGC 内容管线 —— 工作流搭建、批量稳定产出、参数调优

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="g3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1d3b52"/>
+      <stop offset="0.55" stop-color="#20404a"/>
+      <stop offset="1" stop-color="#161c22"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#g3)"/>
+  <!-- 山形 -->
+  <path d="M0 360 L150 250 L250 315 L380 205 L520 320 L650 245 L800 340 L800 500 L0 500 Z" fill="#12242e" opacity="0.85"/>
+  <g stroke="#6fd6a8" stroke-width="2" opacity="0.22" fill="none">
+    <rect x="40" y="40" width="720" height="420"/>
+  </g>
+  <text x="400" y="200" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="58" font-weight="700" fill="#ffffff" letter-spacing="3">川外山上</text>
+  <text x="400" y="258" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="26" fill="#6fd6a8" letter-spacing="5">校 园 生 活 模 拟</text>
+  <text x="400" y="352" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="17" fill="rgba(255,255,255,0.5)" letter-spacing="3">715 NODES · 8 AREAS · 29 ENDINGS</text>
+</svg>

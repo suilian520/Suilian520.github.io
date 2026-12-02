@@ -1,0 +1,235 @@
+﻿<!DOCTYPE HTML>
+<!--
+	项目案例 · 川外山上（抖音「造世界」校园生活模拟）
+	Massively by HTML5 UP
+-->
+<html>
+	<head>
+		<title>川外山上 · 项目案例 | suilian520</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<meta name="description" content="川外山上项目案例：在抖音造世界编辑器的硬性限制下做系统与内容设计——四区重合替代场景加载、八区域 715 节点、29 个结局的叙事结构。" />
+		<meta name="theme-color" content="#212931" />
+		<link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+		<link rel="stylesheet" href="../assets/css/main.css" />
+		<link rel="stylesheet" href="../assets/css/portfolio.css" />
+		<noscript><link rel="stylesheet" href="../assets/css/noscript.css" /></noscript>
+	</head>
+	<body class="is-preload">
+
+		<div id="wrapper" class="fade-in">
+
+			<header id="header">
+				<a href="../index.html" class="logo">suilian520</a>
+			</header>
+
+			<nav id="nav">
+				<ul class="links">
+					<li><a href="../index.html">首页</a></li>
+					<li><a href="fish-slap-defense.html">鱼会打人</a></li>
+					<li class="active"><a href="chuanwaishan.html">川外山上</a></li>
+					<li><a href="imposter-hero.html">冒牌勇者：游戏不讲武德</a></li>
+					<li><a href="yandere-3d.html">3D 角色</a></li>
+				</ul>
+				<ul class="icons">
+					<li><a href="https://github.com/suilian520" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
+				</ul>
+			</nav>
+
+			<div id="main">
+
+				<section class="pf-section">
+
+					<span class="pf-kicker">项目案例 02 · 已上线（抖音）</span>
+					<h1 class="pf-h2" style="font-size:2.3rem;">川外山上<br />校园生活模拟</h1>
+					<p class="pf-lead">在抖音「造世界编辑器」里做的一款校园生活模拟：真实校园地标 + 校内梗，5 天 × 3 格的时间结构，29 个结局，叙事与迷你游戏 8:2。</p>
+
+					<div class="pf-stats">
+						<div><strong>715</strong><span>场景节点</span></div>
+						<div><strong>77</strong><span>模型目录</span></div>
+						<div><strong>8</strong><span>可玩区域</span></div>
+						<div><strong>29</strong><span>结局</span></div>
+						<div><strong>16</strong><span>运行期 Lua 脚本</span></div>
+					</div>
+
+					<!-- 00 -->
+					<div class="pf-step" id="overview">
+						<span class="pf-step-no">00 / 项目概述</span>
+						<h2>这是什么，我负责什么</h2>
+						<p>玩家在重庆川外校园里度过 5 天，每天 3 个时间格，用有限的行动次数换取不同的人物关系和结局。设计重心是<b>叙事</b>（8）而不是小游戏（2）——小游戏只是节奏调节器，不是主体。</p>
+						<p><strong>我的角色：内容与系统设计，以及场景搭建。</strong>时间结构、事件与结局的依赖关系、八个区域的布局与动线、Lua 侧交互脚本、平台限制下的技术折中，都由我完成。</p>
+						<div class="pf-quote">
+							这个项目最值钱的不是「做了 29 个结局」，而是<strong>在一个没有场景加载接口的编辑器里，硬是把八个区域串成了一条能走通的动线</strong>。
+						</div>
+					</div>
+
+					<!-- 01 -->
+					<div class="pf-step" id="origin">
+						<span class="pf-step-no">01 / 创意来源与问题发现</span>
+						<h2>校园模拟类游戏普遍缺「具体」</h2>
+						<p>大多数校园题材做的是一所"虚构的学校"：教室、操场、小卖部，全是通用符号。玩过之后记不住任何地方。</p>
+						<p>我判断真正有传播力的是<b>具体到不合理的细节</b>——哪栋楼的电梯总坏、哪个点位的公交播报、哪个摊位的阿姨认得你。所以整个项目的第一原则是：<b>地标和梗必须是真的</b>，荒诞感从真实里长出来。</p>
+						<p>问题在于：这种"具体"会带来巨大的内容量。所以第二个问题紧接着出现——<b>怎么用有限的时间格装下这么多具体？</b></p>
+					</div>
+
+					<!-- 02 -->
+					<div class="pf-step" id="goal">
+						<span class="pf-step-no">02 / 设计目标与方案选择</span>
+						<h2>5 天 × 3 格，是我主动加的镣铐</h2>
+						<p><strong>目标体验：</strong>每天只有三个格子，玩家必须放弃一些人和事。遗憾感来自"我没时间去"，而不是"系统不让我去"。</p>
+						<table class="pf-table">
+							<thead><tr><th>方案</th><th>为什么放弃 / 采用</th></tr></thead>
+							<tbody>
+								<tr><td>自由探索 + flag 制</td><td>玩家会乱撞，事件互相冲突、状态难收敛，29 个结局会变成 29 个 bug</td></tr>
+								<tr><td>线性剧情章节</td><td>没有选择重量，校园题材的核心乐趣被抹掉</td></tr>
+								<tr><td><strong>紧凑分区 + 时间格约束</strong></td><td><strong>采用。</strong>每个时间格只能在一个区域行动，地图分区明确，事件触发条件可穷举，结局可达性可算</td></tr>
+							</tbody>
+						</table>
+						<p>代价是玩家自由度被压窄；收益是<b>每一个结局都真的能走到</b>，而且内容量可控。这是拿自由度换可交付性。</p>
+					</div>
+
+					<!-- 03 -->
+					<div class="pf-step" id="systems">
+						<span class="pf-step-no">03 / 系统与内容设计</span>
+						<h2>事件、状态、结局怎么连起来</h2>
+
+						<h3>八个区域与动线</h3>
+						<p>宿舍、宿舍楼下、操场、字母广场、食堂门口、食堂内部、快递驿站、游泳馆。每个区域承担固定的叙事功能：<b>宿舍是关系推进，广场是偶遇，食堂是日常，操场是事件触发点</b>。</p>
+
+						<h3>事件的三段结构</h3>
+						<ol>
+							<li><b>入口条件：</b>时间格 + 所在区域 + 前置状态（是否认识某人、是否带某物）</li>
+							<li><b>玩家选择：</b>至少两个方向，且代价不同（花掉时间格 / 得罪某人 / 放弃另一条线）</li>
+							<li><b>状态写入：</b>关系值、道具、已解锁事件标记</li>
+						</ol>
+
+						<h3>结局的收敛方式</h3>
+						<p>29 个结局不做成一棵分叉树，而是<b>用状态组合判定</b>：少数几条主线状态 + 若干关系标记 + 关键事件是否触发，最后落到具体结局。这样内容量是乘法而不是指数。</p>
+						<div class="pf-note">
+							<strong>待补：</strong>这里放一张真实的状态机 / 事件依赖图（区域 × 时间格 × 事件）。比任何文字描述都更能证明"这是能交给引擎实现的策划案"。
+						</div>
+					</div>
+
+					<!-- 04 -->
+					<div class="pf-step" id="problems">
+						<span class="pf-step-no">04 / 遇到的问题与解决</span>
+						<h2>平台不给你这个功能，你就换个做法</h2>
+						<p>造世界编辑器是可视化节点式工具，自由度远低于通用引擎。下面四个限制，每一个都直接改变了设计方案。</p>
+
+						<div class="pf-issue">
+							<h4>① API 里没有「加载预制体 / 切换场景 / 卸载场景」</h4>
+							<dl>
+								<dt>问题</dt><dd>八个区域如果都摆进同一个场景，实例数爆炸、帧率崩；但平台不提供分场景加载。</dd>
+								<dt>结论</dt><dd>八个区域<b>在空间上重合并存</b>，用 <code>SetActive</code> 显隐来"假装切场景"。代价是所有区域必须同时存在于内存，因此每个区域的节点预算被严格限制——这也是为什么最终是 715 个节点，而不是三千个。</dd>
+							</dl>
+						</div>
+
+						<div class="pf-issue">
+							<h4>② 碰撞体只有参数，没有形状</h4>
+							<dl>
+								<dt>问题</dt><dd><code>physicsColliderData</code> 只给了参数，引擎按 mesh 自动生成凸包。结果宿舍台阶把人夹住，走不上去。</dd>
+								<dt>结论</dt><dd>不能用"精确碰撞"，只能用"覆盖式碰撞"：在台阶前额外铺一层 Ramp，用冗余几何去补贴引擎的凸包近似。</dd>
+							</dl>
+						</div>
+
+						<div class="pf-issue">
+							<h4>③ 物理层决定能不能站</h4>
+							<dl>
+								<dt>结论</dt><dd><code>Default(0)</code> 可站立，<code>Props(6)</code> 站不住但可以被踢。所以"看起来是地面"的东西必须显式设成 Default，否则玩家会掉下去。这条写进了搭建检查清单。</dd>
+							</dl>
+						</div>
+
+						<div class="pf-issue">
+							<h4>④ 按钮有生命周期，全局只有两个槽</h4>
+							<dl>
+								<dt>问题</dt><dd>交互按钮在 <code>OnFocus</code> 时创建，如果不在 <code>OnLostFocus</code> 里 <code>RemoveInteractorButton</code>，按钮会残留并叠在一起。另外屏幕右下只有 <code>CustomMain</code> / <code>CustomSub</code> 两个全局槽位。</dd>
+								<dt>结论</dt><dd>交互设计被迫收敛：同一时刻最多两个可交互选项。反而让"这一格我到底做什么"的抉择更清晰。</dd>
+							</dl>
+						</div>
+					</div>
+
+					<!-- 05 -->
+					<div class="pf-step" id="iterate">
+						<span class="pf-step-no">05 / 测试与迭代</span>
+						<h2>在编辑器里"跑一遍"比写文档重要</h2>
+						<ul>
+							<li><b>坐标系必须核对。</b> <code>+X = 东 = 玩家朝 +Z 时的右手边</code>，<code>−X = 西 = 左手边</code>。字母广场楼序、食堂摊车、三排布局都因为把 x 轴搞反返工过。之后每次摆完先对正负再谈美观。</li>
+							<li><b>相机写入一次即生效。</b> <code>SetPitch / SetDistance / SetOffset</code> 不需要每帧写；但 <code>GetYaw / GetPitch</code> 会异常返回 nil，所有取值必须 <code>tostring</code> 兜底。</li>
+							<li><b>改配置不算数。</b> 运行期读的是 <code>package/prefab.wprefabs</code> 这个 ZIP 里的 <code>SerializePcgData.json</code>，只改外层的 <code>prefab.json</code> 而不重新打包，改动不会生效。</li>
+						</ul>
+					</div>
+
+					<!-- 06 -->
+					<div class="pf-step" id="result">
+						<span class="pf-step-no">06 / 最终成果</span>
+						<h2>上线了，有真实数据</h2>
+						<ul>
+							<li><b>已上线抖音「造世界」，749 次浏览。</b>（如实标注：这是样本量，不是成绩。）</li>
+							<li><b>两次质量审核驳回，逐条修复后过审。</b>这个过程本身就是"把作品推到能交付"的证据。</li>
+							<li><b>完成度：</b>八个区域全部可进入，29 个结局可达，16 个运行期 Lua 脚本驱动交互。</li>
+							<li><b>明确缺口：</b>教学楼（关联 5 个结局）尚未建完，这是当前最大的内容缺口。</li>
+						</ul>
+						<div class="pf-note">
+							<strong>待补：</strong>区域实机截图 + 结局分布表。上线数据建议补一条更有说服力的指标（单局时长 / 完播率 / 评论反馈），而不是只写浏览量。
+						</div>
+					</div>
+
+					<!-- 07 -->
+					<div class="pf-step" id="retro">
+						<span class="pf-step-no">07 / 复盘与边界</span>
+						<h2>最大的教训是"先摸平台的边界"</h2>
+						<ul>
+							<li>如果一开始就确认"没有场景加载接口"，我的节点预算会从一开始就按八区共享来分配，不至于中途返工。</li>
+							<li>把"内容量"当成设计变量而不是执行问题：29 个结局不是靠堆，是靠状态组合收敛出来的。</li>
+							<li>指路牌这种实体方案在节点预算下不划算，后来改成常驻地图 UI，才把预算省出来给教学楼。</li>
+						</ul>
+						<p><b>边界：</b>这是一个策划与搭建并重的项目，不含引擎代码开发；所有逻辑通过编辑器节点与 Lua 脚本实现，不能直接迁移成 Unity 工程。这一点我不含糊。</p>
+					</div>
+
+					<!-- 贡献表 -->
+					<div class="pf-step" id="contribution">
+						<span class="pf-step-no">附 / 个人贡献与 AI 使用说明</span>
+						<h2>哪些是我做的</h2>
+						<table class="pf-table">
+							<thead><tr><th>环节</th><th>说明</th></tr></thead>
+							<tbody>
+								<tr><td>个人原创</td><td>时间结构（5 天 × 3 格）、事件入口条件与状态写入规则、29 个结局的收敛方式、八区域布局与动线、平台限制下的技术折中方案</td></tr>
+								<tr><td>AI 辅助</td><td>文案与事件文本的扩写、部分脚本片段的快速迭代；结构设计由本人完成</td></tr>
+								<tr><td>外部资源</td><td>平台内置模型与材质；场景由编辑器节点搭建</td></tr>
+								<tr><td>个人处理</td><td>节点预算控制、碰撞与可站立面修正、按钮生命周期处理、审核驳回项逐条修复</td></tr>
+							</tbody>
+						</table>
+					</div>
+
+					<div class="pf-pager">
+						<a href="fish-slap-defense.html">← 上一个：我的鱼会打人</a>
+						<a href="imposter-hero.html">下一个：魔王假装勇者 →</a>
+					</div>
+
+				</section>
+
+			</div>
+
+			<div id="copyright">
+				<ul><li>&copy; suilian520</li><li>Design: <a href="https://html5up.net">HTML5 UP</a></li></ul>
+			</div>
+
+		</div>
+
+		<script src="../assets/js/jquery.min.js"></script>
+		<script src="../assets/js/browser.min.js"></script>
+		<script src="../assets/js/breakpoints.min.js"></script>
+		<script src="../assets/js/util.js"></script>
+		<script src="../assets/js/main.js"></script>
+		<script>
+		(function () {
+			var b = document.body;
+			function show() { if (b) b.classList.remove('is-preload'); }
+			if (document.readyState !== 'loading') { show(); }
+			else { document.addEventListener('DOMContentLoaded', show); }
+			setTimeout(show, 1200);
+		})();
+		</script>
+
+	</body>
+</html>

@@ -1,0 +1,319 @@
+﻿<!DOCTYPE HTML>
+<!--
+	项目案例 · 我的鱼会打人（造世界版）
+	Massively by HTML5 UP
+-->
+<html>
+	<head>
+		<title>我的鱼会打人 · 造世界版 · 项目案例 | suilian520</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<meta name="description" content="《我的鱼会打人》造世界 3D 版项目案例：同一个命题在 3D 平台上的不同解法、鱼类 DPS 平衡诊断（65 倍误差修到 3.07 倍）、出怪曲线重做、以及 schema 版本断层下的项目救援。" />
+		<meta name="theme-color" content="#212931" />
+		<link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+		<link rel="stylesheet" href="../assets/css/main.css" />
+		<link rel="stylesheet" href="../assets/css/portfolio.css" />
+		<noscript><link rel="stylesheet" href="../assets/css/noscript.css" /></noscript>
+	</head>
+	<body class="is-preload">
+
+		<div id="wrapper" class="fade-in">
+
+			<header id="header">
+				<a href="../index.html" class="logo">suilian520</a>
+			</header>
+
+			<nav id="nav">
+				<ul class="links">
+					<li><a href="../index.html">首页</a></li>
+					<li><a href="fish-slap-defense.html">鱼会打人</a></li>
+					<li><a href="chuanwaishan.html">川外山上</a></li>
+					<li><a href="imposter-hero.html">冒牌勇者</a></li>
+					<li><a href="yandere-3d.html">3D 角色</a></li>
+				</ul>
+				<ul class="icons">
+					<li><a href="https://github.com/suilian520" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
+				</ul>
+			</nav>
+
+			<div id="main">
+
+				<section class="pf-section">
+
+					<span class="pf-kicker">项目案例 02 · 造世界 3D 版</span>
+					<h1 class="pf-h2" style="font-size:2.3rem;">我的鱼会打人<br />造世界版</h1>
+					<p class="pf-lead">同一个命题「弹药是鱼」，在 3D 平台上是另一种解法：不再是抛物线投掷，而是<b>把鱼做成有冷却、有储量、可切换的技能卡</b>。重点从手感变成了数值。</p>
+
+					<div class="pf-stats">
+						<div><strong>13,826</strong><span>场景节点</span></div>
+						<div><strong>12</strong><span>运行期 Lua 脚本</span></div>
+						<div><strong>6 + 1</strong><span>鱼技能 + 融合鱼</span></div>
+						<div><strong>65× → 3.07×</strong><span>平衡误差修正</span></div>
+						<div><strong>793 / 4000</strong><span>实例容量占用</span></div>
+					</div>
+
+					<div class="pf-note">
+						<strong>两版的关系：</strong>网页像素版是<b>动作向</b>——瞄准、抛物线、手感；
+						造世界版是<b>构建向</b>——抽鱼、攒技能、算 DPS、凑构筑。同名不同玩法，正好证明同一个核心理念可以有两种落点。
+					</div>
+
+					<!-- 00 -->
+					<div class="pf-step" id="overview">
+						<span class="pf-step-no">00 / 项目概述</span>
+						<h2>这是什么，我负责什么</h2>
+						<p>《我的鱼会打人》的 3D 塔防版本，跑在抖音「造世界编辑器」1.0.7 上（Unity + puerts + Lua）。玩家在沙滩地图上守钓池，从鱼篓里切换鱼、把鱼当技能砸出去，每 5 波来一次船长 Boss。</p>
+						<p><strong>我的角色：玩法与数值设计 + 全部系统实现。</strong>12 个 Lua 模块、6 种鱼技能与融合鱼、抽卡保底、8 个升级项、双关卡与出怪曲线、UI 与按钮布局，全部由我完成。场景节点 13,826 个，容量占用 793/4000。</p>
+						<div class="pf-quote">
+							这个项目最能说明问题的两件事：<strong>我把一条鱼的伤害写错了 65 倍，并且是靠一张 DPS 表发现的</strong>；
+							<strong>项目一度导不进去，最后靠 schema 迁移脚本救回来了</strong>。
+						</div>
+					</div>
+
+					<!-- 01 -->
+					<div class="pf-step" id="origin">
+						<span class="pf-step-no">01 / 创意来源与问题发现</span>
+						<h2>同一个命题，换平台就得换解法</h2>
+						<p>网页版的核心是「你捞上来的鱼就是弹药」——靠<b>抛物线投掷</b>把这个理念做成了手感。但搬到 3D 俯视角、鼠标点击移动的平台上，抛物线不成立了：玩家不再瞄准，而是在选目标。</p>
+						<p>所以我把它改成另一种表达：<strong>鱼是有冷却和储量的技能卡</strong>。这样一来，「弹药是鱼」从操作层移到了决策层——玩家不再问「我扔得准不准」，而是问「这一波我该用哪条鱼、什么时候切」。</p>
+						<div class="pf-quote">
+							钓鱼 → 鱼篓 → 切换 → 发射 → 击杀 → 抽新鱼 → 升级构筑。<br />
+							同一条资源链，从「考手感」变成了「考配装」。
+						</div>
+						<p>这也是我最想验证的一点：<b>一个玩法理念能不能在没有原平台操作条件的情况下，靠换一层抽象活下来。</b></p>
+					</div>
+
+					<!-- 02 -->
+					<div class="pf-step" id="goal">
+						<span class="pf-step-no">02 / 设计目标与方案选择</span>
+						<h2>手动施放，不是自动开火</h2>
+						<p>项目交接文档里写的是「自动锁定最近的敌人开火」。实际做出来的是<b>手动技能</b>——因为自动开火会让「切换哪条鱼」这件事失去意义：既然会自动打，玩家就只需要堆 DPS。</p>
+						<table class="pf-table">
+							<thead><tr><th>方案</th><th>为什么不选 / 选</th></tr></thead>
+							<tbody>
+								<tr><td>自动锁定 + 自动开火</td><td>变成纯数值挂机，鱼的差异化（范围 / 单体 / 持续）读不出来</td></tr>
+								<tr><td>手动瞄准 + 抛物线</td><td>3D 俯视角下操作成本过高，且和点击移动的操作模型打架</td></tr>
+								<tr><td><strong>双技能槽 + 手动发射</strong></td><td><strong>采用。</strong>「切换 / 发射」两个大按钮，一左一右；切换管决策，发射管节奏</td></tr>
+							</tbody>
+						</table>
+						<p>按钮布局参考了《元气骑士》的双摇杆思路：左手管选，右手管打。中间留出战场视野。</p>
+					</div>
+
+					<!-- 03 -->
+					<div class="pf-step" id="numbers">
+						<span class="pf-step-no">03 / 数值设计（本项目的核心）</span>
+						<h2>一张 DPS 表，抓出一条写错 65 倍的鱼</h2>
+
+						<h3>问题：单发伤害和每跳伤害不是同一个单位</h3>
+						<p>六条鱼的初始数值看起来还算合理：电鳗 700、鲨鱼 1900、河豚 240、沙丁 75。但把「一次施放到底打多少」算出来，差别就离谱了：</p>
+
+						<table class="pf-table">
+							<thead><tr><th>鱼</th><th>单次总伤害</th><th>一轮总伤</th><th>轮时长</th><th>DPS</th><th>相对强度</th></tr></thead>
+							<tbody>
+								<tr><td>滋滋电鳗</td><td>28000</td><td>84000</td><td>11.0 s</td><td><b>7636</b></td><td><b>×1.00</b></td></tr>
+								<tr><td>嗷呜鲨鱼</td><td>15200</td><td>30400</td><td>42.0 s</td><td>724</td><td>×0.09</td></tr>
+								<tr><td>嘭嘭河豚</td><td>1920</td><td>7680</td><td>12.0 s</td><td>640</td><td>×0.08</td></tr>
+								<tr><td>咻咻沙丁</td><td>225</td><td>2700</td><td>6.2 s</td><td>435</td><td>×0.06</td></tr>
+								<tr><td>嗖嗖飞鱼</td><td>450</td><td>2700</td><td>8.0 s</td><td>338</td><td>×0.04</td></tr>
+								<tr><td>咚咚木鱼</td><td>180</td><td>1080</td><td>9.2 s</td><td><b>117</b></td><td>×0.02</td></tr>
+							</tbody>
+						</table>
+
+						<p><b>最强 / 最弱 = 65 倍。五条鱼加起来还不到电鳗的三分之一。</b></p>
+
+						<h3>根因：单位错误，不是数值偏大</h3>
+						<p>电鳗是持续伤害——激光每 0.3 秒 tick 一次，共 5 次；而 <code>damage = 700</code> 是照着「单次 700」填的，实际乘了 5 倍 tick 和 8 倍目标数：</p>
+						<pre style="background:#f6f8f9;border:1px solid rgba(33,41,49,.12);border-radius:5px;padding:1rem;overflow-x:auto;font-size:.82rem;line-height:1.7;color:#3d454e;">沙丁  damage = 75   → 每发小鱼 75
+电鳗  damage = 700  → 每一跳 700  ×5 tick ×8 目标 = 28000</pre>
+						<p>两者根本不是同一个单位。所以修法不是「把 700 调小一点」，而是<b>先把单位统一，再重新定标</b>。</p>
+
+						<h3>修正</h3>
+						<table class="pf-table">
+							<thead><tr><th>鱼</th><th>改了什么</th><th>DPS</th><th>理由</th></tr></thead>
+							<tbody>
+								<tr><td>滋滋电鳗</td><td>damage 700 → <b>90</b><br />radius 12 → <b>10</b></td><td>7636 → <b>982</b>（÷7.8）</td><td>12 米能盖住整个战场，让「站位」失去意义；10 米仍然很大（主角身高约 1 米），但要求站近一点</td></tr>
+								<tr><td>咚咚木鱼</td><td>damage 180 → <b>400</b><br />charges 6 → <b>8</b><br />radius 7 → 8，cd 1.2 → 1.0</td><td>117 → <b>320</b>（×2.7）</td><td>它是唯一的辅助型鱼（附带回血 40），但「辅助」不等于「伤害可以低到不用」</td></tr>
+								<tr><td>其余四条</td><td>不动</td><td>338 ~ 724</td><td>已经落在目标区间内</td></tr>
+							</tbody>
+						</table>
+						<p><b>最强 / 最弱 = 982 / 320 = 3.07 倍</b>（原来 65 倍）。木鱼变成「单体最强、群体最弱」，和其他鱼区分开。</p>
+
+						<h3>出怪曲线：不能一直封顶</h3>
+						<p>原来的公式 <code>min(waveBaseCount + (wave-1)×waveCountStep, waveMaxCount)</code> 在第 5 波就封顶 8 只——要凑到 1500 击杀需要 189 波，约 2.5 小时。改成 <b>5 波一个周期</b>（对齐 <code>captainEveryWaves = 5</code>），按「起承转合」分配：</p>
+						<table class="pf-table">
+							<thead><tr><th>周期内</th><th>作用</th><th>出怪数</th></tr></thead>
+							<tbody>
+								<tr><td>第 1 波</td><td>起 · 建立节奏</td><td>20</td></tr>
+								<tr><td>第 2 波</td><td>承 · 加压</td><td>40</td></tr>
+								<tr><td>第 3 波</td><td>承 · 继续加压</td><td>60</td></tr>
+								<tr><td>第 4 波</td><td>转 · 精英登场</td><td>80</td></tr>
+								<tr><td>第 5 波</td><td>合 · Boss + 收尾</td><td>100</td></tr>
+								<tr><td><b>合计</b></td><td></td><td><b>300 / 周期</b></td></tr>
+							</tbody>
+						</table>
+						<p>6 周期 = 30 波 = 1800 只（落在目标 1500~2800 区间）；按实测 2 人带电鳗 ≈ 5700 DPS 估算，第 30 波单轮约 48 秒，节奏不塌。</p>
+					</div>
+
+					<!-- 04 -->
+					<div class="pf-step" id="systems">
+						<span class="pf-step-no">04 / 系统设计</span>
+						<h2>抽卡、升级、双关卡</h2>
+
+						<h3>抽鱼与保底</h3>
+						<p>鱼篓是 12 格。抽鱼有保底：<code>PITY_THRESHOLD = 10</code>（连续 10 次不出高品质就触发）、<code>PITY_FLOOR_PERCENT = 20</code>。没有保底的抽卡在塔防里会毁掉一整局，这不是概率问题，是体验问题。</p>
+
+						<h3>八个升级项</h3>
+						<p>还能再装 / 续杯 / 办加急 / 开个大的 / 一锅端 / 绷住了 / 趁热 / 退钱——名字是梗，但每一条都对应一个可测量的数值改动（容量、冷却、范围、伤害、续航），不是纯风味。</p>
+
+						<h3>双关卡</h3>
+						<table class="pf-table">
+							<thead><tr><th>关卡</th><th>血量倍率</th><th>Boss</th><th>精英</th><th>特殊</th></tr></thead>
+							<tbody>
+								<tr><td>第 1 关 · 经典</td><td>×1.0</td><td>船长（4000 血）</td><td>runner</td><td>—</td></tr>
+								<tr><td>第 2 关 · 蒸汽朋克</td><td>×1.5</td><td>发条船长（4000 血，移速 1.55）</td><td>发条铁甲</td><td>runner +2、armored +2，<b>禁用融合鱼</b></td></tr>
+							</tbody>
+						</table>
+						<p>轮次缩放：<code>roundHpScale = 1 + 0.15×(round−1)</code>、<code>roundGoldScale = 1 + 0.10×(round−1)</code>。第 7 轮后固定第 1 关，第 4~6 轮走第 2 关——先让玩家熟悉，再上强度。</p>
+
+						<h3>敌人与数值</h3>
+						<table class="pf-table">
+							<thead><tr><th>敌人</th><th>血量</th><th>移速</th><th>金币 / 经验</th><th>特性</th></tr></thead>
+							<tbody>
+								<tr><td>船长（Boss）</td><td>4000</td><td>1.35</td><td>400 / 120</td><td>每 5 波</td></tr>
+								<tr><td>胖子鱼人</td><td>1200</td><td>1.30</td><td>100 / 40</td><td>—</td></tr>
+								<tr><td>铁甲鱼人</td><td>650</td><td>2.40</td><td>55 / 21</td><td>护甲 0.35</td></tr>
+								<tr><td>咸鱼僵尸</td><td>240</td><td>2.40</td><td>25 / 12</td><td>—</td></tr>
+								<tr><td>水母 / 跑者</td><td>160 / 150</td><td>2.40</td><td>36 / 30</td><td>—</td></tr>
+								<tr><td>寄居蟹桶</td><td>40</td><td>2.40</td><td>0 / 0</td><td>纯干扰，不给资源</td></tr>
+							</tbody>
+						</table>
+					</div>
+
+					<!-- 05 -->
+					<div class="pf-step" id="problems">
+						<span class="pf-step-no">05 / 遇到的问题与解决</span>
+						<h2>三个真问题，一个比一个硬</h2>
+
+						<div class="pf-issue">
+							<h4>① 按钮缩放把「发射」推出了屏幕</h4>
+							<dl>
+								<dt>现象</dt><dd>技能槽改成「切换 / 发射」后，按钮偏大；调到 1.8 倍时右侧被屏幕裁掉，偏移参数再大一点，发射键整个移出可视区。</dd>
+								<dt>结论</dt><dd>退回 1.0 倍并重排锚点，两个按钮都留在安全区内。这条留了完整的截图时间线（1.0 → 1.8 → 出屏 → 回调 1.0），可以直接看出问题。教训是：<b>UI 缩放必须按安全区算，不能按设计稿百分比拍。</b></dd>
+							</dl>
+						</div>
+
+						<div class="pf-issue">
+							<h4>② 电鳗超模 65 倍（详见 03 章）</h4>
+							<dl>
+								<dt>现象</dt><dd>六条鱼里有一条伤害是其他的十几倍，其余五条加起来不到它三分之一。</dd>
+								<dt>原因</dt><dd>单发伤害与每跳伤害混用同一字段，持续伤害的鱼被乘了 tick 数和目标数。</dd>
+								<dt>结论</dt><dd>先统一单位、再重新定标：700 → 90、半径 12 → 10，DPS 从 7636 降到 982；同时把最弱的木鱼提到 320。最大最小比从 65 倍压到 3.07 倍。</dd>
+							</dl>
+						</div>
+
+						<div class="pf-issue">
+							<h4>③ 项目突然导不进去——schema 版本断层</h4>
+							<dl>
+								<dt>现象</dt><dd>打包好的 <code>.wprefab</code>（1.3 MB，13,826 节点，37 条脚本记录）导入编辑器时报错，无法打开。原始工程已经不在编辑器列表里。</dd>
+								<dt>排查</dt><dd>对比发现平台在两天之内把节点 schema 从 v1（29 个平铺字段）换成了 v2（按 <code>basic / physics / resource / editor / rendering / ui / effects / runtimeScriptBindings</code> 分组）。包是 v1 的，编辑器要 v2——<b>不是文件损坏，是格式代沟</b>。</dd>
+								<dt>解决</dt><dd>写了一个 v1→v2 迁移器：映射七组字段、丢掉 v1 独有字段、补上 v2 新增的 <code>playerAnimatorData</code>、把 <code>None</code> 值当作不存在（否则会写入 <code>null</code> 触发新的校验失败），JSON 从 14.7 MB 缩到 12.2 MB。再写一个「归档 → 工程目录」的解包器，把内联脚本落成 <code>scripts/*.lua</code> 并生成 <code>contentPath</code>。</dd>
+								<dt>验收</dt><dd>重新打包后与原包<b>逐字节一致</b>。这个「能原样打回去」的校验，是判断迁移有没有改坏内容的唯一硬标准。</dd>
+							</dl>
+						</div>
+
+						<div class="pf-issue">
+							<h4>④ 逐字节校验一开始是 False，差 103 KB</h4>
+							<dl>
+								<dt>现象</dt><dd>迁移后的包能打开，但重新打包一比对，差了 103,257 字节。语义上没问题，字节上不对。</dd>
+								<dt>原因</dt><dd>打包脚本读脚本文件时用了默认换行模式，把 CRLF 吞成了 LF——<code>runtime-host.lua</code> 原本 101,176 字符（3,417 个 CR），读进来变成 97,759。</dd>
+								<dt>结论</dt><dd>所有读写脚本改成 <code>newline=""</code>，保住原始换行。第二次比对：一致。这条让我记住——<b>「语义等价」不能代替「字节一致」</b>，尤其当交付物要回到别人手上时。</dd>
+							</dl>
+						</div>
+					</div>
+
+					<!-- 06 -->
+					<div class="pf-step" id="result">
+						<span class="pf-step-no">06 / 最终成果</span>
+						<h2>跑起来了，而且看得见演化</h2>
+
+						<figure class="pf-figure">
+							<img src="../images/fish3d-battle.jpg" alt="六鱼机制完成后的战斗画面" />
+							<figcaption>六种鱼机制完成：沙滩地图、漩涡钓池、敌人编队与顶部波次 HUD。</figcaption>
+						</figure>
+
+						<figure class="pf-figure">
+							<img src="../images/fish3d-combo.jpg" alt="COMBO 连击与精英怪提示" />
+							<figcaption>COMBO ×3、精英怪提示、双技能槽（切换 / 发射）与篓内储量（咻咻 11/12）。</figcaption>
+						</figure>
+
+						<figure class="pf-figure">
+							<img src="../images/fish3d-editor.jpg" alt="编辑器主场景视图" />
+							<figcaption>编辑器主场景：容量占用 793 / 4000，节点与预制体层级。</figcaption>
+						</figure>
+
+						<ul>
+							<li><b>系统完整度：</b>抽鱼保底、六鱼技能 + 融合鱼、八项升级、双关卡、五波一周期出怪、Boss 与精英，全部可运行。</li>
+							<li><b>工程体量：</b>13,826 节点 / 12 个 Lua 模块（约 7,000 行）/ 15 个 GLB 模型 / 4 个 UI 预制体。</li>
+							<li><b>可恢复：</b>项目包能从归档完整还原成可编辑工程，重新打包与原包逐字节一致。</li>
+							<li><b>未完成：</b>2 人合作模式的难度只做了数值推演，没有实机验证；融合鱼在蒸汽朋克关卡被禁用，还没做替代方案。</li>
+						</ul>
+					</div>
+
+					<!-- 07 -->
+					<div class="pf-step" id="retro">
+						<span class="pf-step-no">07 / 复盘与边界</span>
+						<h2>这个项目教了我三件事</h2>
+						<ol>
+							<li><b>平衡问题先查单位，再查数值。</b> 65 倍不是「某个数字填大了」，是「两个字段不是同一个东西」。如果一上来就微调 700，永远调不平。</li>
+							<li><b>难度不是一直加数字。</b> 出怪封顶 8 只看起来「够了」，实际要 189 波才能打完——问题在节奏结构，不在单波数量。</li>
+							<li><b>工程资产的「能打开」不等于「没坏」。</b> 逐字节比对才是验收，语义等价只能是排查线索。</li>
+						</ol>
+						<p><b>边界：</b>这是平台内的项目，逻辑跑在造世界编辑器的 Lua 运行时上，不能直接迁成 Unity 工程；相机、物理层、按钮槽位都受平台约束。这一版是 3D 构建向，和网页像素版的手感向是两条不同的路。</p>
+					</div>
+
+					<!-- 贡献表 -->
+					<div class="pf-step" id="contribution">
+						<span class="pf-step-no">附 / 个人贡献与 AI 使用说明</span>
+						<h2>哪些是我做的</h2>
+						<table class="pf-table">
+							<thead><tr><th>环节</th><th>说明</th></tr></thead>
+							<tbody>
+								<tr><td>个人原创</td><td>六鱼技能定位与全部数值、抽卡保底规则、八项升级、双关卡结构、出怪曲线、DPS 平衡模型与修正方案、UI 布局决策</td></tr>
+								<tr><td>AI 辅助</td><td>Lua 模块与迁移/打包脚本的快速迭代、数值计算脚本；平衡判断与验收标准由本人完成</td></tr>
+								<tr><td>外部资源</td><td>造世界编辑器 1.0.7 内置模型与材质；3D 模型 15 个 GLB，贴图与 UI 预制体由平台生成后手工调整</td></tr>
+								<tr><td>个人处理</td><td>节点搭建与容量控制、按钮缩放与安全区修正、schema 迁移器、逐字节校验闭环、实机自测与截图记录</td></tr>
+							</tbody>
+						</table>
+					</div>
+
+					<div class="pf-pager">
+						<a href="fish-slap-defense.html">← 同一命题的网页像素版</a>
+						<a href="chuanwaishan.html">下一个：川外山上 →</a>
+					</div>
+
+				</section>
+
+			</div>
+
+			<div id="copyright">
+				<ul><li>&copy; suilian520</li><li>Design: <a href="https://html5up.net">HTML5 UP</a></li></ul>
+			</div>
+
+		</div>
+
+		<script src="../assets/js/jquery.min.js"></script>
+		<script src="../assets/js/browser.min.js"></script>
+		<script src="../assets/js/breakpoints.min.js"></script>
+		<script src="../assets/js/util.js"></script>
+		<script src="../assets/js/main.js"></script>
+		<script>
+		(function () {
+			var b = document.body;
+			function show() { if (b) b.classList.remove('is-preload'); }
+			if (document.readyState !== 'loading') { show(); }
+			else { document.addEventListener('DOMContentLoaded', show); }
+			setTimeout(show, 1200);
+		})();
+		</script>
+
+	</body>
+</html>

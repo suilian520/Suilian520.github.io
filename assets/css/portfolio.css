@@ -425,3 +425,33 @@
 	.pf-table th:nth-child(3),
 	.pf-table td:nth-child(3) { display: none; }
 }
+
+/* ---------- 动效降级（WCAG 2.2 · 尊重系统「减少动态效果」） ---------- */
+@media (prefers-reduced-motion: reduce) {
+	.pf-card,
+	.pf-project,
+	.pf-btn {
+		transition: none !important;
+		transform: none !important;
+	}
+	.pf-card:hover,
+	.pf-project:hover { transform: none !important; }
+}
+
+/* ---------- 触控目标（移动端 ≥ 44px） ---------- */
+@media screen and (max-width: 736px) {
+	#footer .icons.alt a,
+	#nav .icons a,
+	#footer a {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		min-width: 44px;
+		min-height: 44px;
+	}
+	.pf-table a {
+		display: inline-block;
+		padding: 6px 0;
+	}
+	.pf-btn { min-height: 44px; display: inline-flex; align-items: center; }
+}

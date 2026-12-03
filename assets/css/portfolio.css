@@ -815,3 +815,29 @@
 }
 
 .pf-card-proj .shot.poster-light { align-items: center; }
+
+/* ---------- 入口卡：2×2 作品四宫格 ---------- */
+.pf-card-proj .shot .quad {
+	position: absolute;
+	inset: 0;
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	grid-template-rows: 1fr 1fr;
+	gap: 3px;
+	padding: 3px;
+	background: #0c131b;
+}
+
+.pf-card-proj .shot .quad img {
+	width: 100% !important;
+	height: 100% !important;
+	object-fit: cover !important;
+	display: block;
+	border-radius: 2px;
+	filter: saturate(0.94);
+	transition: filter 0.25s ease, transform 0.35s ease;
+}
+
+.pf-card-proj:hover .shot .quad img { filter: saturate(1.05); }
+
+.pf-card-proj .shot .quad img:hover { transform: scale(1.04); }

@@ -12,7 +12,7 @@
 		<meta name="theme-color" content="#212931" />
 		<link rel="icon" type="image/svg+xml" href="../favicon.svg" />
 		<link rel="stylesheet" href="../assets/css/main.css" />
-		<link rel="stylesheet" href="../assets/css/portfolio.css?v=2" />
+		<link rel="stylesheet" href="../assets/css/portfolio.css?v=3" />
 		<noscript><link rel="stylesheet" href="../assets/css/noscript.css" /></noscript>
 	</head>
 	<body class="is-preload">
@@ -26,13 +26,31 @@
 			<nav id="nav">
 				<ul class="links">
 					<li><a href="../index.html">首页</a></li>
-					<li><a href="fish-slap-defense.html">鱼会打人</a></li>
-					<li><a href="chuanwaishan.html">川外山上</a></li>
-					<li><a href="imposter-hero.html">王国发钱啦</a></li>
-					<li><a href="yandere-3d.html">3D 角色</a></li>
+					<li class="has-sub">
+						<a href="../projects.html">项目集 ▾</a>
+						<ul class="sub">
+							<li><a href="../projects.html">全部项目</a></li>
+							<li class="sep"><a href="fish-slap-defense.html">我的鱼会打人 · 像素版</a></li>
+							<li><a href="fish-zaoshijie.html">我的鱼会打人 · 造世界版</a></li>
+							<li><a href="imposter-hero.html">王国发钱啦</a></li>
+							<li><a href="chuanwaishan.html">川外山上</a></li>
+							<li><a href="yandere-3d.html">3D 角色原型</a></li>
+						</ul>
+					</li>
+					<li class="has-sub">
+						<a href="../skills.html">能力索引 ▾</a>
+						<ul class="sub">
+							<li><a href="../skills.html">全部能力</a></li>
+							<li class="sep"><a href="../skills.html#s1">01 创意与玩法设计</a></li>
+							<li><a href="../skills.html#s2">02 视觉与美术设计</a></li>
+							<li><a href="../skills.html#s3">03 系统与内容设计</a></li>
+							<li><a href="../skills.html#s4">04 技术实现与问题解决</a></li>
+						</ul>
+					</li>
 				</ul>
 				<ul class="icons">
 					<li><a href="https://github.com/suilian520" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
+					<li><a href="mailto:superpigma@outlook.com" class="icon solid fa-envelope"><span class="label">Email</span></a></li>
 				</ul>
 			</nav>
 
@@ -313,6 +331,14 @@
 			if (document.readyState !== 'loading') { show(); }
 			else { document.addEventListener('DOMContentLoaded', show); }
 			setTimeout(show, 1200);
+			document.querySelectorAll('#nav li.has-sub > a').forEach(function (a) {
+				a.addEventListener('click', function (e) {
+					if (window.matchMedia('(hover: none)').matches) {
+						var li = a.parentElement;
+						if (!li.classList.contains('open')) { e.preventDefault(); li.classList.add('open'); }
+					}
+				});
+			});
 		})();
 		</script>
 

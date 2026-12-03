@@ -730,3 +730,88 @@
 @media screen and (max-width: 736px) {
 	.poster-type b { font-size: 2.6rem; }
 }
+
+/* ---------- 入口卡：作品扇形拼贴 ---------- */
+.pf-card-proj .shot .fan { position: absolute; inset: 0; }
+
+.pf-card-proj .shot .fan img {
+	position: absolute;
+	width: 58% !important;
+	height: auto !important;
+	object-fit: contain !important;
+	border: solid 1px rgba(255, 255, 255, 0.22);
+	border-radius: 3px;
+	box-shadow: 0 14px 30px rgba(0, 0, 0, 0.55);
+	transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.pf-card-proj .shot .fan .f1 { left: 4%;  top: 22%; transform: rotate(-9deg); z-index: 1; }
+.pf-card-proj .shot .fan .f2 { left: 21%; top: 14%; transform: rotate(0deg);  z-index: 3; }
+.pf-card-proj .shot .fan .f3 { left: 37%; top: 27%; width: 54% !important; transform: rotate(8deg); z-index: 2; }
+
+.pf-card-proj:hover .shot .fan .f1 { transform: rotate(-12deg) translateX(-4px); }
+.pf-card-proj:hover .shot .fan .f2 { transform: translateY(-6px); }
+.pf-card-proj:hover .shot .fan .f3 { transform: rotate(11deg) translateX(4px); }
+
+/* ---------- 入口卡：能力矩阵 ---------- */
+.skill-matrix {
+	position: relative;
+	z-index: 1;
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 0.6rem;
+	width: 76%;
+}
+
+.skill-matrix > div {
+	background: rgba(255, 255, 255, 0.72);
+	border: solid 1px rgba(11, 127, 158, 0.22);
+	border-radius: 4px;
+	padding: 0.7rem 0.6rem;
+	text-align: center;
+	backdrop-filter: blur(2px);
+}
+
+.skill-matrix b {
+	display: block;
+	font-family: ui-monospace, Consolas, monospace;
+	font-size: 0.92rem;
+	color: #0b7f9e;
+	line-height: 1;
+	margin-bottom: 0.35rem;
+}
+
+.skill-matrix span {
+	display: block;
+	font-size: 0.72rem;
+	color: #3d454e;
+	letter-spacing: 0.04em;
+}
+
+/* 能力卡：标题与脚注，填补留白 */
+.skill-head {
+	position: absolute;
+	top: 1.1rem;
+	left: 0;
+	right: 0;
+	text-align: center;
+	font-size: 0.66rem;
+	letter-spacing: 0.44em;
+	text-indent: 0.44em;
+	color: #0b7f9e;
+	z-index: 1;
+}
+
+.skill-foot {
+	position: absolute;
+	bottom: 1.1rem;
+	left: 0;
+	right: 0;
+	text-align: center;
+	font-size: 0.72rem;
+	letter-spacing: 0.1em;
+	color: #6c757d;
+	z-index: 1;
+}
+
+.pf-card-proj .shot.poster-light { align-items: center; }

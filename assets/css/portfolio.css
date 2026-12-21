@@ -891,3 +891,53 @@
 .pf-card-proj .shot.poster-dark .poster-type em {
 	color: #9fb0c0;
 }
+
+/* ---------- 概念预告片容器（v7） ---------- */
+.pf-video-wrap {
+	margin: 1.6rem 0;
+	border: solid 1px var(--pf-line);
+	border-radius: 6px;
+	overflow: hidden;
+	background: #0f1720;
+}
+
+.pf-video-wrap video {
+	width: 100%;
+	display: block;
+	aspect-ratio: 16 / 9;
+	background: #0f1720;
+}
+
+.pf-video-placeholder {
+	aspect-ratio: 16 / 9;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	text-align: center;
+	padding: 2rem 1.5rem;
+	background: radial-gradient(ellipse at 50% 45%, rgba(24, 191, 239, 0.14), transparent 64%), #0f1720;
+	color: #c3cfdb;
+}
+
+.pf-video-placeholder span {
+	font-family: ui-monospace, Consolas, monospace;
+	font-size: 0.72rem;
+	letter-spacing: 0.28em;
+	color: var(--pf-accent);
+	margin-bottom: 0.6rem;
+}
+
+.pf-video-placeholder strong {
+	font-size: 1.45rem;
+	color: #f4f7f9;
+	letter-spacing: 0.08em;
+	margin-bottom: 0.5rem;
+}
+
+.pf-video-placeholder p {
+	font-size: 0.84rem;
+	color: #9fb0c0;
+	margin: 0;
+	max-width: 30rem;
+}

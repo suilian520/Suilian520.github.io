@@ -3,16 +3,16 @@
 	项目集 · PROJECTS
 	Massively by HTML5 UP
 -->
-<html>
+<html lang="zh-CN">
 	<head>
 		<title>项目集 · PROJECTS | suilian520</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<meta name="description" content="suilian520 的项目集：五个游戏项目，每个都记录从创意到成品的完整过程。" />
+		<meta name="description" content="suilian520 的游戏策划与制作项目集：上区为已落地实机项目，下区为概念策划与预演归档。" />
 		<meta name="theme-color" content="#212931" />
 		<link rel="icon" type="image/svg+xml" href="favicon.svg" />
 		<link rel="stylesheet" href="assets/css/main.css" />
-		<link rel="stylesheet" href="assets/css/portfolio.css?v=6" />
+		<link rel="stylesheet" href="assets/css/portfolio.css?v=7" />
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
 	</head>
 	<body class="is-preload">
@@ -29,12 +29,13 @@
 					<li class="has-sub active">
 						<a href="projects.html">项目集 ▾</a>
 						<ul class="sub">
-							<li><a href="projects.html">全部项目</a></li>
-							<li class="sep"><a href="projects/fish-slap-defense.html">我的鱼会打人 · 像素版</a></li>
+							<li><a href="projects.html#shipped">已落地项目（4）</a></li>
 							<li><a href="projects/fish-zaoshijie.html">我的鱼会打人 · 造世界版</a></li>
 							<li><a href="projects/imposter-hero.html">王国发钱啦</a></li>
+							<li><a href="projects/fish-slap-defense.html">我的鱼会打人 · 像素版</a></li>
 							<li><a href="projects/chuanwaishan.html">川外山上</a></li>
-							<li><a href="projects/yandere-3d.html">3D 角色原型</a></li>
+							<li class="sep"><a href="projects.html#concepts">概念策划与预演（1）</a></li>
+							<li><a href="projects/moth-eaten-dream.html">蛀梦 · Moth-Eaten Dream</a></li>
 						</ul>
 					</li>
 					<li class="has-sub">
@@ -56,27 +57,23 @@
 
 			<div id="main">
 
-				<section class="pf-section">
-					<span class="pf-kicker">Projects</span>
-					<h1 class="pf-h2" style="font-size:2.1rem;">项目集</h1>
-					<p class="pf-lead">从创意构思到游戏制作，记录每一次实践。点卡片进去看完整过程：创意 → 设计 → 制作 → 困难 → 成品。</p>
+				<!-- 上区：默认首屏 · 已落地策划与实机 -->
+				<section class="pf-section pf-section--compact" id="shipped">
+					<span class="pf-kicker">01 / Shipped &amp; Playable</span>
+					<div class="pf-section-head">
+						<h1 class="pf-h2" style="font-size:2.1rem;margin-bottom:0;">游戏策划与实机项目</h1>
+						<span class="pf-section-meta">4 个可运行 / 已上线项目 · 按策划与落地完成度排序</span>
+					</div>
+					<p class="pf-lead" style="margin-top:0.8rem;">涵盖系统数值、叙事玩法、核心循环与平台约束收敛。点卡片进入完整复盘：创意 → 方案取舍 → 制作 → 排错 → 成品。</p>
 
 					<div class="pf-cards">
 
-						<a class="pf-card-proj" href="projects/fish-slap-defense.html">
-							<div class="shot"><img src="images/game-shot-1v1.png" alt="我的鱼会打人 · 像素版 实机截图" /></div>
-							<div class="meta">
-								<h3>我的鱼会打人 · 像素版</h3>
-								<p class="skills-line">创意与玩法设计 / 技术实现与问题解决</p>
-								<span class="status live">已上线 · itch.io</span>
-							</div>
-						</a>
-
 						<a class="pf-card-proj" href="projects/fish-zaoshijie.html">
-							<div class="shot"><img src="images/fish3d-combo.jpg" alt="我的鱼会打人 · 造世界版 实机画面" /></div>
+							<div class="shot"><img src="images/fish3d-combo.jpg" alt="我的鱼会打人 · 造世界 3D 版实机画面" /></div>
 							<div class="meta">
 								<h3>我的鱼会打人 · 造世界 3D 版</h3>
-								<p class="skills-line">系统与内容设计 / 技术实现与问题解决</p>
+								<p class="skills-line">系统与数值策划 / Lua 实现</p>
+								<p class="summary">将「弹药是鱼」重构为冷却技能卡构筑；用 DPS 表定位单位错配，平衡误差 65× → 3.07×。</p>
 								<span class="status live">已上线 · 启动 1029</span>
 							</div>
 						</a>
@@ -85,8 +82,19 @@
 							<div class="shot"><img src="images/cover-wangguo.jpg" alt="王国发钱啦 封面" /></div>
 							<div class="meta">
 								<h3>王国发钱啦 · 勇者快出发</h3>
-								<p class="skills-line">创意与玩法设计 / 系统与内容设计</p>
+								<p class="skills-line">玩法与叙事策划 / 上架迭代</p>
+								<p class="summary">去掉战力面板，用道具剧情钩子与 NPC 记忆驱动 15 分钟荒诞冒险；三件套改版启动 12 → 518。</p>
 								<span class="status live">已上线 · 启动 518</span>
+							</div>
+						</a>
+
+						<a class="pf-card-proj" href="projects/fish-slap-defense.html">
+							<div class="shot"><img src="images/game-shot-1v1.png" alt="我的鱼会打人 · 像素版实机截图" /></div>
+							<div class="meta">
+								<h3>我的鱼会打人 · 像素版</h3>
+								<p class="skills-line">核心循环设计 / 渲染与验证</p>
+								<p class="summary">零依赖单文件 16-bit 海防射击，五天上线 itch.io；调低捞鱼节奏让双人共享鱼篓成立。</p>
+								<span class="status live">已上线 · itch.io 可试玩</span>
 							</div>
 						</a>
 
@@ -94,28 +102,62 @@
 							<div class="shot"><img src="images/cover-chuanwai.svg" alt="川外山上 封面" /></div>
 							<div class="meta">
 								<h3>川外山上</h3>
-								<p class="skills-line">系统与内容设计 / 创意与玩法设计</p>
-								<span class="status hold">审核未通过</span>
+								<p class="skills-line">内容系统策划 / 场景搭建</p>
+								<p class="summary">5 天 × 3 格时间约束 + 状态组合收敛 29 个结局；无切场景接口下以 715 节点串通八区域。</p>
+								<span class="status hold">已完成 · 审核整改中</span>
 							</div>
 						</a>
 
-						<a class="pf-card-proj" href="projects/yandere-3d.html">
-							<div class="shot"><img src="images/cover-3d.svg" alt="3D 角色原型 封面" /></div>
+					</div>
+				</section>
+
+				<!-- 下区：概念策划与预演（与实机严格区分） -->
+				<section class="pf-section pf-section--compact" id="concepts">
+					<span class="pf-kicker">02 / Concept &amp; Design Docs</span>
+					<div class="pf-section-head">
+						<h2 class="pf-h2" style="margin-bottom:0;">概念策划与预演</h2>
+						<span class="pf-section-meta">独立完整策划案 + AI 概念预告片 · 暂未进入全量开发</span>
+					</div>
+					<p class="pf-lead" style="margin-top:0.8rem;">不包装成实机成品，重点展示叙事结构、状态机逻辑闭环，以及面向单人开发的体量收束方案。</p>
+
+					<div class="pf-cards">
+
+						<a class="pf-card-proj" href="projects/moth-eaten-dream.html">
+							<div class="shot poster poster-dark">
+								<div class="poster-type">
+									<span>MOTH-EATEN DREAM</span>
+									<b>蛀 梦</b>
+									<em>未羽化之梦 · 概念策划案</em>
+								</div>
+							</div>
 							<div class="meta">
-								<h3>3D 角色原型（病娇题材）</h3>
-								<p class="skills-line">视觉与美术设计</p>
-								<span class="status wip">尚未开始</span>
+								<h3>蛀梦 · Moth-Eaten Dream</h3>
+								<p class="skills-line">叙事策划 / 分支状态机 / 体量收敛</p>
+								<p class="summary">2D 心理微恐怖企划。以手机相册做两层梦境反转，用 4 变量三节点漏斗收束 5 结局并压至 3 套立绘。</p>
+								<span class="status concept">概念策划 · 预告片归档</span>
 							</div>
 						</a>
 
 					</div>
 
-					<p style="margin-top:2.4rem;font-size:.86rem;color:#6c757d;">
-						项目按完成度排序：已上线 → 审核中 → 未开始。未完成的项目在详情页会明确标注做到哪一步，不包装成已完成。
+					<p style="margin-top:2.2rem;font-size:.86rem;color:#6c757d;">
+						说明：已落地实机项目与概念策划案分列呈现。所有概念案均在详情页标明完成范围与归档状态，便于区分策划推演与工程交付。
 					</p>
 				</section>
 
 			</div>
+
+			<footer id="footer">
+				<section class="split contact">
+					<section class="alt"><h3>状态</h3><p>求职 / 实习沟通中</p></section>
+					<section><h3>Email</h3><p><a href="mailto:superpigma@outlook.com">superpigma@outlook.com</a></p></section>
+					<section><h3>Social</h3>
+						<ul class="icons alt">
+							<li><a href="https://github.com/suilian520" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
+						</ul>
+					</section>
+				</section>
+			</footer>
 
 			<div id="copyright">
 				<ul><li>&copy; suilian520</li><li>Design: <a href="https://html5up.net">HTML5 UP</a></li></ul>
@@ -129,21 +171,21 @@
 		<script src="assets/js/util.js"></script>
 		<script src="assets/js/main.js"></script>
 		<script>
-		(function () {
-			var b = document.body;
-			function show() { if (b) b.classList.remove('is-preload'); }
-			if (document.readyState !== 'loading') { show(); }
-			else { document.addEventListener('DOMContentLoaded', show); }
-			setTimeout(show, 1200);
-			document.querySelectorAll('#nav li.has-sub > a').forEach(function (a) {
-				a.addEventListener('click', function (e) {
-					if (window.matchMedia('(hover: none)').matches) {
-						var li = a.parentElement;
-						if (!li.classList.contains('open')) { e.preventDefault(); li.classList.add('open'); }
-					}
+			(function () {
+				var b = document.body;
+				function show() { if (b) b.classList.remove('is-preload'); }
+				if (document.readyState !== 'loading') { show(); }
+				else { document.addEventListener('DOMContentLoaded', show); }
+				setTimeout(show, 1200);
+				document.querySelectorAll('#nav li.has-sub > a').forEach(function (a) {
+					a.addEventListener('click', function (e) {
+						if (window.matchMedia('(hover: none)').matches) {
+							var li = a.parentElement;
+							if (!li.classList.contains('open')) { e.preventDefault(); li.classList.add('open'); }
+						}
+					});
 				});
-			});
-		})();
+			})();
 		</script>
 
 	</body>

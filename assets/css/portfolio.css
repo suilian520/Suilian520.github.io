@@ -841,3 +841,53 @@
 .pf-card-proj:hover .shot .quad img { filter: saturate(1.05); }
 
 .pf-card-proj .shot .quad img:hover { transform: scale(1.04); }
+
+/* ==========================================================
+   项目集上下分区补充（v7）
+   ========================================================== */
+#main > .pf-section.pf-section--compact {
+	padding-top: 3.2rem;
+	padding-bottom: 3.4rem;
+}
+
+.pf-section-head {
+	display: flex;
+	align-items: baseline;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	gap: 0.6rem 1.5rem;
+	margin-bottom: 0.4rem;
+}
+
+.pf-section-meta {
+	font-size: 0.8rem;
+	color: var(--pf-muted);
+	letter-spacing: 0.04em;
+}
+
+.pf-card-proj .summary {
+	font-size: 0.84rem;
+	line-height: 1.65;
+	color: var(--pf-body);
+	margin: 0 0 0.85rem 0;
+}
+
+.pf-card-proj .status.concept {
+	color: var(--pf-accent-deep);
+	border-color: rgba(11, 127, 158, 0.35);
+	background: rgba(11, 127, 158, 0.06);
+}
+
+.pf-card-proj .shot.poster-dark .poster-type b {
+	font-size: 2.35rem;
+	color: #f4f7f9;
+	letter-spacing: 0.06em;
+}
+
+.pf-card-proj .shot.poster-dark .poster-type span {
+	color: var(--pf-accent);
+}
+
+.pf-card-proj .shot.poster-dark .poster-type em {
+	color: #9fb0c0;
+}

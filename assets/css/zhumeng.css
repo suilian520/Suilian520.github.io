@@ -1925,6 +1925,28 @@ p, li, dd {
 	font-variant-numeric: tabular-nums;
 }
 
+.zm-purpose-box {
+	margin-top: var(--sp-4);
+	padding: var(--sp-4) var(--sp-5);
+	background: rgba(232, 168, 124, 0.06);
+	border: 1px solid var(--zm-line);
+	border-radius: var(--radius-md);
+	display: grid;
+	gap: var(--sp-3);
+	font-size: var(--fs-sm);
+	line-height: 1.78;
+	color: var(--zm-body);
+}
+
+.zm-purpose-box p {
+	margin: 0;
+	max-width: 78ch;
+}
+
+.zm-purpose-box strong {
+	color: var(--zm-amber-bright);
+}
+
 .zm-case-stats {
 	display: grid;
 	grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));

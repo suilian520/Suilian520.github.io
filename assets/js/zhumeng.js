@@ -132,6 +132,7 @@
 			if (href.indexOf('fish-slap-defense') !== -1) return ['项目案例', '我的鱼会打人 · 像素版'];
 			if (href.indexOf('imposter-hero') !== -1) return ['项目案例', '王国发钱啦 · 勇者快出发'];
 			if (href.indexOf('chuanwaishan') !== -1) return ['项目案例', '川外山上'];
+			if (href.indexOf('play/fish-slap') !== -1) return ['在线试玩', '我的鱼会打人 · 像素版'];
 			if (href.indexOf('projects.html') !== -1) return ['作品集', '项目集 · PROJECTS'];
 			if (href.indexOf('skills.html') !== -1) return ['能力索引', '能力索引 · SKILLS'];
 			return ['VER. 01', 'SUILIAN520'];
@@ -143,6 +144,7 @@
 			if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
 			var href = a.getAttribute('href') || '';
 			if (!href || href.charAt(0) === '#' || href.indexOf('mailto:') === 0 || href.indexOf('http') === 0) return;
+			if (href.indexOf('.pdf') !== -1 || a.hasAttribute('download')) return;
 			if (a.target === '_blank') return;
 
 			// If link targets an anchor on the current page, let browser smooth-scroll naturally
@@ -787,6 +789,105 @@
 		syncLoop();
 	}
 
+	/* ------------------------------------------------------------------
+	   6. One-Click Copy Email Toast (eliminates broken mailto popups)
+	   ------------------------------------------------------------------ */
+	function initCopyEmail() {
+		var links = document.querySelectorAll('a[href^="mailto:"]');
+		if (!links.length) return;
+
+		links.forEach(function (el) {
+			var addr = (el.getAttribute('href') || '').replace(/^mailto:/i, '').split('?')[0];
+			if (addr && !el.getAttribute('title')) {
+				el.setAttribute('title', '点击复制邮箱 ' + addr);
+			}
+		});
+
+		var toast = null;
+		var hideTimer = null;
+
+		function ensureToast() {
+			if (toast) return toast;
+			toast = document.createElement('div');
+			toast.className = 'zm-toast';
+			toast.setAttribute('role', 'status');
+			toast.setAttribute('aria-live', 'polite');
+			toast.innerHTML =
+				'<span class="zm-toast-check" aria-hidden="true">✓</span>' +
+				'<span class="zm-toast-msg"></span>' +
+				'<a class="zm-toast-link" data-direct-mailto="1" href="#">打开邮件客户端 →</a>' +
+				'<button class="zm-toast-close" type="button" aria-label="关闭提示">×</button>';
+			document.body.appendChild(toast);
+
+			toast.querySelector('.zm-toast-close').addEventListener('click', hideToast);
+			toast.addEventListener('pointerenter', function () {
+				if (hideTimer) clearTimeout(hideTimer);
+			});
+			toast.addEventListener('pointerleave', scheduleHide);
+			document.addEventListener('keydown', function (ev) {
+				if (ev.key === 'Escape') hideToast();
+			});
+			return toast;
+		}
+
+		function hideToast() {
+			if (hideTimer) clearTimeout(hideTimer);
+			if (toast) toast.classList.remove('is-visible');
+		}
+
+		function scheduleHide() {
+			if (hideTimer) clearTimeout(hideTimer);
+			hideTimer = setTimeout(hideToast, 4500);
+		}
+
+		function showToast(email, copied) {
+			var el = ensureToast();
+			el.querySelector('.zm-toast-msg').textContent = copied
+				? ('已复制邮箱 ' + email)
+				: ('联系邮箱：' + email);
+			var mailLink = el.querySelector('.zm-toast-link');
+			mailLink.setAttribute('href', 'mailto:' + email);
+			el.classList.add('is-visible');
+			scheduleHide();
+		}
+
+		function fallbackCopy(text) {
+			try {
+				var ta = document.createElement('textarea');
+				ta.value = text;
+				ta.setAttribute('readonly', '');
+				ta.style.position = 'fixed';
+				ta.style.opacity = '0';
+				document.body.appendChild(ta);
+				ta.select();
+				var ok = document.execCommand('copy');
+				document.body.removeChild(ta);
+				return ok;
+			} catch (err) {
+				return false;
+			}
+		}
+
+		document.addEventListener('click', function (e) {
+			var a = e.target.closest('a[href^="mailto:"]');
+			if (!a || a.getAttribute('data-direct-mailto') === '1') return;
+			if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+
+			var email = (a.getAttribute('href') || '').replace(/^mailto:/i, '').split('?')[0];
+			if (!email) return;
+			e.preventDefault();
+
+			if (navigator.clipboard && navigator.clipboard.writeText) {
+				navigator.clipboard.writeText(email).then(
+					function () { showToast(email, true); },
+					function () { showToast(email, fallbackCopy(email)); }
+				);
+			} else {
+				showToast(email, fallbackCopy(email));
+			}
+		});
+	}
+
 	document.addEventListener('DOMContentLoaded', function () {
 		initCurtain();
 		initChapterWipe();
@@ -794,5 +895,6 @@
 		initArchiveHash();
 		initReveal();
 		initHero();
+		initCopyEmail();
 	});
 })();

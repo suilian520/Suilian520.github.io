@@ -15,7 +15,7 @@
 		<meta property="og:image" content="https://suilian520.pages.dev/images/cover-fish-pixel.webp" />
 		<meta name="twitter:card" content="summary_large_image" />
 		<link rel="icon" type="image/svg+xml" href="../favicon.svg" />
-		<link rel="stylesheet" href="../assets/css/zhumeng.css?v=7" />
+		<link rel="stylesheet" href="../assets/css/zhumeng.css?v=8" />
 	</head>
 	<body class="zm-body">
 
@@ -107,7 +107,7 @@
 					<span>我的鱼会打人 · 像素版</span>
 				</nav>
 				<div class="zm-case-head-meta">
-					<span class="zm-pill zm-pill--live">已上线 · itch.io 可试玩</span>
+					<span class="zm-pill zm-pill--live">已上线 · 本站直连秒开试玩</span>
 					<span class="zm-section-meta">核心循环设计 / 渲染与验证</span>
 				</div>
 				<h1 class="zm-h1">我的鱼会打人 · Fish Slap Defense</h1>
@@ -155,8 +155,9 @@
 				<div class="zm-wrap zm-case-body">
 
 					<div class="zm-actions" style="margin-top:0; margin-bottom:var(--sp-4);">
-						<a href="https://suilian520.itch.io/my-fish-can-fight" class="zm-btn zm-btn--solid">在 itch.io 试玩</a>
-						<a href="https://github.com/suilian520/my-fish-can-fight" class="zm-text-link">查看源码仓库 →</a>
+						<a href="../play/fish-slap.html" class="zm-btn zm-btn--solid">立即在线试玩（本站秒开）</a>
+						<a href="https://suilian520.itch.io/my-fish-can-fight" target="_blank" rel="noopener" class="zm-btn zm-btn--outline">itch.io 备用页</a>
+						<a href="https://github.com/suilian520/my-fish-can-fight" target="_blank" rel="noopener" class="zm-text-link">查看源码仓库 →</a>
 					</div>
 					<p class="zm-section-meta" style="margin:0 0 var(--sp-6);">同一个命题还有另一个版本：<a href="fish-zaoshijie.html" style="color:var(--zm-amber-bright); border-bottom:1px solid rgba(232,168,124,0.36);">造世界 3D 版（技能卡 + 数值向） →</a></p>
 
@@ -369,6 +370,13 @@ Boss 上限 = 1 + floor(分数 / 100)</pre>
 						<h2>可以现在就点开玩</h2>
 
 						<figure class="zm-figure">
+							<video class="zm-video-frame zm-video-frame--pixel" autoplay muted loop playsinline controls preload="metadata" poster="../images/game-shot-1v1.png">
+								<source src="../videos/fish-pixel-demo.mp4" type="video/mp4" />
+							</video>
+							<figcaption>实机动态切片：三根鱼叉独立捞鱼 + P2 蓄力抛物线投鱼动画（<a href="../play/fish-slap.html">点此立即在本站秒开试玩 →</a>）。</figcaption>
+						</figure>
+
+						<figure class="zm-figure">
 							<img src="../images/game-shot-1v1.png" width="1000" height="620" loading="lazy" alt="双人模式实机截图" />
 							<figcaption>双人模式：船居中，三根鱼叉成扇形覆盖水域，P1 捞、P2 砸，共用一个竹篓。</figcaption>
 						</figure>
@@ -438,6 +446,6 @@ Boss 上限 = 1 + floor(分数 / 100)</pre>
 			</div>
 		</footer>
 
-		<script src="../assets/js/zhumeng.js?v=3"></script>
+		<script src="../assets/js/zhumeng.js?v=4"></script>
 	</body>
 </html>

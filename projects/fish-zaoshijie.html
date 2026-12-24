@@ -15,7 +15,7 @@
 		<meta property="og:image" content="https://suilian520.pages.dev/images/cover-fish3d.jpg" />
 		<meta name="twitter:card" content="summary_large_image" />
 		<link rel="icon" type="image/svg+xml" href="../favicon.svg" />
-		<link rel="stylesheet" href="../assets/css/zhumeng.css?v=7" />
+		<link rel="stylesheet" href="../assets/css/zhumeng.css?v=8" />
 	</head>
 	<body class="zm-body">
 
@@ -244,6 +244,94 @@
 						</div>
 						<p><b>最强 / 最弱 = 982 / 320 = 3.07 倍</b>（原来 65 倍）。木鱼变成「单体最强、群体最弱」，和其他鱼区分开。</p>
 
+						<figure class="zm-chart-card">
+							<svg viewBox="0 0 760 292" role="img" aria-labelledby="dps-chart-title dps-chart-desc" xmlns="http://www.w3.org/2000/svg">
+								<title id="dps-chart-title">六种鱼 DPS 平衡误差修正对比图（65 倍压缩至 3.07 倍）</title>
+								<desc id="dps-chart-desc">左栏展示修正前滋滋电鳗高达 7636 DPS，远超其余五种鱼（117 至 724 DPS），极差 65 倍；右栏展示统一伤害单位并重新定标后，电鳗降至 982、木鱼升至 320，六种鱼全部落入 320 至 982 目标区间，极差收敛至 3.07 倍。</desc>
+
+								<!-- Panel Headers -->
+								<text x="20" y="26" fill="#f3eff8" font-size="14" font-weight="700" font-family="PingFang SC, Microsoft YaHei, sans-serif">修正前：单位错配导致严重超模</text>
+								<text x="20" y="45" fill="#ef7f9b" font-size="12" font-weight="600" font-family="PingFang SC, Microsoft YaHei, sans-serif">极差 65× · 比例尺 0–8,000 DPS</text>
+
+								<line x1="380" y1="14" x2="380" y2="276" stroke="rgba(244,240,248,0.12)" stroke-dasharray="4 4" />
+
+								<text x="404" y="26" fill="#f3eff8" font-size="14" font-weight="700" font-family="PingFang SC, Microsoft YaHei, sans-serif">修正后：统一单位并重新定标</text>
+								<text x="404" y="45" fill="#76d1a4" font-size="12" font-weight="600" font-family="PingFang SC, Microsoft YaHei, sans-serif">极差 3.07× · 比例尺 0–1,100 DPS</text>
+
+								<!-- Right Panel Target Balance Band (320 to 982 out of 1100, x=480..690 width=210) -->
+								<rect x="541" y="60" width="126.5" height="202" rx="4" fill="rgba(118,209,164,0.08)" stroke="rgba(118,209,164,0.28)" stroke-dasharray="3 3" />
+								<text x="604" y="276" text-anchor="middle" fill="#76d1a4" font-size="10.5" font-family="PingFang SC, Microsoft YaHei, sans-serif">目标平衡带 320–982</text>
+
+								<!-- Left Panel Grid Lines (x=96..306, width=210) -->
+								<line x1="96" y1="62" x2="96" y2="262" stroke="rgba(244,240,248,0.18)" />
+								<line x1="201" y1="62" x2="201" y2="262" stroke="rgba(244,240,248,0.06)" />
+								<line x1="306" y1="62" x2="306" y2="262" stroke="rgba(244,240,248,0.06)" />
+								<text x="96" y="276" fill="#9a93aa" font-size="10.5" font-family="monospace">0</text>
+								<text x="190" y="276" fill="#9a93aa" font-size="10.5" font-family="monospace">4,000</text>
+								<text x="285" y="276" fill="#9a93aa" font-size="10.5" font-family="monospace">8,000</text>
+
+								<!-- Right Panel Base Axis (x=480..690, width=210) -->
+								<line x1="480" y1="62" x2="480" y2="262" stroke="rgba(244,240,248,0.18)" />
+								<text x="480" y="276" fill="#9a93aa" font-size="10.5" font-family="monospace">0</text>
+								<text x="676" y="276" fill="#9a93aa" font-size="10.5" font-family="monospace">1,100</text>
+
+								<!-- Row 1: 滋滋电鳗 7636 -> 982 -->
+								<text x="88" y="83" text-anchor="end" fill="#f3eff8" font-size="12" font-weight="600" font-family="PingFang SC, Microsoft YaHei, sans-serif">滋滋电鳗</text>
+								<rect x="96" y="69" width="200.4" height="19" rx="3" fill="#ef7f9b" />
+								<text x="303" y="83" fill="#ef7f9b" font-size="12" font-weight="700" font-family="monospace">7,636</text>
+
+								<text x="472" y="83" text-anchor="end" fill="#f3eff8" font-size="12" font-weight="600" font-family="PingFang SC, Microsoft YaHei, sans-serif">滋滋电鳗</text>
+								<rect x="480" y="69" width="187.5" height="19" rx="3" fill="#e8a87c" />
+								<text x="674" y="83" fill="#f5c9a4" font-size="12" font-weight="700" font-family="monospace">982 (÷7.8)</text>
+
+								<!-- Row 2: 嗷呜鲨鱼 724 -> 724 -->
+								<text x="88" y="116" text-anchor="end" fill="#d5cee2" font-size="12" font-family="PingFang SC, Microsoft YaHei, sans-serif">嗷呜鲨鱼</text>
+								<rect x="96" y="102" width="19" height="19" rx="3" fill="#7c7592" />
+								<text x="122" y="116" fill="#bfb8cf" font-size="12" font-family="monospace">724</text>
+
+								<text x="472" y="116" text-anchor="end" fill="#d5cee2" font-size="12" font-family="PingFang SC, Microsoft YaHei, sans-serif">嗷呜鲨鱼</text>
+								<rect x="480" y="102" width="138.2" height="19" rx="3" fill="#68bdd6" />
+								<text x="625" y="116" fill="#d5cee2" font-size="12" font-family="monospace">724</text>
+
+								<!-- Row 3: 嘭嘭河豚 640 -> 640 -->
+								<text x="88" y="149" text-anchor="end" fill="#d5cee2" font-size="12" font-family="PingFang SC, Microsoft YaHei, sans-serif">嘭嘭河豚</text>
+								<rect x="96" y="135" width="16.8" height="19" rx="3" fill="#7c7592" />
+								<text x="120" y="149" fill="#bfb8cf" font-size="12" font-family="monospace">640</text>
+
+								<text x="472" y="149" text-anchor="end" fill="#d5cee2" font-size="12" font-family="PingFang SC, Microsoft YaHei, sans-serif">嘭嘭河豚</text>
+								<rect x="480" y="135" width="122.2" height="19" rx="3" fill="#68bdd6" />
+								<text x="609" y="149" fill="#d5cee2" font-size="12" font-family="monospace">640</text>
+
+								<!-- Row 4: 咻咻沙丁 435 -> 435 -->
+								<text x="88" y="182" text-anchor="end" fill="#d5cee2" font-size="12" font-family="PingFang SC, Microsoft YaHei, sans-serif">咻咻沙丁</text>
+								<rect x="96" y="168" width="11.4" height="19" rx="3" fill="#7c7592" />
+								<text x="115" y="182" fill="#bfb8cf" font-size="12" font-family="monospace">435</text>
+
+								<text x="472" y="182" text-anchor="end" fill="#d5cee2" font-size="12" font-family="PingFang SC, Microsoft YaHei, sans-serif">咻咻沙丁</text>
+								<rect x="480" y="168" width="83" height="19" rx="3" fill="#68bdd6" />
+								<text x="570" y="182" fill="#d5cee2" font-size="12" font-family="monospace">435</text>
+
+								<!-- Row 5: 嗖嗖飞鱼 338 -> 338 -->
+								<text x="88" y="215" text-anchor="end" fill="#d5cee2" font-size="12" font-family="PingFang SC, Microsoft YaHei, sans-serif">嗖嗖飞鱼</text>
+								<rect x="96" y="201" width="8.9" height="19" rx="3" fill="#7c7592" />
+								<text x="112" y="215" fill="#bfb8cf" font-size="12" font-family="monospace">338</text>
+
+								<text x="472" y="215" text-anchor="end" fill="#d5cee2" font-size="12" font-family="PingFang SC, Microsoft YaHei, sans-serif">嗖嗖飞鱼</text>
+								<rect x="480" y="201" width="64.5" height="19" rx="3" fill="#68bdd6" />
+								<text x="552" y="215" fill="#d5cee2" font-size="12" font-family="monospace">338</text>
+
+								<!-- Row 6: 咚咚木鱼 117 -> 320 -->
+								<text x="88" y="248" text-anchor="end" fill="#f3eff8" font-size="12" font-weight="600" font-family="PingFang SC, Microsoft YaHei, sans-serif">咚咚木鱼</text>
+								<rect x="96" y="234" width="3.5" height="19" rx="2" fill="#b9687c" />
+								<text x="107" y="248" fill="#ef7f9b" font-size="12" font-weight="700" font-family="monospace">117</text>
+
+								<text x="472" y="248" text-anchor="end" fill="#f3eff8" font-size="12" font-weight="600" font-family="PingFang SC, Microsoft YaHei, sans-serif">咚咚木鱼</text>
+								<rect x="480" y="234" width="61.1" height="19" rx="3" fill="#76d1a4" />
+								<text x="548" y="248" fill="#76d1a4" font-size="12" font-weight="700" font-family="monospace">320 (×2.7)</text>
+							</svg>
+							<figcaption>数值诊断可视化：左右两栏各自标明真实比例尺（修正前 0–8,000 DPS，修正后 0–1,100 DPS）。仅调整首尾两条问题鱼（电鳗统一单位、木鱼补足输出下限），其余四条零改动即全部收敛至目标区间。</figcaption>
+						</figure>
+
 						<h3>出怪曲线：不能一直封顶</h3>
 						<p>原来的公式 <code>min(waveBaseCount + (wave-1)×waveCountStep, waveMaxCount)</code> 在第 5 波就封顶 8 只——要凑到 1,500 击杀需要 189 波，约 2.5 小时。改成 <b>5 波一个周期</b>（对齐 <code>captainEveryWaves = 5</code>），按「起承转合」分配：</p>
 						<div class="zm-table-scroll" tabindex="0">
@@ -420,6 +508,6 @@
 			</div>
 		</footer>
 
-		<script src="../assets/js/zhumeng.js?v=3"></script>
+		<script src="../assets/js/zhumeng.js?v=4"></script>
 	</body>
 </html>

@@ -1,101 +1,185 @@
 ﻿<!DOCTYPE HTML>
-<!--
-	项目案例 · 我的鱼会打人 / Fish Slap Defense
-	Massively by HTML5 UP
--->
-<html>
+<html lang="zh-CN">
 	<head>
 		<title>我的鱼会打人 / Fish Slap Defense · 项目案例 | suilian520</title>
 		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+		<meta name="color-scheme" content="dark" />
+		<meta name="theme-color" content="#0c0910" />
 		<meta name="description" content="《我的鱼会打人》项目案例：把 30KB 的几何图形原型改造成 16-bit 像素游戏，五天里的决策、被推翻的方案、以及每条都带数据的排查记录。" />
-		<meta name="theme-color" content="#212931" />
+		<link rel="canonical" href="https://suilian520.pages.dev/projects/fish-slap-defense.html" />
+		<meta property="og:type" content="article" />
+		<meta property="og:title" content="我的鱼会打人 / Fish Slap Defense · 项目案例 | suilian520" />
+		<meta property="og:description" content="零依赖单文件 16-bit 海防射击：320×180 像素渲染管线、55 色 LUT、后处理 0.896 ms/帧。" />
+		<meta property="og:url" content="https://suilian520.pages.dev/projects/fish-slap-defense.html" />
+		<meta property="og:image" content="https://suilian520.pages.dev/images/cover-fish-pixel.webp" />
+		<meta name="twitter:card" content="summary_large_image" />
 		<link rel="icon" type="image/svg+xml" href="../favicon.svg" />
-		<link rel="stylesheet" href="../assets/css/main.css" />
-		<link rel="stylesheet" href="../assets/css/portfolio.css?v=7" />
-		<noscript><link rel="stylesheet" href="../assets/css/noscript.css" /></noscript>
+		<link rel="stylesheet" href="../assets/css/zhumeng.css?v=6" />
 	</head>
-	<body class="is-preload">
+	<body class="zm-body">
 
-		<div id="wrapper" class="fade-in">
+		<a class="zm-skip" href="#main-content">跳到主内容</a>
 
-			<header id="header">
-				<a href="../index.html" class="logo">suilian520</a>
-			</header>
+		<div class="zm-wipe" id="zm-wipe" aria-hidden="true">
+			<div class="zm-wipe-inner">
+				<span class="zm-wipe-code">项目案例</span>
+				<span class="zm-wipe-name">我的鱼会打人 · 像素版</span>
+				<span class="zm-wipe-bar"></span>
+			</div>
+		</div>
 
-			<nav id="nav">
-				<ul class="links">
+		<header class="zm-topbar is-solid">
+			<div class="zm-nav-left">
+				<nav aria-label="主导航">
+					<ul class="zm-nav-links">
+						<li><a class="zm-nav-link" href="../index.html">首页</a></li>
+						<li class="zm-has-sub">
+							<a class="zm-nav-link is-active" href="../projects.html">项目集 <span class="zm-caret" aria-hidden="true">▾</span></a>
+							<ul class="zm-sub">
+								<li><a href="../projects.html#shipped">核心实机项目（2）</a></li>
+								<li><a href="fish-zaoshijie.html">我的鱼会打人 · 造世界版</a></li>
+								<li><a href="fish-slap-defense.html">我的鱼会打人 · 像素版</a></li>
+								<li class="sep"><a href="../projects.html#concepts">概念策划与预演（1）</a></li>
+								<li><a href="moth-eaten-dream.html">蛀梦 · Moth-Eaten Dream</a></li>
+								<li class="sep"><a href="../projects.html#archive">早期平台练习归档（2）</a></li>
+							</ul>
+						</li>
+						<li class="zm-has-sub">
+							<a class="zm-nav-link" href="../skills.html">能力索引 <span class="zm-caret" aria-hidden="true">▾</span></a>
+							<ul class="zm-sub">
+								<li><a href="../skills.html">全部能力</a></li>
+								<li class="sep"><a href="../skills.html#s1">01 创意与玩法设计</a></li>
+								<li><a href="../skills.html#s2">02 视觉与美术设计</a></li>
+								<li><a href="../skills.html#s3">03 系统与内容设计</a></li>
+								<li><a href="../skills.html#s4">04 技术实现与问题解决</a></li>
+							</ul>
+						</li>
+					</ul>
+				</nav>
+			</div>
+
+			<a class="zm-brand" href="../index.html">suilian520</a>
+
+			<div class="zm-nav-right">
+				<a class="zm-nav-cta" href="mailto:superpigma@outlook.com">邮件联系</a>
+				<a class="zm-icon-btn" href="https://github.com/suilian520" aria-label="访问 GitHub 主页">
+					<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 8.36 22.91c.58.1.79-.25.79-.56v-2.16c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.96 10.96 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.4-5.26 5.68.41.36.78 1.06.78 2.13v3.16c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
+				</a>
+				<button class="zm-menu-btn" id="zm-menu-btn" type="button" aria-expanded="false" aria-controls="zm-drawer" aria-label="打开菜单">
+					<svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+				</button>
+			</div>
+		</header>
+
+		<div class="zm-drawer" id="zm-drawer" role="dialog" aria-modal="true" aria-label="站点导航" aria-hidden="true">
+			<div class="zm-drawer-backdrop" id="zm-drawer-backdrop"></div>
+			<aside class="zm-drawer-panel">
+				<div class="zm-drawer-head">
+					<span class="zm-brand">suilian520</span>
+					<button class="zm-icon-btn" id="zm-drawer-close" type="button" aria-label="关闭菜单">
+						<svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+					</button>
+				</div>
+				<ul class="zm-drawer-nav">
 					<li><a href="../index.html">首页</a></li>
-					<li class="has-sub">
-						<a href="../projects.html">项目集 ▾</a>
-						<ul class="sub">
-							<li><a href="../projects.html#shipped">已落地项目（4）</a></li>
-							<li><a href="../projects/fish-zaoshijie.html">我的鱼会打人 · 造世界版</a></li>
-							<li><a href="../projects/imposter-hero.html">王国发钱啦</a></li>
-							<li><a href="../projects/fish-slap-defense.html">我的鱼会打人 · 像素版</a></li>
-							<li><a href="../projects/chuanwaishan.html">川外山上</a></li>
-							<li class="sep"><a href="../projects.html#concepts">概念策划与预演（1）</a></li>
-							<li><a href="../projects/moth-eaten-dream.html">蛀梦 · Moth-Eaten Dream</a></li>
+					<li>
+						<a href="../projects.html">项目集</a>
+						<ul class="zm-drawer-sub">
+							<li><a href="fish-zaoshijie.html">我的鱼会打人 · 造世界版</a></li>
+							<li><a class="is-active" href="fish-slap-defense.html">我的鱼会打人 · 像素版</a></li>
+							<li><a href="moth-eaten-dream.html">蛀梦 · 概念策划</a></li>
+							<li><a href="../projects.html#archive">早期平台练习归档（2）</a></li>
 						</ul>
 					</li>
-					<li class="has-sub">
-						<a href="../skills.html">能力索引 ▾</a>
-						<ul class="sub">
-							<li><a href="../skills.html">全部能力</a></li>
-							<li class="sep"><a href="../skills.html#s1">01 创意与玩法设计</a></li>
-							<li><a href="../skills.html#s2">02 视觉与美术设计</a></li>
-							<li><a href="../skills.html#s3">03 系统与内容设计</a></li>
-							<li><a href="../skills.html#s4">04 技术实现与问题解决</a></li>
-						</ul>
-					</li>
+					<li><a href="../skills.html">能力索引</a></li>
+					<li><a href="mailto:superpigma@outlook.com">邮件联系</a></li>
+					<li><a href="https://github.com/suilian520">GitHub</a></li>
 				</ul>
-				<ul class="icons">
-					<li><a href="https://github.com/suilian520" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
-					<li><a href="mailto:superpigma@outlook.com" class="icon solid fa-envelope"><span class="label">Email</span></a></li>
-				</ul>
-			</nav>
+			</aside>
+		</div>
 
-			<div id="main">
+		<section class="zm-page-head">
+			<div class="zm-wrap">
+				<nav class="zm-crumb" aria-label="面包屑导航">
+					<a href="../projects.html#shipped">项目集 · 已落地项目</a>
+					<span aria-hidden="true">/</span>
+					<span>我的鱼会打人 · 像素版</span>
+				</nav>
+				<div class="zm-case-head-meta">
+					<span class="zm-pill zm-pill--live">已上线 · itch.io 可试玩</span>
+					<span class="zm-section-meta">核心循环设计 / 渲染与验证</span>
+				</div>
+				<h1 class="zm-h1">我的鱼会打人 · Fish Slap Defense</h1>
+				<p class="zm-lead" style="margin-bottom:0;">16-bit 像素风抛物线海防射击。你钓上来的鱼就是弹药，四种鱼对应四种威胁。零依赖单文件 HTML5，五天从 30 KB 原型做到 itch.io 上线。</p>
 
-				<section class="pf-section">
-
-					<span class="pf-kicker">项目案例 03 · 已上线</span>
-					<h1 class="pf-h2" style="font-size:2.3rem;">我的鱼会打人<br />Fish Slap Defense</h1>
-					<p class="pf-lead">16-bit 像素风抛物线海防射击。你钓上来的鱼就是弹药，四种鱼对应四种威胁。零依赖单文件 HTML5，五天从 30KB 原型做到 itch.io 上线。</p>
-
-					<div class="pf-stats">
-						<div><strong>5 天</strong><span>立项到上线</span></div>
-						<div><strong>30 → 351 KB</strong><span>原型 → 成品</span></div>
-						<div><strong>320×180</strong><span>逻辑分辨率</span></div>
-						<div><strong>55</strong><span>色限色板</span></div>
-						<div><strong>0</strong><span>外部依赖 / 音频文件</span></div>
+				<dl class="zm-tldr" aria-label="30 秒项目速览">
+					<div class="zm-tldr-item">
+						<dt>核心结论</dt>
+						<dd>不改底层游戏逻辑，通过 320×180 离屏降采样 + 自动描边 + 55 色 LUT 管线将原型像素化，并下调出钩节奏使双人共享鱼篓成立。</dd>
 					</div>
-
-					<div class="pf-actions" style="margin-bottom:1rem;">
-						<a href="https://suilian520.itch.io/my-fish-can-fight" class="pf-btn pf-btn--solid">在 itch.io 试玩</a>
-						<a href="https://github.com/suilian520/my-fish-can-fight" class="pf-btn">源码仓库</a>
+					<div class="zm-tldr-item">
+						<dt>我的职责</dt>
+						<dd>单人全流程开发：核心循环与数值、Canvas 分层像素后处理、WebAudio 程序化音效、13 个自动化探针验证及多平台发布。</dd>
 					</div>
+					<div class="zm-tldr-item">
+						<dt>最硬结果</dt>
+						<dd>5 天零外部依赖单文件上线 itch.io / TapTap / 魔搭；后处理实测 0.896 ms/帧（约占 60fps 帧预算 5%）。</dd>
+					</div>
+				</dl>
 
-					<p style="font-size:.9rem;color:#6c757d;">同一个命题还有另一个版本：<a href="fish-zaoshijie.html" style="color:#0b7f9e;">造世界 3D 版（技能卡 + 数值向） →</a></p>
+				<div class="zm-case-stats">
+					<div><strong>5 天</strong><span>立项到上线</span></div>
+					<div><strong>30 → 351 KB</strong><span>原型 → 成品</span></div>
+					<div><strong>320×180</strong><span>逻辑分辨率</span></div>
+					<div><strong>55</strong><span>色限色板</span></div>
+					<div><strong>0</strong><span>外部依赖 / 音频文件</span></div>
+				</div>
 
-					<!-- 00 -->
-					<div class="pf-step" id="overview">
-						<span class="pf-step-no">00 / 项目概述</span>
+				<nav class="zm-case-toc" aria-label="章节跳转">
+					<a href="#overview">00 概述</a>
+					<a href="#origin">01 核心命题</a>
+					<a href="#goal">02 像素管线选型</a>
+					<a href="#design">03 渲染与美术规范</a>
+					<a href="#problems">04 六个真卡点</a>
+					<a href="#iterate">05 迭代与探针验证</a>
+					<a href="#result">06 实机成果</a>
+					<a href="#retro">07 复盘与边界</a>
+					<a href="#contribution">附 个人贡献</a>
+				</nav>
+			</div>
+		</section>
+
+		<main class="zm-main" id="main-content">
+			<section class="zm-section">
+				<div class="zm-wrap zm-case-body">
+
+					<div class="zm-actions" style="margin-top:0; margin-bottom:var(--sp-4);">
+						<a href="https://suilian520.itch.io/my-fish-can-fight" class="zm-btn zm-btn--solid">在 itch.io 试玩</a>
+						<a href="https://github.com/suilian520/my-fish-can-fight" class="zm-text-link">查看源码仓库 →</a>
+					</div>
+					<p class="zm-section-meta" style="margin:0 0 var(--sp-6);">同一个命题还有另一个版本：<a href="fish-zaoshijie.html" style="color:var(--zm-amber-bright); border-bottom:1px solid rgba(232,168,124,0.36);">造世界 3D 版（技能卡 + 数值向） →</a></p>
+
+					<figure class="zm-figure">
+						<img src="../images/cover-fish-pixel.webp" width="2000" height="1125" loading="lazy" alt="我的鱼会打人 · 像素版封面" />
+						<figcaption>像素版封面主视觉：粗轮廓 16-bit 风格与「活鱼当弹药」核心反差。</figcaption>
+					</figure>
+
+					<div class="zm-case-step" id="overview">
+						<span class="zm-step-tag">00 / 项目概述</span>
 						<h2>这是什么，我负责什么</h2>
 						<p>你坐在一条小木船上，海里的僵尸鱼人持续往船上爬，而你的弹药是刚钓上来的鱼。单人模式一个人又捞又砸；双人模式里 P1 只负责捞、P2 只负责砸，两个人共用一个鱼篓。</p>
 						<p><strong>我的角色：全流程单人开发。</strong>玩法与数值、像素渲染管线、全部程序实现、WebAudio 音效合成、发布与文案。AI 用在代码与素材的快速迭代上，所有取舍由我判断。</p>
-						<div class="pf-quote">
-							这个项目真正的工作量分成三块：<strong>把一个几何图形原型改造成真正的像素画面</strong>、
-							<strong>用数值把「捞」和「砸」的节奏咬合起来</strong>、<strong>在五天里被推翻四次之后仍然按时上线</strong>。
+						<div class="zm-case-quote">
+							这个项目真正的工作量分成三块：<strong>把一个几何图形原型改造成真正的像素画面</strong>、<strong>用数值把「捞」和「砸」的节奏咬合起来</strong>、<strong>在五天里被推翻四次之后仍然按时上线</strong>。
 						</div>
 					</div>
 
-					<!-- 01 -->
-					<div class="pf-step" id="origin">
-						<span class="pf-step-no">01 / 创意来源与问题发现</span>
+					<div class="zm-case-step" id="origin">
+						<span class="zm-step-tag">01 / 创意来源与问题发现</span>
 						<h2>核心命题：弹药是敌人</h2>
 						<p>灵感来自一次反套路混搭：塔防的紧张感来自资源管理，垂钓的节奏感来自等待与收获。把两者叠在一起，一局游戏的全部内容就是一个闭环：</p>
-						<pre style="background:#f6f8f9;border:1px solid rgba(33,41,49,.12);border-radius:5px;padding:1rem;overflow-x:auto;font-size:.82rem;line-height:1.7;color:#3d454e;">海里游的鱼 →（P1 用鱼叉捞）→ 公共鱼篓 →（P2 砸回去）→ 僵尸鱼人
+						<pre class="zm-pre" tabindex="0">海里游的鱼 →（P1 用鱼叉捞）→ 公共鱼篓 →（P2 砸回去）→ 僵尸鱼人
                   ↑                                   │
                   └────────── 船被啃，耐久下降 ←──────┘</pre>
 						<p>这个循环的关键在于：<strong>你砸出去的是从海里捞上来的活鱼，篓里每一条都不一样</strong>。扔鲨鱼能当场拆掉鱼骑士，小飞鱼正中双倍伤害，刺豚能拆家，咸鱼会留一朵臭云把怪熏跑。</p>
@@ -106,39 +190,41 @@
 						<p>我判断问题不在「画得丑」，而在<b>分辨率与轮廓</b>：缺少统一轮廓和受限色板，视觉就会糊成一片。所以方向定成——<strong>不改一个字的游戏逻辑，只替换渲染管线</strong>。</p>
 					</div>
 
-					<!-- 02 -->
-					<div class="pf-step" id="goal">
-						<span class="pf-step-no">02 / 设计目标与方案选择</span>
+					<div class="zm-case-step" id="goal">
+						<span class="zm-step-tag">02 / 设计目标与方案选择</span>
 						<h2>为什么是「降分辨率再放大」，不是「重画素材」</h2>
-						<p><strong>目标：</strong> 任天堂 16 位卡通的观感（高饱和、粗轮廓、圆润夸张），海洋部分参考《潜水员戴夫》的分层渐变与贱萌表情。</p>
-						<table class="pf-table">
-							<thead><tr><th>方案</th><th>为什么放弃 / 采用</th></tr></thead>
-							<tbody>
-								<tr><td>重画全部美术资源</td><td>900 行绘制代码要全部推倒，工期不可控，还会引入贴图加载与体积问题</td></tr>
-								<tr><td>引后处理库 / 滤镜插件</td><td>零依赖约束下没有插件可用；引库就破坏了「单文件双击即玩」</td></tr>
-								<tr><td>降到 480×270（×2）</td><td>像素不够粗，看不出 16-bit 味道</td></tr>
-								<tr><td><strong>960×540 → 320×180 → 最近邻 ×3</strong></td><td><strong>采用。</strong>320×180 是 16:9 的经典低分辨率，×3 是整数倍，不会出现半像素</td></tr>
-							</tbody>
-						</table>
+						<p><strong>目标：</strong>任天堂 16 位卡通的观感（高饱和、粗轮廓、圆润夸张），海洋部分参考《潜水员戴夫》的分层渐变与贱萌表情。</p>
+						<div class="zm-table-scroll" tabindex="0">
+							<table class="zm-case-table">
+								<thead><tr><th>方案</th><th>为什么放弃 / 采用</th></tr></thead>
+								<tbody>
+									<tr><td>重画全部美术资源</td><td>900 行绘制代码要全部推倒，工期不可控，还会引入贴图加载与体积问题</td></tr>
+									<tr><td>引后处理库 / 滤镜插件</td><td>零依赖约束下没有插件可用；引库就破坏了「单文件双击即玩」</td></tr>
+									<tr><td>降到 480×270（×2）</td><td>像素不够粗，看不出 16-bit 味道</td></tr>
+									<tr><td><strong>960×540 → 320×180 → 最近邻 ×3</strong></td><td><strong>采用。</strong>320×180 是 16:9 的经典低分辨率，×3 是整数倍，不会出现半像素</td></tr>
+								</tbody>
+							</table>
+						</div>
 						<p>关键技巧：在离屏画布上 <code>ctx.scale(1/SCALE, 1/SCALE)</code>，<strong>原有绘制代码一行都不用改</strong>，坐标系统自动降级到低分辨率空间。</p>
 
 						<h3>把「捞」的速度砍到三分之一</h3>
 						<p>双人模式里三根鱼叉按时针 / 分针 / 秒针命名，数值是反着配的——<b>射程越长，等得越久</b>：</p>
-						<table class="pf-table">
-							<thead><tr><th>鱼叉</th><th>速度</th><th>射程</th><th>定位</th></tr></thead>
-							<tbody>
-								<tr><td>时针</td><td>0.0090</td><td>300</td><td>最近，最快回来</td></tr>
-								<tr><td>分针</td><td>0.0150</td><td>400</td><td>折中</td></tr>
-								<tr><td>秒针</td><td>0.0220</td><td>500</td><td>最远，等得最久</td></tr>
-							</tbody>
-						</table>
+						<div class="zm-table-scroll" tabindex="0">
+							<table class="zm-case-table">
+								<thead><tr><th>鱼叉</th><th>速度</th><th>射程</th><th>定位</th></tr></thead>
+								<tbody>
+									<tr><td>时针</td><td>0.0090</td><td>300</td><td>最近，最快回来</td></tr>
+									<tr><td>分针</td><td>0.0150</td><td>400</td><td>折中</td></tr>
+									<tr><td>秒针</td><td>0.0220</td><td>500</td><td>最远，等得最久</td></tr>
+								</tbody>
+							</table>
+						</div>
 						<p>一趟往返 98 帧 ≈ 1.63 秒。原来只要 0.5 秒——三根叉轮着放，篓子永远是满的，<b>共享鱼篓等于没有共享</b>。出钩速度砍到三分之一之后，「打空一杆」才开始有代价。</p>
 						<p>P1 端还有唯一的「快一点 vs 好一点」取舍——<strong>回收阻力</strong>：捞到鲨鱼最值钱（能当场拆骑士），回收也最慢（0.45，实测 73 帧）；小飞鱼几乎不减速（0.95）。</p>
 					</div>
 
-					<!-- 03 -->
-					<div class="pf-step" id="design">
-						<span class="pf-step-no">03 / 具体设计与制作</span>
+					<div class="zm-case-step" id="design">
+						<span class="zm-step-tag">03 / 具体设计与制作</span>
 						<h2>三层渲染 + 一张查找表 + 一套像素规范</h2>
 
 						<h3>1. 分层：背景层 / 前景层 / 描边层</h3>
@@ -153,42 +239,44 @@
 						<h3>4. 把中文文字踢出低分辨率层</h3>
 						<p>把 <code>ctx.fillText</code> 拦截成 <code>pushText()</code>：绘制时记录当前变换矩阵，等低分辨率合成完成后再在主画布上以原分辨率重绘并加硬描边。中文在 320×180 下会糊成一团墨。</p>
 
-						<h3>5. 像素美术规范（从争吵里长出来的）</h3>
+						<h3>5. 程序化像素造型规范（从反复返工里总结）</h3>
+						<p>以下五条约束的是 Canvas 程序化绘制、再经 320×180 像素化管线输出的侧面造型（非外部手绘 PNG 精灵图），确保低分辨率下轮廓与表情一眼可读：</p>
 						<ol>
-							<li><b>严格侧面朝左。</b> 有一版鱼人被画成正面站姿、两只眼塞在同一侧，成了恐怖独眼怪，整版推翻。</li>
-							<li><b>轮廓优先。</b> 轮廓清晰、阴影干净，一个角色在一个尺寸里最多四个主色。</li>
-							<li><b>贱萌表情。</b> 眯缝眼压着上眼睑 + 一颗歪大门牙 + 单边挑起的嘴角。参考《潜水员戴夫》——不是凶，是欠揍。</li>
-							<li><b>侧面比例。</b> 侧视图只能看到一只眼睛的一部分，不能画成两只。</li>
+							<li><b>严格侧面朝左。</b>有一版鱼人被画成正面站姿、两只眼塞在同一侧，成了恐怖独眼怪，整版推翻。</li>
+							<li><b>轮廓优先。</b>轮廓清晰、阴影干净，一个角色在一个尺寸里最多四个主色。</li>
+							<li><b>贱萌表情。</b>眯缝眼压着上眼睑 + 一颗歪大门牙 + 单边挑起的嘴角。参考《潜水员戴夫》——不是凶，是欠揍。</li>
+							<li><b>侧面比例。</b>侧视图只能看到一只眼睛的一部分，不能画成两只。</li>
 							<li><b>站在水里的怪，脚踝以下要被水波盖住</b>，脚边撒 2~3 个白色浪花点，否则看着像站在玻璃上。</li>
 						</ol>
 
 						<h3>6. 敌人与 Boss</h3>
-						<table class="pf-table">
-							<thead><tr><th>敌人</th><th>特征</th><th>数值 / 行为</th></tr></thead>
-							<tbody>
-								<tr><td>咸鱼僵尸</td><td>鱼头人身、平举双臂、头顶插半根鱼骨</td><td>40 血，移速 1.0~1.4</td></tr>
-								<tr><td>铁桶鱼人</td><td>头扣歪水桶，桶顶插一朵鲜红玫瑰</td><td>硬抗除鲨鱼 / 咸鱼之外的 3 次攻击</td></tr>
-								<tr><td>鱼人鱼骑士</td><td>骑鱼、握长矛</td><td>被打散分裂成持矛咸鱼 + 一条普通咸鱼</td></tr>
-								<tr><td>美鱼人</td><td>随时在展示肌肉，尾巴特别大</td><td>召唤 3 只咸鱼僵尸，只往下沉 26~38px</td></tr>
-								<tr><td>滑翔绿超人</td><td>从天上滑过来</td><td>不吃地面碰撞</td></tr>
-								<tr><td>深水石像堡（Boss）</td><td>章鱼哥的房子：复活节岛石像造型、绿苔色</td><td>450 血，每 24 杀一波</td></tr>
-							</tbody>
-						</table>
+						<div class="zm-table-scroll" tabindex="0">
+							<table class="zm-case-table">
+								<thead><tr><th>敌人</th><th>特征</th><th>数值 / 行为</th></tr></thead>
+								<tbody>
+									<tr><td>咸鱼僵尸</td><td>鱼头人身、平举双臂、头顶插半根鱼骨</td><td>40 血，移速 1.0~1.4</td></tr>
+									<tr><td>铁桶鱼人</td><td>头扣歪水桶，桶顶插一朵鲜红玫瑰</td><td>硬抗除鲨鱼 / 咸鱼之外的 3 次攻击</td></tr>
+									<tr><td>鱼人鱼骑士</td><td>骑鱼、握长矛</td><td>被打散分裂成持矛咸鱼 + 一条普通咸鱼</td></tr>
+									<tr><td>美鱼人</td><td>随时在展示肌肉，尾巴特别大</td><td>召唤 3 只咸鱼僵尸，只往下沉 26~38px</td></tr>
+									<tr><td>滑翔绿超人</td><td>从天上滑过来</td><td>不吃地面碰撞</td></tr>
+									<tr><td>深水石像堡（Boss）</td><td>章鱼哥的房子：复活节岛石像造型、绿苔色</td><td>450 血，每 24 杀一波</td></tr>
+								</tbody>
+							</table>
+						</div>
 
 						<h3>7. 难度曲线</h3>
-						<pre style="background:#f6f8f9;border:1px solid rgba(33,41,49,.12);border-radius:5px;padding:1rem;overflow-x:auto;font-size:.82rem;line-height:1.7;color:#3d454e;">const WAVE_MUL = 1.6;
+						<pre class="zm-pre" tabindex="0">const WAVE_MUL = 1.6;
 敌上限 = min(16, (4 + floor(分数 / 40) * 2) * WAVE_MUL)
 Boss 上限 = 1 + floor(分数 / 100)</pre>
 						<p>怪物移速整体 ×1.2 是后来单独加的——不是加血量，而是加压迫感。<b>血厚只会让打击变钝，走快才会让人慌。</b></p>
 					</div>
 
-					<!-- 04 -->
-					<div class="pf-step" id="problems">
-						<span class="pf-step-no">04 / 遇到的问题与解决</span>
+					<div class="zm-case-step" id="problems">
+						<span class="zm-step-tag">04 / 遇到的问题与解决</span>
 						<h2>六个真实卡点，全部来自开发记录</h2>
 						<p>下面每一条都能在仓库的 <code>文档/设计思路.md</code> 和 <code>文档/开发日志.md</code> 里找到原始记录。</p>
 
-						<div class="pf-issue">
+						<div class="zm-issue">
 							<h4>① 鱼打到怪会「穿膜」</h4>
 							<dl>
 								<dt>现象</dt><dd>投掷物明明打中敌人，却直接穿过去不判定。</dd>
@@ -197,7 +285,7 @@ Boss 上限 = 1 + floor(分数 / 100)</pre>
 							</dl>
 						</div>
 
-						<div class="pf-issue">
+						<div class="zm-issue">
 							<h4>② 三根鱼叉不对称，我改错了对象</h4>
 							<dl>
 								<dt>现象</dt><dd>三根叉的扫描起点没对齐船底，左右不对称，看起来像歪的。</dd>
@@ -207,7 +295,7 @@ Boss 上限 = 1 + floor(分数 / 100)</pre>
 							</dl>
 						</div>
 
-						<div class="pf-issue">
+						<div class="zm-issue">
 							<h4>③ 备弹一条条排在甲板上，看不清剩几条</h4>
 							<dl>
 								<dt>现象</dt><dd>鱼获按数量平铺在甲板，占地方，读不出「篓满了」还是「篓空了」。</dd>
@@ -215,7 +303,7 @@ Boss 上限 = 1 + floor(分数 / 100)</pre>
 							</dl>
 						</div>
 
-						<div class="pf-issue">
+						<div class="zm-issue">
 							<h4>④ 投出去的鱼不像「飞出去」</h4>
 							<dl>
 								<dt>现象</dt><dd>鱼从篓里消失、半空出现，像瞬移。</dd>
@@ -223,7 +311,7 @@ Boss 上限 = 1 + floor(分数 / 100)</pre>
 							</dl>
 						</div>
 
-						<div class="pf-issue">
+						<div class="zm-issue">
 							<h4>⑤ 运行中卡顿</h4>
 							<dl>
 								<dt>现象</dt><dd>出现过两次明显的运行中卡顿。</dd>
@@ -231,35 +319,36 @@ Boss 上限 = 1 + floor(分数 / 100)</pre>
 							</dl>
 						</div>
 
-						<div class="pf-issue">
-							<h4>⑥ 音效被当场判「开除」</h4>
+						<div class="zm-issue">
+							<h4>⑥ 初版音效反馈失衡与事件绑定错位</h4>
 							<dl>
-								<dt>现象</dt><dd>第一版音效被评价为「很菜」；返工时还出过一次事故——钓鱼音效和投掷音效写反了。</dd>
+								<dt>现象</dt><dd>第一版音效层次单一、缺乏打击反馈；返工过程中还出现过钓鱼音效与投掷音效绑定写反的事故。</dd>
 								<dt>结论</dt><dd>定下三条原则：<b>钓鱼要淡</b>（准备工作不需要存在感）；<b>投掷必须响</b>（玩家自己按下去的，反馈不足就像没打中）；<b>鲨鱼拖人</b>要像「一口闷」的咀嚼声，不是水花声。全部 WebAudio 实时合成，没有一个音频文件——单文件分发才成立。</dd>
 							</dl>
 						</div>
 					</div>
 
-					<!-- 05 -->
-					<div class="pf-step" id="iterate">
-						<span class="pf-step-no">05 / 测试、调整与迭代</span>
+					<div class="zm-case-step" id="iterate">
+						<span class="zm-step-tag">05 / 测试、调整与迭代</span>
 						<h2>五天，四轮推翻，三次数值回调</h2>
 
 						<h3>改动轨迹</h3>
-						<table class="pf-table">
-							<thead><tr><th>日期</th><th>发生了什么</th></tr></thead>
-							<tbody>
-								<tr><td>11-25</td><td>立项像素化；主角定为戴草帽的黄色小鸡；美术线定调「贱萌」；第一版敌人因侧视图被画成正面而全部作废</td></tr>
-								<tr><td>11-26</td><td>鱼人整版推翻两次，立下规矩「大改必须新建独立绘制模块」；铁桶 / 美鱼人 / 鱼骑士逐个过审，每个打回 2~4 次；难度三连调；音效返工</td></tr>
-								<tr><td>11-27</td><td>Boss 血量第三次下调；部署 ModelScope；发布 itch.io；下午开始做双人模式</td></tr>
-								<tr><td>11-28</td><td>写像素画交接流程，项目告一段落</td></tr>
-								<tr><td>11-29</td><td>补投掷动画；修掉三个由编译期常量 <code>DUO_LAYOUT</code> 引起的连锁 bug</td></tr>
-							</tbody>
-						</table>
+						<div class="zm-table-scroll" tabindex="0">
+							<table class="zm-case-table">
+								<thead><tr><th>日期</th><th>发生了什么</th></tr></thead>
+								<tbody>
+									<tr><td>11-25</td><td>立项像素化；主角定为戴草帽的黄色小鸡；美术线定调「贱萌」；第一版敌人因侧视图被画成正面而全部作废</td></tr>
+									<tr><td>11-26</td><td>鱼人程序化绘制整版推翻两次，立下规矩「大改必须新建独立绘制模块」；铁桶 / 美鱼人 / 鱼骑士的程序化像素造型逐个过审（每个打回 2~4 次）；难度三连调；音效返工</td></tr>
+									<tr><td>11-27</td><td>Boss 血量第三次下调；部署 ModelScope；发布 itch.io；下午开始做双人模式</td></tr>
+									<tr><td>11-28</td><td>写像素画交接流程，项目告一段落</td></tr>
+									<tr><td>11-29</td><td>补投掷动画；修掉三个由编译期常量 <code>DUO_LAYOUT</code> 引起的连锁 bug</td></tr>
+								</tbody>
+							</table>
+						</div>
 
 						<h3>数值怎么被磨出来的</h3>
 						<ul>
-							<li><b>Boss 血量改过三次：600 → 520 → 450。</b> 原话是「我承认我之前太飘了」。Boss 不吃全局倍率——房子 300 血加停船砸船，开局两只就拆不动了。</li>
+							<li><b>Boss 血量改过三次：600 → 520 → 450。</b>前两轮数值预估偏高，实测压迫感失控——Boss 不吃全局倍率，房子 300 血加停船砸船，开局两只就拆不动了。</li>
 							<li><b>怪物整体移速 ×1.2</b> 是单独加的，不动血量——让压力来自速度而不是厚度。</li>
 							<li><b>铁桶从「免疫」改成「硬抗 3 次」</b>，给它一个可以被计算的上限，而不是一句「打不动」。</li>
 						</ul>
@@ -270,23 +359,22 @@ Boss 上限 = 1 + floor(分数 / 100)</pre>
 							<li><b>画面验证：</b>无头 Edge <code>--headless=new --virtual-time-budget=6000 --screenshot</code>，配强制 <code>for(...) update()</code> 的测试页，让敌人在无头环境里也真的出现。</li>
 							<li><b>数据验证：</b>仓库 <code>工具/实机自测/</code> 下有 13 个探针脚本（fps / soak / spam / duo-verify / throw-nums…），把「手感」换成可比较的数字。</li>
 						</ol>
-						<div class="pf-note">
+						<div class="zm-case-note">
 							<strong>一条踩坑记录：</strong>无头浏览器里 <code>performance.now()</code> 恒为 0、rAF 只触发 4 次，浏览器侧计时完全不可信；性能数字必须另找环境量。
 						</div>
 					</div>
 
-					<!-- 06 -->
-					<div class="pf-step" id="result">
-						<span class="pf-step-no">06 / 最终成果</span>
+					<div class="zm-case-step" id="result">
+						<span class="zm-step-tag">06 / 最终成果</span>
 						<h2>可以现在就点开玩</h2>
 
-						<figure class="pf-figure">
-							<img src="../images/game-shot-1v1.png" alt="双人模式实机截图" />
+						<figure class="zm-figure">
+							<img src="../images/game-shot-1v1.png" width="1000" height="620" loading="lazy" alt="双人模式实机截图" />
 							<figcaption>双人模式：船居中，三根鱼叉成扇形覆盖水域，P1 捞、P2 砸，共用一个竹篓。</figcaption>
 						</figure>
 
-						<figure class="pf-figure">
-							<img src="../images/game-shot-solo.png" alt="单人模式实机截图" />
+						<figure class="zm-figure">
+							<img src="../images/game-shot-solo.png" width="1000" height="620" loading="lazy" alt="单人模式实机截图" />
 							<figcaption>单人模式：自动鱼竿替玩家完成「捞」，HUD 显示耐久、分数、波次与篓内鱼获。</figcaption>
 						</figure>
 
@@ -298,71 +386,58 @@ Boss 上限 = 1 + floor(分数 / 100)</pre>
 						</ul>
 					</div>
 
-					<!-- 07 -->
-					<div class="pf-step" id="retro">
-						<span class="pf-step-no">07 / 复盘与边界</span>
+					<div class="zm-case-step" id="retro">
+						<span class="zm-step-tag">07 / 复盘与边界</span>
 						<h2>项目自带的教训清单</h2>
 						<p>项目结束时我写了一份教训清单，原文照抄：</p>
 						<ol>
-							<li><b>先确认对方在玩哪个文件。</b> 曾经连续几轮把修复打在一个没被打开的文件上，还用截图和录屏「证明」修好了。</li>
-							<li><b>症状 ≠ 方案。</b> 说「不对称」不代表要把船居中；先问一句「你指的是哪个点为准」。</li>
-							<li><b>动画要能被量出来。</b> 位移、角度、帧数写进日志，别靠「我感觉动起来了」。</li>
+							<li><b>先确认对方在玩哪个文件。</b>曾经连续几轮把修复打在一个没被打开的文件上，还用截图和录屏「证明」修好了。</li>
+							<li><b>症状 ≠ 方案。</b>说「不对称」不代表要把船居中；先问一句「你指的是哪个点为准」。</li>
+							<li><b>动画要能被量出来。</b>位移、角度、帧数写进日志，别靠「我感觉动起来了」。</li>
 						</ol>
-						<p><b>真实边界：</b>敌人和 Boss 目前仍是几何图形，没做完精灵化；本地双人协作的「淘金式」分工玩法还只是规划。这两项写在下一步，不算已完成。</p>
+						<p><b>真实边界：</b>敌人和 Boss 目前由 Canvas 程序化几何绘制经 320×180 管线像素化呈现，尚未替换为独立手绘多帧精灵表（Sprite Sheet）；本地双人协作的「淘金式」分工玩法还只是规划。这两项写在下一步，不算已完成。</p>
 					</div>
 
-					<!-- 贡献表 -->
-					<div class="pf-step" id="contribution">
-						<span class="pf-step-no">附 / 个人贡献与 AI 使用说明</span>
+					<div class="zm-case-step" id="contribution">
+						<span class="zm-step-tag">附 / 个人贡献与 AI 使用说明</span>
 						<h2>哪些是我做的</h2>
-						<table class="pf-table">
-							<thead><tr><th>环节</th><th>说明</th></tr></thead>
-							<tbody>
-								<tr><td>个人原创</td><td>核心命题（弹药是敌人）、四种鱼的功能定位、三根鱼叉的速度 / 射程 / 回收阻力、敌人与 Boss 设计、像素美术规范五条、像素管线技术选型、全部数值取舍</td></tr>
-								<tr><td>AI 辅助</td><td>补丁脚本、探针脚本与文档的快速迭代，部分像素素材初稿；机制判断与验收标准由本人完成</td></tr>
-								<tr><td>外部资源</td><td>无第三方库、无引擎、无外部贴图、无音频文件；音效与 BGM 为 WebAudio 程序化合成</td></tr>
-								<tr><td>个人处理</td><td>侧视图规范校正、命中盒改造、投掷动画、性能优化、无头截图验证、平台发布与文案</td></tr>
-							</tbody>
-						</table>
+						<div class="zm-table-scroll" tabindex="0">
+							<table class="zm-case-table">
+								<thead><tr><th>环节</th><th>说明</th></tr></thead>
+								<tbody>
+									<tr><td>个人原创</td><td>核心命题（弹药是敌人）、四种鱼的功能定位、三根鱼叉的速度 / 射程 / 回收阻力、敌人与 Boss 设计、像素美术规范五条、像素管线技术选型、全部数值取舍</td></tr>
+									<tr><td>AI 辅助</td><td>补丁脚本、探针脚本与文档的快速迭代，部分像素素材初稿；机制判断与验收标准由本人完成</td></tr>
+									<tr><td>外部资源</td><td>无第三方库、无引擎、无外部贴图、无音频文件；音效与 BGM 为 WebAudio 程序化合成</td></tr>
+									<tr><td>个人处理</td><td>侧视图规范校正、命中盒改造、投掷动画、性能优化、无头截图验证、平台发布与文案</td></tr>
+								</tbody>
+							</table>
+						</div>
 					</div>
 
-					<div class="pf-pager">
-						<a href="imposter-hero.html">← 上一个：王国发钱啦</a>
-						<a href="chuanwaishan.html">下一个：川外山上 →</a>
-					</div>
+					<nav class="zm-pager" aria-label="案例切换">
+						<a href="fish-zaoshijie.html">← 上一个：造世界 3D 版</a>
+						<a href="moth-eaten-dream.html">下一个：蛀梦 · Moth-Eaten Dream →</a>
+					</nav>
 
-				</section>
+				</div>
+			</section>
+		</main>
 
+		<footer class="zm-footer">
+			<div class="zm-wrap">
+				<div class="zm-footer-grid">
+					<div><h3>位置</h3><p>中国 · 上海</p></div>
+					<div><h3>状态</h3><p>求职 / 实习沟通中</p></div>
+					<div><h3>邮箱</h3><p><a href="mailto:superpigma@outlook.com">superpigma@outlook.com</a></p></div>
+					<div><h3>代码仓库</h3><p><a href="https://github.com/suilian520" aria-label="访问 GitHub 主页">GitHub · @suilian520</a></p></div>
+				</div>
+				<div class="zm-copy">
+					<span>&copy; suilian520</span>
+					<span>游戏设计与制作作品集 · VER. 01 蛀梦</span>
+				</div>
 			</div>
+		</footer>
 
-			<div id="copyright">
-				<ul><li>&copy; suilian520</li><li>Design: <a href="https://html5up.net">HTML5 UP</a></li></ul>
-			</div>
-
-		</div>
-
-		<script src="../assets/js/jquery.min.js"></script>
-		<script src="../assets/js/browser.min.js"></script>
-		<script src="../assets/js/breakpoints.min.js"></script>
-		<script src="../assets/js/util.js"></script>
-		<script src="../assets/js/main.js"></script>
-		<script>
-		(function () {
-			var b = document.body;
-			function show() { if (b) b.classList.remove('is-preload'); }
-			if (document.readyState !== 'loading') { show(); }
-			else { document.addEventListener('DOMContentLoaded', show); }
-			setTimeout(show, 1200);
-			document.querySelectorAll('#nav li.has-sub > a').forEach(function (a) {
-				a.addEventListener('click', function (e) {
-					if (window.matchMedia('(hover: none)').matches) {
-						var li = a.parentElement;
-						if (!li.classList.contains('open')) { e.preventDefault(); li.classList.add('open'); }
-					}
-				});
-			});
-		})();
-		</script>
-
+		<script src="../assets/js/zhumeng.js?v=3"></script>
 	</body>
 </html>

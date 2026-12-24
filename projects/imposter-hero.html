@@ -1,179 +1,258 @@
 ﻿<!DOCTYPE HTML>
-<!--
-	项目案例 · 王国发钱啦 · 勇者快出发
-	Massively by HTML5 UP
--->
-<html>
+<html lang="zh-CN">
 	<head>
 		<title>王国发钱啦 · 勇者快出发 · 项目案例 | suilian520</title>
 		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+		<meta name="color-scheme" content="dark" />
+		<meta name="theme-color" content="#0c0910" />
 		<meta name="description" content="《王国发钱啦 · 勇者快出发》项目案例：用剧情钩子替代数值系统的荒诞叙事设计、四选项对话、道具反制，以及一次换名换封面把启动量做到 43 倍的上架复盘。" />
-		<meta name="theme-color" content="#212931" />
+		<link rel="canonical" href="https://suilian520.pages.dev/projects/imposter-hero.html" />
+		<meta property="og:type" content="article" />
+		<meta property="og:title" content="王国发钱啦 · 勇者快出发 · 项目案例 | suilian520" />
+		<meta property="og:description" content="去掉战力面板的荒诞叙事互动：四选项对话、道具钩子与三件套改版启动 12 → 518。" />
+		<meta property="og:url" content="https://suilian520.pages.dev/projects/imposter-hero.html" />
+		<meta property="og:image" content="https://suilian520.pages.dev/images/cover-wangguo.jpg" />
+		<meta name="twitter:card" content="summary_large_image" />
 		<link rel="icon" type="image/svg+xml" href="../favicon.svg" />
-		<link rel="stylesheet" href="../assets/css/main.css" />
-		<link rel="stylesheet" href="../assets/css/portfolio.css?v=7" />
-		<noscript><link rel="stylesheet" href="../assets/css/noscript.css" /></noscript>
+		<link rel="stylesheet" href="../assets/css/zhumeng.css?v=6" />
 	</head>
-	<body class="is-preload">
+	<body class="zm-body">
 
-		<div id="wrapper" class="fade-in">
+		<a class="zm-skip" href="#main-content">跳到主内容</a>
 
-			<header id="header">
-				<a href="../index.html" class="logo">suilian520</a>
-			</header>
+		<div class="zm-wipe" id="zm-wipe" aria-hidden="true">
+			<div class="zm-wipe-inner">
+				<span class="zm-wipe-code">项目案例</span>
+				<span class="zm-wipe-name">王国发钱啦 · 勇者快出发</span>
+				<span class="zm-wipe-bar"></span>
+			</div>
+		</div>
 
-			<nav id="nav">
-				<ul class="links">
+		<header class="zm-topbar is-solid">
+			<div class="zm-nav-left">
+				<nav aria-label="主导航">
+					<ul class="zm-nav-links">
+						<li><a class="zm-nav-link" href="../index.html">首页</a></li>
+						<li class="zm-has-sub">
+							<a class="zm-nav-link is-active" href="../projects.html">项目集 <span class="zm-caret" aria-hidden="true">▾</span></a>
+							<ul class="zm-sub">
+								<li><a href="../projects.html#shipped">核心实机项目（2）</a></li>
+								<li><a href="fish-zaoshijie.html">我的鱼会打人 · 造世界版</a></li>
+								<li><a href="fish-slap-defense.html">我的鱼会打人 · 像素版</a></li>
+								<li class="sep"><a href="../projects.html#concepts">概念策划与预演（1）</a></li>
+								<li><a href="moth-eaten-dream.html">蛀梦 · Moth-Eaten Dream</a></li>
+								<li class="sep"><a href="../projects.html#archive">早期平台练习归档（2）</a></li>
+							</ul>
+						</li>
+						<li class="zm-has-sub">
+							<a class="zm-nav-link" href="../skills.html">能力索引 <span class="zm-caret" aria-hidden="true">▾</span></a>
+							<ul class="zm-sub">
+								<li><a href="../skills.html">全部能力</a></li>
+								<li class="sep"><a href="../skills.html#s1">01 创意与玩法设计</a></li>
+								<li><a href="../skills.html#s2">02 视觉与美术设计</a></li>
+								<li><a href="../skills.html#s3">03 系统与内容设计</a></li>
+								<li><a href="../skills.html#s4">04 技术实现与问题解决</a></li>
+							</ul>
+						</li>
+					</ul>
+				</nav>
+			</div>
+
+			<a class="zm-brand" href="../index.html">suilian520</a>
+
+			<div class="zm-nav-right">
+				<a class="zm-nav-cta" href="mailto:superpigma@outlook.com">邮件联系</a>
+				<a class="zm-icon-btn" href="https://github.com/suilian520" aria-label="访问 GitHub 主页">
+					<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 8.36 22.91c.58.1.79-.25.79-.56v-2.16c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.96 10.96 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.4-5.26 5.68.41.36.78 1.06.78 2.13v3.16c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
+				</a>
+				<button class="zm-menu-btn" id="zm-menu-btn" type="button" aria-expanded="false" aria-controls="zm-drawer" aria-label="打开菜单">
+					<svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+				</button>
+			</div>
+		</header>
+
+		<div class="zm-drawer" id="zm-drawer" role="dialog" aria-modal="true" aria-label="站点导航" aria-hidden="true">
+			<div class="zm-drawer-backdrop" id="zm-drawer-backdrop"></div>
+			<aside class="zm-drawer-panel">
+				<div class="zm-drawer-head">
+					<span class="zm-brand">suilian520</span>
+					<button class="zm-icon-btn" id="zm-drawer-close" type="button" aria-label="关闭菜单">
+						<svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+					</button>
+				</div>
+				<ul class="zm-drawer-nav">
 					<li><a href="../index.html">首页</a></li>
-					<li class="has-sub">
-						<a href="../projects.html">项目集 ▾</a>
-						<ul class="sub">
-							<li><a href="../projects.html#shipped">已落地项目（4）</a></li>
-							<li><a href="../projects/fish-zaoshijie.html">我的鱼会打人 · 造世界版</a></li>
-							<li><a href="../projects/imposter-hero.html">王国发钱啦</a></li>
-							<li><a href="../projects/fish-slap-defense.html">我的鱼会打人 · 像素版</a></li>
-							<li><a href="../projects/chuanwaishan.html">川外山上</a></li>
-							<li class="sep"><a href="../projects.html#concepts">概念策划与预演（1）</a></li>
-							<li><a href="../projects/moth-eaten-dream.html">蛀梦 · Moth-Eaten Dream</a></li>
+					<li>
+						<a href="../projects.html">项目集</a>
+						<ul class="zm-drawer-sub">
+							<li><a href="fish-zaoshijie.html">我的鱼会打人 · 造世界版</a></li>
+							<li><a href="fish-slap-defense.html">我的鱼会打人 · 像素版</a></li>
+							<li><a href="moth-eaten-dream.html">蛀梦 · 概念策划</a></li>
+							<li><a class="is-active" href="../projects.html#archive">早期平台练习归档（2）</a></li>
 						</ul>
 					</li>
-					<li class="has-sub">
-						<a href="../skills.html">能力索引 ▾</a>
-						<ul class="sub">
-							<li><a href="../skills.html">全部能力</a></li>
-							<li class="sep"><a href="../skills.html#s1">01 创意与玩法设计</a></li>
-							<li><a href="../skills.html#s2">02 视觉与美术设计</a></li>
-							<li><a href="../skills.html#s3">03 系统与内容设计</a></li>
-							<li><a href="../skills.html#s4">04 技术实现与问题解决</a></li>
-						</ul>
-					</li>
+					<li><a href="../skills.html">能力索引</a></li>
+					<li><a href="mailto:superpigma@outlook.com">邮件联系</a></li>
+					<li><a href="https://github.com/suilian520">GitHub</a></li>
 				</ul>
-				<ul class="icons">
-					<li><a href="https://github.com/suilian520" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
-					<li><a href="mailto:superpigma@outlook.com" class="icon solid fa-envelope"><span class="label">Email</span></a></li>
-				</ul>
-			</nav>
+			</aside>
+		</div>
 
-			<div id="main">
+		<section class="zm-page-head">
+			<div class="zm-wrap">
+				<nav class="zm-crumb" aria-label="面包屑导航">
+					<a href="../projects.html#archive">项目集 · 早期练习归档</a>
+					<span aria-hidden="true">/</span>
+					<span>王国发钱啦 · 勇者快出发</span>
+				</nav>
+				<div class="zm-case-head-meta">
+					<span class="zm-pill">早期平台练习归档 · 启动 518</span>
+					<span class="zm-section-meta">玩法与叙事策划 / 上架迭代</span>
+				</div>
+				<h1 class="zm-h1">王国发钱啦 · 勇者快出发</h1>
+				<p class="zm-lead" style="margin-bottom:0;">荒诞叙事互动。你顶着一张勇者的皮混进怪物堆里，靠嘴、靠道具、靠一群动物朋友，去第三届魔王选举里抠选票。没有战斗力，没有血量条。</p>
 
-				<section class="pf-section">
-
-					<span class="pf-kicker">项目案例 02 · 已上线</span>
-					<h1 class="pf-h2" style="font-size:2.3rem;">王国发钱啦<br />勇者快出发</h1>
-					<p class="pf-lead">荒诞叙事互动。你顶着一张勇者的皮混进怪物堆里，靠嘴、靠道具、靠一群动物朋友，去第三届魔王选举里抠选票。没有战斗力，没有血量条。</p>
-
-					<div class="pf-stats">
-						<div><strong>518</strong><span>启动次数</span></div>
-						<div><strong>12 → 518</strong><span>改名换封面后</span></div>
-						<div><strong>1</strong><span>结局</span></div>
-						<div><strong>≈15 分钟</strong><span>单局时长</span></div>
-						<div><strong>0</strong><span>战力 / 血量面板</span></div>
+				<dl class="zm-tldr" aria-label="30 秒项目速览">
+					<div class="zm-tldr-item">
+						<dt>核心结论</dt>
+						<dd>刻意取消战力与血量面板，用无最优解的四选项对话、道具剧情钩子与 NPC 记忆，驱动 15 分钟高密度荒诞叙事。</dd>
 					</div>
-
-					<div class="pf-actions" style="margin-bottom:1rem;">
-						<a href="https://github.com/suilian520" class="pf-btn">GitHub</a>
+					<div class="zm-tldr-item">
+						<dt>我的职责</dt>
+						<dd>一人完成世界观规则、事件与四选项结构、道具反制链、全部文案，以及三轮命名、简介与封面联动迭代。</dd>
 					</div>
+					<div class="zm-tldr-item">
+						<dt>最硬结果</dt>
+						<dd>抖音造世界平台已上线；命名 + 简介 + 封面三件套联动改版后，启动次数由 12 提升至 518（约 43 倍）。</dd>
+					</div>
+				</dl>
 
-					<p style="font-size:.9rem;color:#6c757d;">内部代号《冒牌勇者：游戏不讲武德》；首次上架用名《勇者也要领补贴》。</p>
+				<div class="zm-case-stats">
+					<div><strong>518</strong><span>启动次数</span></div>
+					<div><strong>12 → 518</strong><span>改名换封面后</span></div>
+					<div><strong>1</strong><span>结局</span></div>
+					<div><strong>≈15 分钟</strong><span>单局时长</span></div>
+					<div><strong>0</strong><span>战力 / 血量面板</span></div>
+				</div>
 
-					<figure class="pf-figure">
-						<img src="../images/cover-wangguo.jpg" alt="王国发钱啦 已发布封面" />
+				<nav class="zm-case-toc" aria-label="章节跳转">
+					<a href="#overview">00 概述</a>
+					<a href="#origin">01 创意来源</a>
+					<a href="#goal">02 方案取舍</a>
+					<a href="#design">03 对话与道具钩子</a>
+					<a href="#problems">04 问题与解决</a>
+					<a href="#iterate">05 上架数据复盘</a>
+					<a href="#result">06 最终成果</a>
+					<a href="#retro">07 复盘与边界</a>
+					<a href="#contribution">附 个人贡献</a>
+				</nav>
+			</div>
+		</section>
+
+		<main class="zm-main" id="main-content">
+			<section class="zm-section">
+				<div class="zm-wrap zm-case-body">
+
+					<p class="zm-section-meta" style="margin:0 0 var(--sp-5);">抖音「造世界」平台已上线作品 · 内部代号《冒牌勇者：游戏不讲武德》，首次上架用名《勇者也要领补贴》。</p>
+
+					<figure class="zm-figure">
+						<img src="../images/cover-wangguo.jpg" width="787" height="517" loading="lazy" alt="王国发钱啦 已发布封面" />
 						<figcaption>已发布封面。双行标题给「钩子 + 动作」，角色背影给代入位，白鹅是设计里「某些鹅会认识你」的埋梗。</figcaption>
 					</figure>
 
-					<!-- 00 -->
-					<div class="pf-step" id="overview">
-						<span class="pf-step-no">00 / 项目概述</span>
+					<div class="zm-case-step" id="overview">
+						<span class="zm-step-tag">00 / 项目概述</span>
 						<h2>这是什么，我负责什么</h2>
 						<p>玩家是个假勇者，在怪物的世界里混选票。一路上遇到的每个荒诞困境都能用四种方式解决——忽悠、威吓、编来历、顺手——而这些选择会被人记住，最后变成动物朋友手里的票。</p>
 						<p><strong>我的角色：设计 + 文本 + 上架，全部一人。</strong>世界观规则、事件与选项、道具钩子、全部文案、封面与命名迭代，都由我完成。</p>
-						<div class="pf-quote">
-							这个项目最值钱的两件事：<strong>用剧情钩子替代了数值系统</strong>，
-							<strong>以及一次换名换封面把启动量从 12 做到 518</strong>。
+						<div class="zm-case-quote">
+							这个项目最核心的两处验证：<strong>用剧情钩子替代了数值系统</strong>，<strong>以及一次换名换封面把启动量从 12 做到 518</strong>。
 						</div>
 					</div>
 
-					<!-- 01 -->
-					<div class="pf-step" id="origin">
-						<span class="pf-step-no">01 / 创意来源与问题发现</span>
+					<div class="zm-case-step" id="origin">
+						<span class="zm-step-tag">01 / 创意来源与问题发现</span>
 						<h2>如果玩家根本不想当英雄</h2>
 						<p>绝大多数冒险游戏都假设一件事：玩家愿意当英雄。装备系统、等级、战力面板，全都建立在这个假设上——你变强，所以你配得上结局。</p>
 						<p>我想验证一个相反的前提：<strong>如果玩家根本不想当英雄，只是想混进去捞一笔呢？</strong></p>
 						<p>那么整套数值系统就失效了——因为「变强」不再是目标，「变得有办法」才是。这直接决定了后面的两个设计决定：去掉战力与血量面板，把装备从「数值物件」改成「剧情钩子」。</p>
-						<div class="pf-quote">
+						<div class="zm-case-quote">
 							目标体验：笑着走完一局，回头发现「我刚才居然靠胡说八道赢了」。
 						</div>
 					</div>
 
-					<!-- 02 -->
-					<div class="pf-step" id="goal">
-						<span class="pf-step-no">02 / 设计目标与方案选择</span>
+					<div class="zm-case-step" id="goal">
+						<span class="zm-step-tag">02 / 设计目标与方案选择</span>
 						<h2>弱化数值，把资源全投在钩子上</h2>
-						<table class="pf-table">
-							<thead><tr><th>方案</th><th>为什么不选 / 选</th></tr></thead>
-							<tbody>
-								<tr><td>完整装备系统 + 商店 + 成长曲线</td><td>一有数值玩家就会去刷，而不是去看桥段，和「服务剧情」的目标正面冲突</td></tr>
-								<tr><td>战斗力 / 生命值面板</td><td>会让玩家用「打得过吗」判断一切，荒诞感消失</td></tr>
-								<tr><td>长线养成 + 存档流程</td><td><b>平台引擎不支持</b>，只能做单次冒险</td></tr>
-								<tr><td><strong>无战力面板 + 道具当钩子 + 单次冒险</strong></td><td><strong>采用。</strong>一局 15 分钟讲完一个完整故事</td></tr>
-							</tbody>
-						</table>
-						<p>代价是"重玩价值"变低；收益是<strong>每一分钟都在演桥段，没有一分钟在刷</strong>。这是拿成长感换叙事密度。</p>
+						<div class="zm-table-scroll" tabindex="0">
+							<table class="zm-case-table">
+								<thead><tr><th>方案</th><th>为什么不选 / 选</th></tr></thead>
+								<tbody>
+									<tr><td>完整装备系统 + 商店 + 成长曲线</td><td>一有数值玩家就会去刷，而不是去看桥段，和「服务剧情」的目标正面冲突</td></tr>
+									<tr><td>战斗力 / 生命值面板</td><td>会让玩家用「打得过吗」判断一切，荒诞感消失</td></tr>
+									<tr><td>长线养成 + 存档流程</td><td><b>平台引擎不支持</b>，只能做单次冒险</td></tr>
+									<tr><td><strong>无战力面板 + 道具当钩子 + 单次冒险</strong></td><td><strong>采用。</strong>一局 15 分钟讲完一个完整故事</td></tr>
+								</tbody>
+							</table>
+						</div>
+						<p>代价是“重玩价值”变低；收益是<strong>每一分钟都在演桥段，没有一分钟在刷</strong>。这是拿成长感换叙事密度。</p>
 
 						<h3>单结局，是选择不是偷懒</h3>
 						<p>不做分支树，把资源全投在「过程中的钩子」上：每个困境有四条解法，玩家玩的是<b>怎么走</b>，不是<b>走到哪</b>。真要做分支，内容量会指数爆炸，而平台也支撑不了长线存档。</p>
 					</div>
 
-					<!-- 03 -->
-					<div class="pf-step" id="design">
-						<span class="pf-step-no">03 / 具体设计与制作</span>
+					<div class="zm-case-step" id="design">
+						<span class="zm-step-tag">03 / 具体设计与制作</span>
 						<h2>四选项对话 + 道具钩子 + 滚雪球</h2>
 
 						<h3>1. 每个困境给四条路，没有最优解</h3>
 						<p>同一件事，四种解法对应四种玩家性格。四条都能过，区别只是你想演谁：</p>
-						<table class="pf-table">
-							<thead><tr><th>选项</th><th>类型</th><th>示例</th></tr></thead>
-							<tbody>
-								<tr><td>1</td><td>说胡话（《天国拯救》亨利式）</td><td>一通忽悠，把老板绕晕</td></tr>
-								<tr><td>2</td><td>威吓（装勇者）</td><td>「我是勇者，给我武器」</td></tr>
-								<tr><td>3</td><td>编来历</td><td>「我在野生灵境里击败了守护灵，捡到了免费的大保健」</td></tr>
-								<tr><td>4</td><td>顺手（最省事）</td><td>「诶，顺手的事」</td></tr>
-							</tbody>
-						</table>
-						<p>设计要点：<b>只要有一条"明显最划算"，另外三条就等于没有。</b> 所以每条的收益必须是不同维度的——有人给你东西，有人记住你，有人以后会投票。</p>
+						<div class="zm-table-scroll" tabindex="0">
+							<table class="zm-case-table">
+								<thead><tr><th>选项</th><th>类型</th><th>示例</th></tr></thead>
+								<tbody>
+									<tr><td>1</td><td>说胡话（《天国拯救》亨利式）</td><td>一通忽悠，把老板绕晕</td></tr>
+									<tr><td>2</td><td>威吓（装勇者）</td><td>「我是勇者，给我武器」</td></tr>
+									<tr><td>3</td><td>编来历</td><td>「我在野生灵境里击败了守护灵，顺手缴获了这把祖传大宝剑」</td></tr>
+									<tr><td>4</td><td>顺手（最省事）</td><td>「诶，顺手的事」</td></tr>
+								</tbody>
+							</table>
+						</div>
+						<p>设计要点：<b>只要有一条“明显最划算”，另外三条就等于没有。</b>所以每条的收益必须是不同维度的——有人给你东西，有人记住你，有人以后会投票。</p>
 
 						<h3>2. 道具不是装备，是钩子</h3>
-						<table class="pf-table">
-							<thead><tr><th>道具</th><th>钩子</th><th>结果</th></tr></thead>
-							<tbody>
-								<tr><td>痒痒挠</td><td>挠醒挡路的大熊</td><td>它醒来很生气</td></tr>
-								<tr><td>蝴蝶结</td><td>送给生气的大熊</td><td>怒火平息</td></tr>
-								<tr><td>胶水</td><td>涂在装备上</td><td>偷东西的小猫被黏住，反而变成长期来源</td></tr>
-								<tr><td>偷窃本身</td><td>装备被随机偷走 1~2 件</td><td>制造意外与后续剧情</td></tr>
-							</tbody>
-						</table>
-						<p>胶水这条是核心思路的体现：<strong>不是"防偷"，是把损失转化成新剧情线</strong>。被黏住的小猫从敌人变成固定供给。</p>
+						<div class="zm-table-scroll" tabindex="0">
+							<table class="zm-case-table">
+								<thead><tr><th>道具</th><th>钩子</th><th>结果</th></tr></thead>
+								<tbody>
+									<tr><td>痒痒挠</td><td>挠醒挡路的大熊</td><td>它醒来很生气</td></tr>
+									<tr><td>蝴蝶结</td><td>送给生气的大熊</td><td>怒火平息</td></tr>
+									<tr><td>胶水</td><td>涂在装备上</td><td>偷东西的小猫被黏住，反而变成长期来源</td></tr>
+									<tr><td>偷窃本身</td><td>装备被随机偷走 1~2 件</td><td>制造意外与后续剧情</td></tr>
+								</tbody>
+							</table>
+						</div>
+						<p>胶水这条是核心思路的体现：<strong>不是“防偷”，是把损失转化成新剧情线</strong>。被黏住的小猫从敌人变成固定供给。</p>
 
 						<h3>3. 滚雪球：让 NPC 记住你</h3>
-						<p>某些鹅会认识你；遇到猫时会出现专属选项。这些"被记住"的状态一路累积，最后在第三届魔王选举里变成动物朋友的票——<b>险胜</b>。</p>
-						<p>这条的设计意图是：<strong>奖励不需要有实际用途，但必须能被感知到。</strong> 一只鹅记得你，本身就够了。</p>
+						<p>某些鹅会认识你；遇到猫时会出现专属选项。这些“被记住”的状态一路累积，最后在第三届魔王选举里变成动物朋友的票——<b>险胜</b>。</p>
+						<p>这条的设计意图是：<strong>奖励不需要有实际用途，但必须能被感知到。</strong>一只鹅记得你，本身就够了。</p>
 					</div>
 
-					<!-- 04 -->
-					<div class="pf-step" id="problems">
-						<span class="pf-step-no">04 / 遇到的问题与解决</span>
+					<div class="zm-case-step" id="problems">
+						<span class="zm-step-tag">04 / 遇到的问题与解决</span>
 						<h2>两个设计上的坎，一个上架的坎</h2>
 
-						<div class="pf-issue">
-							<h4>① 装备系统会把游戏变成"刷"</h4>
+						<div class="zm-issue">
+							<h4>① 装备系统会把游戏变成“刷”</h4>
 							<dl>
 								<dt>现象</dt><dd>一旦有装备与商店，玩家的注意力就从桥段转向数值：怎么攒、怎么换、怎么更强。</dd>
 								<dt>结论</dt><dd>弱化装备与商店，取消战力/生命值面板；装备只保留钩子功能。</dd>
 							</dl>
 						</div>
 
-						<div class="pf-issue">
+						<div class="zm-issue">
 							<h4>② 长线养成做不了——平台限制</h4>
 							<dl>
 								<dt>现象</dt><dd>原本想把养成循环挂到长线剧情上。</dd>
@@ -182,47 +261,47 @@
 							</dl>
 						</div>
 
-						<div class="pf-issue">
+						<div class="zm-issue">
 							<h4>③ 只换封面，数据没动</h4>
 							<dl>
-								<dt>现象</dt><dd>第一版叫《勇者也要领补贴》，启动 12 次。换了封面之后，评价仍是「还是很一般」，数据没起来。</dd>
+								<dt>现象</dt><dd>第一版叫《勇者也要领补贴》，启动 12 次。单独重做封面后，点击表现仍无起色，数据没有拉起来。</dd>
 								<dt>原因</dt><dd>小平台的曝光不取决于封面单点：名字第一眼决定要不要点，简介决定要不要进，封面决定信不信。</dd>
 								<dt>结论</dt><dd>名字、简介、封面三件一起换：<b>《王国发钱啦 · 勇者快出发》+ 新简介 + 新封面 → 518 启动</b>。</dd>
 							</dl>
 						</div>
 
-						<div class="pf-issue">
+						<div class="zm-issue">
 							<h4>④ 受众是小孩，设计得重排</h4>
 							<dl>
 								<dt>发现</dt><dd>这个平台的玩家主要是小孩。</dd>
-								<dt>结论</dt><dd>三条具体改动：题材可以荒诞但<b>不能暗黑</b>；<b>不做惩罚性难度</b>（挫败感要低）；命名和封面要直白——"王国发钱啦"这种标题，比任何文艺名字都有效。</dd>
+								<dt>结论</dt><dd>三条具体改动：题材可以荒诞但<b>不能暗黑</b>；<b>不做惩罚性难度</b>（挫败感要低）；命名和封面要直白——“王国发钱啦”这种标题，比任何文艺名字都有效。</dd>
 							</dl>
 						</div>
 					</div>
 
-					<!-- 05 -->
-					<div class="pf-step" id="iterate">
-						<span class="pf-step-no">05 / 测试与调整</span>
+					<div class="zm-case-step" id="iterate">
+						<span class="zm-step-tag">05 / 测试与调整</span>
 						<h2>数据怎么把判断纠正过来</h2>
 
-						<table class="pf-table">
-							<thead><tr><th>轮次</th><th>改了什么</th><th>启动次数</th></tr></thead>
-							<tbody>
-								<tr><td>初版</td><td>名《勇者也要领补贴》</td><td>12</td></tr>
-								<tr><td>第 2 轮</td><td>只重做封面</td><td>仍"很一般"</td></tr>
-								<tr><td>第 3 轮</td><td>换名 + 换封面 + 改简介</td><td><b>518</b></td></tr>
-							</tbody>
-						</table>
+						<div class="zm-table-scroll" tabindex="0">
+							<table class="zm-case-table">
+								<thead><tr><th>轮次</th><th>改了什么</th><th>启动次数</th></tr></thead>
+								<tbody>
+									<tr><td>初版</td><td>名《勇者也要领补贴》</td><td>12</td></tr>
+									<tr><td>第 2 轮</td><td>只重做封面</td><td>点击表现未起色</td></tr>
+									<tr><td>第 3 轮</td><td>换名 + 换封面 + 改简介</td><td><b>518</b></td></tr>
+								</tbody>
+							</table>
+						</div>
 
 						<p><b>约 43 倍。</b>但要说清楚：那一轮是三件一起换的，<b>没法把功劳归到单一项</b>。能确定的只有一件事——只换封面那一轮，数据几乎没动。</p>
-						<div class="pf-note">
+						<div class="zm-case-note">
 							<strong>诚实边界：</strong>平台只给了「启动次数」，没有留存与平均时长口径。所以这里不做「留存率提升了多少」这类推断。
 						</div>
 					</div>
 
-					<!-- 06 -->
-					<div class="pf-step" id="result">
-						<span class="pf-step-no">06 / 最终成果</span>
+					<div class="zm-case-step" id="result">
+						<span class="zm-step-tag">06 / 最终成果</span>
 						<h2>已上线，有数据</h2>
 
 						<ul>
@@ -232,75 +311,62 @@
 							<li><b>上架过程：</b>从 12 启动到 518 启动，经历三轮命名与封面返工。</li>
 						</ul>
 
-						<div class="pf-note">
-							<strong>未完成 / 待补：</strong>实机截图尚未归档；事件总量（一局多少个困境）没有统计。
+						<div class="zm-case-note">
+							<strong>记录边界与待补项：</strong>该项目构建于平台内可视化编辑器，实机对局截图与单局事件总数尚未补档；本页基于完整策划案、三轮封面/命名迭代记录与平台后台启动数据整理。
 						</div>
 					</div>
 
-					<!-- 07 -->
-					<div class="pf-step" id="retro">
-						<span class="pf-step-no">07 / 复盘与边界</span>
+					<div class="zm-case-step" id="retro">
+						<span class="zm-step-tag">07 / 复盘与边界</span>
 						<h2>这个项目教我的三件事</h2>
 						<ol>
-							<li><b>"没有数值"是设计，不是省事。</b> 取消战力面板之后，每一分钟都必须有戏，这对内容密度的要求反而更高。</li>
-							<li><b>别把平台限制包装成设计先进性。</b> 单次冒险是被引擎逼的，我把它写清楚，不吹成"聚焦"。</li>
-							<li><b>小平台的曝光是三件套问题。</b> 名字决定点不点，简介决定进不进，封面决定信不信。只改一个，基本白改。</li>
+							<li><b>“没有数值”是设计，不是省事。</b>取消战力面板之后，每一分钟都必须有戏，这对内容密度的要求反而更高。</li>
+							<li><b>别把平台限制包装成设计先进性。</b>单次冒险是被引擎逼的，我把它写清楚，不吹成“聚焦”。</li>
+							<li><b>小平台的曝光是三件套问题。</b>名字决定点不点，简介决定进不进，封面决定信不信。只改一个，基本白改。</li>
 						</ol>
 						<p><b>边界：</b>这是平台内的项目，逻辑跑在造世界编辑器上；封面为 AI 生图；单结局意味着重玩价值有限，这是主动取舍的结果。</p>
 					</div>
 
-					<!-- 贡献表 -->
-					<div class="pf-step" id="contribution">
-						<span class="pf-step-no">附 / 个人贡献与 AI 使用说明</span>
+					<div class="zm-case-step" id="contribution">
+						<span class="zm-step-tag">附 / 个人贡献与 AI 使用说明</span>
 						<h2>哪些是我做的</h2>
-						<table class="pf-table">
-							<thead><tr><th>环节</th><th>说明</th></tr></thead>
-							<tbody>
-								<tr><td>个人原创</td><td>核心设定（假勇者 / 魔王选举）、滚雪球结构、四选项对话设计、全部道具钩子（痒痒挠 / 蝴蝶结 / 胶水 / 偷窃）、弱化数值的决策、单次冒险的取舍</td></tr>
-								<tr><td>AI 辅助</td><td>剧情文本扩写、封面图生成（GPT 生图）、部分文案迭代；设计判断与验收由本人完成</td></tr>
-								<tr><td>外部资源</td><td>造世界编辑器内置场景与角色素材</td></tr>
-								<tr><td>个人处理</td><td>命名与简介的三轮迭代、封面挑选、上架与数据跟踪</td></tr>
-							</tbody>
-						</table>
+						<div class="zm-table-scroll" tabindex="0">
+							<table class="zm-case-table">
+								<thead><tr><th>环节</th><th>说明</th></tr></thead>
+								<tbody>
+									<tr><td>个人原创</td><td>核心设定（假勇者 / 魔王选举）、滚雪球结构、四选项对话设计、全部道具钩子（痒痒挠 / 蝴蝶结 / 胶水 / 偷窃）、弱化数值的决策、单次冒险的取舍</td></tr>
+									<tr><td>AI 辅助</td><td>剧情文本扩写、封面图生成（GPT 生图）、部分文案迭代；设计判断与验收由本人完成</td></tr>
+									<tr><td>外部资源</td><td>造世界编辑器内置场景与角色素材</td></tr>
+									<tr><td>个人处理</td><td>命名与简介的三轮迭代、封面挑选、上架与数据跟踪</td></tr>
+								</tbody>
+							</table>
+						</div>
 					</div>
 
-					<div class="pf-pager">
-						<a href="fish-zaoshijie.html">← 上一个：造世界 3D 版</a>
-						<a href="fish-slap-defense.html">下一个：像素版 →</a>
-					</div>
+					<nav class="zm-pager" aria-label="案例切换">
+						<a href="../projects.html#archive">← 返回项目集归档</a>
+						<a href="chuanwaishan.html">另一份早期归档：川外山上 →</a>
+					</nav>
 
-				</section>
+				</div>
+			</section>
+		</main>
 
+		<footer class="zm-footer">
+			<div class="zm-wrap">
+				<div class="zm-footer-grid">
+					<div><h3>位置</h3><p>中国 · 上海</p></div>
+					<div><h3>状态</h3><p>求职 / 实习沟通中</p></div>
+					<div><h3>邮箱</h3><p><a href="mailto:superpigma@outlook.com">superpigma@outlook.com</a></p></div>
+					<div><h3>代码仓库</h3><p><a href="https://github.com/suilian520" aria-label="访问 GitHub 主页">GitHub · @suilian520</a></p></div>
+				</div>
+				<div class="zm-copy">
+					<span>&copy; suilian520</span>
+					<span>游戏设计与制作作品集 · VER. 01 蛀梦</span>
+				</div>
 			</div>
+		</footer>
 
-			<div id="copyright">
-				<ul><li>&copy; suilian520</li><li>Design: <a href="https://html5up.net">HTML5 UP</a></li></ul>
-			</div>
-
-		</div>
-
-		<script src="../assets/js/jquery.min.js"></script>
-		<script src="../assets/js/browser.min.js"></script>
-		<script src="../assets/js/breakpoints.min.js"></script>
-		<script src="../assets/js/util.js"></script>
-		<script src="../assets/js/main.js"></script>
-		<script>
-		(function () {
-			var b = document.body;
-			function show() { if (b) b.classList.remove('is-preload'); }
-			if (document.readyState !== 'loading') { show(); }
-			else { document.addEventListener('DOMContentLoaded', show); }
-			setTimeout(show, 1200);
-			document.querySelectorAll('#nav li.has-sub > a').forEach(function (a) {
-				a.addEventListener('click', function (e) {
-					if (window.matchMedia('(hover: none)').matches) {
-						var li = a.parentElement;
-						if (!li.classList.contains('open')) { e.preventDefault(); li.classList.add('open'); }
-					}
-				});
-			});
-		})();
-		</script>
-
+		<script src="../assets/js/zhumeng.js?v=3"></script>
 	</body>
 </html>

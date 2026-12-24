@@ -1,48 +1,50 @@
 ﻿<!DOCTYPE HTML>
-<!--
-	Massively by HTML5 UP · 404 页
--->
-<html>
+<html lang="zh-CN">
 	<head>
 		<title>404 | 页面走丢了 · suilian520</title>
 		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+		<meta name="color-scheme" content="dark" />
+		<meta name="theme-color" content="#0c0910" />
 		<meta name="robots" content="noindex" />
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="stylesheet" href="/assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="/assets/css/noscript.css" /></noscript>
+		<link rel="stylesheet" href="/assets/css/zhumeng.css?v=6" />
 	</head>
-	<body class="is-preload">
+	<body class="zm-body">
 
-		<div id="wrapper" class="fade-in">
-
-			<div id="intro" style="min-height: 100vh;">
-				<h1>404</h1>
-				<p>这条鱼游走了……<br />
-				你要找的页面不存在，或者已经被扔回海里了。</p>
-				<ul class="actions">
-					<li><a href="/" class="button icon solid fa-home">回到首页</a></li>
-				</ul>
+		<header class="zm-topbar is-solid">
+			<div class="zm-nav-left">
+				<nav aria-label="主导航">
+					<ul class="zm-nav-links">
+						<li><a class="zm-nav-link" href="/index.html">首页</a></li>
+						<li><a class="zm-nav-link" href="/projects.html">项目集</a></li>
+						<li><a class="zm-nav-link" href="/skills.html">能力索引</a></li>
+					</ul>
+				</nav>
 			</div>
+			<a class="zm-brand" href="/index.html">suilian520</a>
+			<div class="zm-nav-right">
+				<a class="zm-nav-cta" href="mailto:superpigma@outlook.com">邮件联系</a>
+			</div>
+		</header>
 
-		</div>
+		<main class="zm-404">
+			<h1 class="zm-404-code">404</h1>
+			<p class="zm-lead" style="margin-bottom:0; text-align:center;">这条鱼游走了，或者这扇门还在梦里。你要找的页面不存在。</p>
+			<div class="zm-actions" style="margin-top:var(--sp-4);">
+				<a href="/index.html" class="zm-btn zm-btn--solid">回到首页</a>
+				<a href="/projects.html" class="zm-text-link">浏览项目集 →</a>
+			</div>
+		</main>
 
-		<script src="/assets/js/jquery.min.js"></script>
-		<script src="/assets/js/browser.min.js"></script>
-		<script src="/assets/js/breakpoints.min.js"></script>
-		<script src="/assets/js/util.js"></script>
-		<script src="/assets/js/main.js"></script>
-
-		<!-- 防止白屏：DOM 就绪立即显示，最迟 1.2 秒兜底 -->
-		<script>
-		(function () {
-			var b = document.body;
-			function show() { if (b) b.classList.remove('is-preload'); }
-			if (document.readyState !== 'loading') { show(); }
-			else { document.addEventListener('DOMContentLoaded', show); }
-			setTimeout(show, 1200);
-		})();
-		</script>
+		<footer class="zm-footer">
+			<div class="zm-wrap">
+				<div class="zm-copy" style="padding-top:0;">
+					<span>&copy; suilian520</span>
+					<span>游戏设计与制作作品集 · VER. 01 蛀梦</span>
+				</div>
+			</div>
+		</footer>
 
 	</body>
 </html>

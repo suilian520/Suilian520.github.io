@@ -1,187 +1,331 @@
 ﻿<!DOCTYPE HTML>
-<!--
-	suilian520 · 游戏设计与制作作品集
-	Massively by HTML5 UP
--->
-<html>
+<html lang="zh-CN">
 	<head>
-		<title>suilian520 | 游戏设计与制作作品集</title>
+		<title>suilian520 | 游戏设计与制作作品集 · VER.01 蛀梦</title>
 		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<meta name="description" content="suilian520 的游戏作品集：项目集展示做过什么、怎么做的；能力索引展示能承担哪些工作。" />
-		<meta name="theme-color" content="#212931" />
-		<link rel="canonical" href="https://suilian520.github.io/" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+		<meta name="color-scheme" content="dark" />
+		<meta name="theme-color" content="#0c0910" />
+		<meta name="description" content="suilian520 的游戏设计与制作作品集：项目集展示做过什么、怎么做的；能力索引展示能承担哪些工作。当前主题 VER.01 蛀梦。" />
+		<link rel="canonical" href="https://suilian520.pages.dev/" />
 		<meta property="og:type" content="website" />
 		<meta property="og:title" content="suilian520 | 游戏设计与制作作品集" />
-		<meta property="og:description" content="项目集：做过什么、怎么做的。能力索引：能承担哪些工作。" />
-		<meta property="og:url" content="https://suilian520.github.io/" />
-		<meta property="og:image" content="https://suilian520.github.io/images/cover-wangguo.jpg" />
+		<meta property="og:description" content="2 个核心已落地实机项目 + 1 份概念策划案（另含 2 份早期练习归档）。把创意落成能跑、能看、能玩的东西。" />
+		<meta property="og:url" content="https://suilian520.pages.dev/" />
+		<meta property="og:image" content="https://suilian520.pages.dev/images/hero-zhumeng.jpg" />
+		<meta name="twitter:card" content="summary_large_image" />
 		<link rel="icon" type="image/svg+xml" href="favicon.svg" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<link rel="stylesheet" href="assets/css/portfolio.css?v=7" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+		<link rel="stylesheet" href="assets/css/zhumeng.css?v=6" />
+		<script type="application/ld+json">
+		{
+			"@context": "https://schema.org",
+			"@type": "Person",
+			"name": "suilian520",
+			"url": "https://suilian520.pages.dev/",
+			"sameAs": ["https://github.com/suilian520"],
+			"jobTitle": "游戏设计与制作",
+			"address": { "@type": "PostalAddress", "addressLocality": "上海", "addressCountry": "CN" }
+		}
+		</script>
 	</head>
-	<body class="is-preload">
+	<body class="zm-body">
 
-		<div id="wrapper" class="fade-in">
+		<a class="zm-skip" href="#main-content">跳到主内容</a>
 
-			<div id="intro">
-				<h1>suilian520</h1>
-				<p>游戏设计与制作<br />
-				项目集看「做过什么、怎么做到的」<br />
-				能力索引看「能承担哪些工作」</p>
-				<ul class="actions">
-					<li><a href="#entry" class="button icon solid solo fa-arrow-down scrolly">进入</a></li>
-				</ul>
+		<!-- Arknights-inspired opening diagonal shutter curtain -->
+		<div class="zm-curtain" id="zm-curtain" aria-hidden="true">
+			<div class="zm-curtain-emblem">
+				<div class="zm-curtain-mark">
+					<div class="zm-curtain-ring"></div>
+					<svg viewBox="0 0 48 48" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+						<path d="M24 14v20" />
+						<path d="M24 22c-6-9-16-9-18-2 2 6 9 7 18 4" />
+						<path d="M24 22c6-9 16-9 18-2-2 6-9 7-18 4" />
+						<path d="M24 28c-5 2-9 6-8 10 4 0 7-3 8-7" />
+						<path d="M24 28c5 2 9 6 8 10-4 0-7-3-8-7" />
+						<path d="M21 12c-2-3-5-4-7-3" />
+						<path d="M27 12c2-3 5-4 7-3" />
+					</svg>
+				</div>
+				<span class="zm-curtain-label">VER. 01 · 概念企划归档</span>
+				<span class="zm-curtain-title">蛀 梦</span>
+			</div>
+		</div>
+
+		<!-- Chapter wipe transition overlay -->
+		<div class="zm-wipe" id="zm-wipe" aria-hidden="true">
+			<div class="zm-wipe-inner">
+				<span class="zm-wipe-code">作品集</span>
+				<span class="zm-wipe-name">SUILIAN520</span>
+				<span class="zm-wipe-bar"></span>
+			</div>
+		</div>
+
+		<!-- Ultra-slim floating top navigation -->
+		<header class="zm-topbar">
+			<div class="zm-nav-left">
+				<nav aria-label="主导航">
+					<ul class="zm-nav-links">
+						<li><a class="zm-nav-link is-active" href="index.html">首页</a></li>
+						<li class="zm-has-sub">
+							<a class="zm-nav-link" href="projects.html">项目集 <span class="zm-caret" aria-hidden="true">▾</span></a>
+							<ul class="zm-sub">
+								<li><a href="projects.html#shipped">核心实机项目（2）</a></li>
+								<li><a href="projects/fish-zaoshijie.html">我的鱼会打人 · 造世界版</a></li>
+								<li><a href="projects/fish-slap-defense.html">我的鱼会打人 · 像素版</a></li>
+								<li class="sep"><a href="projects.html#concepts">概念策划与预演（1）</a></li>
+								<li><a href="projects/moth-eaten-dream.html">蛀梦 · Moth-Eaten Dream</a></li>
+								<li class="sep"><a href="projects.html#archive">早期平台练习归档（2）</a></li>
+							</ul>
+						</li>
+						<li class="zm-has-sub">
+							<a class="zm-nav-link" href="skills.html">能力索引 <span class="zm-caret" aria-hidden="true">▾</span></a>
+							<ul class="zm-sub">
+								<li><a href="skills.html">全部能力</a></li>
+								<li class="sep"><a href="skills.html#s1">01 创意与玩法设计</a></li>
+								<li><a href="skills.html#s2">02 视觉与美术设计</a></li>
+								<li><a href="skills.html#s3">03 系统与内容设计</a></li>
+								<li><a href="skills.html#s4">04 技术实现与问题解决</a></li>
+							</ul>
+						</li>
+					</ul>
+				</nav>
 			</div>
 
-			<header id="header">
-				<a href="index.html" class="logo">suilian520</a>
-			</header>
+			<a class="zm-brand" href="index.html">suilian520</a>
 
-			<nav id="nav">
-				<ul class="links">
-					<li class="active"><a href="index.html">首页</a></li>
-					<li class="has-sub">
-						<a href="projects.html">项目集 ▾</a>
-						<ul class="sub">
-							<li><a href="projects.html#shipped">已落地项目（4）</a></li>
+			<div class="zm-nav-right">
+				<a class="zm-nav-cta" href="mailto:superpigma@outlook.com">邮件联系</a>
+				<a class="zm-icon-btn" href="https://github.com/suilian520" aria-label="访问 GitHub 主页">
+					<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 8.36 22.91c.58.1.79-.25.79-.56v-2.16c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.96 10.96 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.4-5.26 5.68.41.36.78 1.06.78 2.13v3.16c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
+				</a>
+				<button class="zm-icon-btn" id="zm-video-toggle" type="button" aria-pressed="false" aria-label="暂停动态背景" title="暂停动态背景">
+					<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7V5Zm6.5 0H17v14h-3.5V5Z"/></svg>
+				</button>
+				<button class="zm-icon-btn is-on" id="zm-sound-toggle" type="button" aria-pressed="true" aria-label="静音互动音效" title="点击飞蛾音效开关">
+					<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v10.55A4 4 0 1 0 14 17V7h4V3h-6Z"/></svg>
+				</button>
+				<button class="zm-menu-btn" id="zm-menu-btn" type="button" aria-expanded="false" aria-controls="zm-drawer" aria-label="打开菜单">
+					<svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+				</button>
+			</div>
+		</header>
+
+		<!-- Accessible Mobile Navigation Drawer (valid nested <li><ul>) -->
+		<div class="zm-drawer" id="zm-drawer" role="dialog" aria-modal="true" aria-label="站点导航" aria-hidden="true">
+			<div class="zm-drawer-backdrop" id="zm-drawer-backdrop"></div>
+			<aside class="zm-drawer-panel">
+				<div class="zm-drawer-head">
+					<span class="zm-brand">suilian520</span>
+					<button class="zm-icon-btn" id="zm-drawer-close" type="button" aria-label="关闭菜单">
+						<svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+					</button>
+				</div>
+				<ul class="zm-drawer-nav">
+					<li><a class="is-active" href="index.html">首页</a></li>
+					<li>
+						<a href="projects.html">项目集</a>
+						<ul class="zm-drawer-sub">
 							<li><a href="projects/fish-zaoshijie.html">我的鱼会打人 · 造世界版</a></li>
-							<li><a href="projects/imposter-hero.html">王国发钱啦</a></li>
 							<li><a href="projects/fish-slap-defense.html">我的鱼会打人 · 像素版</a></li>
-							<li><a href="projects/chuanwaishan.html">川外山上</a></li>
-							<li class="sep"><a href="projects.html#concepts">概念策划与预演（1）</a></li>
-							<li><a href="projects/moth-eaten-dream.html">蛀梦 · Moth-Eaten Dream</a></li>
+							<li><a href="projects/moth-eaten-dream.html">蛀梦 · 概念策划</a></li>
+							<li><a href="projects.html#archive">早期平台练习归档（2）</a></li>
 						</ul>
 					</li>
-					<li class="has-sub">
-						<a href="skills.html">能力索引 ▾</a>
-						<ul class="sub">
-							<li><a href="skills.html">全部能力</a></li>
-							<li class="sep"><a href="skills.html#s1">01 创意与玩法设计</a></li>
+					<li>
+						<a href="skills.html">能力索引</a>
+						<ul class="zm-drawer-sub">
+							<li><a href="skills.html#s1">01 创意与玩法设计</a></li>
 							<li><a href="skills.html#s2">02 视觉与美术设计</a></li>
 							<li><a href="skills.html#s3">03 系统与内容设计</a></li>
 							<li><a href="skills.html#s4">04 技术实现与问题解决</a></li>
 						</ul>
 					</li>
+					<li><a href="mailto:superpigma@outlook.com">邮件联系</a></li>
+					<li><a href="https://github.com/suilian520">GitHub</a></li>
 				</ul>
-				<ul class="icons">
-					<li><a href="https://github.com/suilian520" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
-					<li><a href="mailto:superpigma@outlook.com" class="icon solid fa-envelope"><span class="label">Email</span></a></li>
-				</ul>
-			</nav>
+			</aside>
+		</div>
 
-			<div id="main">
+		<!-- Full-Bleed Animated 《蛀梦》 Hero -->
+		<section class="zm-hero" id="hero" aria-label="VER.01 蛀梦 主题首屏">
+			<div class="zm-hero-stage" id="zm-hero-stage">
+				<video class="zm-hero-media" id="zm-hero-video" autoplay muted loop playsinline preload="auto" poster="images/hero-zhumeng.jpg">
+					<source src="videos/hero-zhumeng.mp4" type="video/mp4" />
+				</video>
+				<div class="zm-glow zm-glow-phone" aria-hidden="true"></div>
+				<div class="zm-glow zm-glow-candle" aria-hidden="true"></div>
+			</div>
 
-				<section class="pf-section" id="entry">
-					<span class="pf-kicker">Choose a view</span>
-					<h2 class="pf-h2">两个入口，两种看法</h2>
-					<p class="pf-lead">同一批作品，两种翻法。想深入了解看项目集；想快速判断能不能用看能力索引。</p>
+			<div class="zm-hero-scrim" aria-hidden="true"></div>
+			<div class="zm-grain" aria-hidden="true"></div>
 
-					<div class="pf-cards" style="grid-template-columns:repeat(auto-fit,minmax(20rem,1fr));">
-						<a class="pf-card-proj" href="projects.html" style="text-decoration:none;">
-							<div class="shot poster poster-dark">
-								<div class="quad">
-									<img src="images/game-shot-1v1.png" alt="我的鱼会打人 · 像素版" />
-									<img src="images/fish3d-combo.jpg" alt="我的鱼会打人 · 造世界版" />
-									<img src="images/cover-wangguo.jpg" alt="王国发钱啦 · 勇者快出发" />
-									<img src="images/cover-chuanwai.svg" alt="川外山上" />
+			<!-- Interactive luminous moths & dust canvas -->
+			<canvas class="zm-moth-canvas" id="zm-moth-canvas" aria-label="动态梦蛾互动背景"></canvas>
+
+			<!-- Minimal score badge (appears once visitor clicks a moth) -->
+			<div class="zm-score-pill" id="zm-score-pill" aria-live="polite">
+				<span>梦蛾鳞粉</span>
+				<strong id="zm-score-val">0</strong>
+				<span class="zm-combo" id="zm-combo-val"></span>
+			</div>
+
+			<!-- Left obsidian negative-space editorial block -->
+			<div class="zm-hero-ui">
+				<div class="zm-hero-copy">
+					<h1 class="zm-hero-title">蛀 梦</h1>
+					<p class="zm-hero-meta">Moth-Eaten Dream · VER. 01 概念企划归档</p>
+					<p class="zm-hero-sub">
+						<strong>suilian520</strong> 的游戏设计与制作作品集。每完成一款满意的作品，换一次主页主题；把创意落成能跑、能看、能玩的东西。
+					</p>
+					<div class="zm-hero-actions">
+						<a class="zm-hbtn zm-hbtn--primary" href="projects.html">进入项目集</a>
+						<a class="zm-hbtn" href="skills.html">查看能力索引</a>
+					</div>
+					<div class="zm-hero-links">
+						<a class="zm-hero-theme-link" href="projects/moth-eaten-dream.html">翻开当期主题《蛀梦》策划案 →</a>
+						<p class="zm-hero-hint">轻点夜空中飞向手机微光的小飞蛾</p>
+					</div>
+				</div>
+			</div>
+
+			<!-- 10-point 《蛀梦》 easter egg toast -->
+			<div class="zm-egg-toast" id="zm-egg-toast" role="status" aria-live="polite">
+				<button class="zm-egg-close" id="zm-egg-close" type="button" aria-label="关闭彩蛋提示">×</button>
+				<p>「……那，以后呢？」你点碎了 10 分梦蛾鳞粉。想看两层梦境和五结局状态机怎么收束吗？</p>
+				<a href="projects/moth-eaten-dream.html">翻开《蛀梦》策划案 →</a>
+			</div>
+		</section>
+
+		<main class="zm-main" id="main-content">
+
+			<!-- Asymmetric Editorial Dual Entry -->
+			<section class="zm-section zm-reveal" id="overview">
+				<div class="zm-wrap">
+					<h2 class="zm-h2">两个入口，两种看法</h2>
+					<p class="zm-lead">同一批作品，两种翻法。想深入了解过程看项目集；想快速判断能承担哪些工作看能力索引。</p>
+
+					<div class="zm-cards zm-cards--asymmetric">
+						<a class="zm-card" href="projects.html">
+							<div class="zm-shot">
+								<div class="zm-duo">
+									<div class="zm-duo-grid">
+										<div class="zm-duo-item">
+											<div class="zm-duo-frame"><img src="images/cover-fish3d.jpg" width="1600" height="900" loading="lazy" alt="我的鱼会打人 · 造世界 3D 版封面" /></div>
+											<span class="zm-duo-label">造世界 3D 版</span>
+										</div>
+										<div class="zm-duo-item">
+											<div class="zm-duo-frame"><img src="images/cover-fish-pixel.webp" width="2000" height="1125" loading="lazy" alt="我的鱼会打人 · 像素版封面" /></div>
+											<span class="zm-duo-label">16-bit 像素版</span>
+										</div>
+									</div>
+									<span class="zm-duo-foot">同一个命题「弹药是鱼」的两种落点</span>
 								</div>
 							</div>
-							<div class="meta">
-								<h3>项目集 · PROJECTS</h3>
-								<p class="skills-line">做过什么，怎么做到的</p>
-								<p style="font-size:.88rem;color:#586470;margin:0 0 .9rem;">4 个已落地项目 + 1 份概念策划案，点进去看完整过程：创意 → 设计 → 制作 → 困难 → 成品。</p>
-								<span class="status live">4 + 1 个项目</span>
+							<div class="zm-card-body">
+								<h3>项目集 · 做过什么，怎么做到的</h3>
+								<p class="zm-card-sub">2 个核心实机项目 + 1 份概念策划（另含 2 份早期归档）</p>
+								<p class="zm-card-desc">点进去看完整复盘：创意来源、方案取舍、数值与机制设计、真实排错记录，以及最终成品与边界。</p>
+								<div class="zm-card-foot">
+									<span class="zm-card-meta">2 个代表实机 · 1 份概念 · 2 份早期归档</span>
+									<span class="zm-card-arrow" aria-hidden="true">查看 →</span>
+								</div>
 							</div>
 						</a>
 
-						<a class="pf-card-proj" href="skills.html" style="text-decoration:none;">
-							<div class="shot poster poster-light">
-								<div class="skill-head">SKILLS</div>
-								<div class="skill-matrix">
-									<div><b>01</b><span>创意与玩法</span></div>
-									<div><b>02</b><span>视觉与美术</span></div>
-									<div><b>03</b><span>系统与内容</span></div>
-									<div><b>04</b><span>技术实现</span></div>
+						<a class="zm-card" href="skills.html">
+							<div class="zm-shot">
+								<div class="zm-poster-skills">
+									<div class="zm-skill-matrix">
+										<div><b>01</b><span>创意与玩法</span></div>
+										<div><b>02</b><span>视觉与美术</span></div>
+										<div><b>03</b><span>系统与内容</span></div>
+										<div><b>04</b><span>技术实现</span></div>
+									</div>
+									<span class="zm-poster-foot">按真实交付熟练度标注</span>
 								</div>
-								<div class="skill-foot">四块能力 · 按真实熟练度标注</div>
 							</div>
-							<div class="meta">
-								<h3>能力索引 · SKILLS</h3>
-								<p class="skills-line">能承担哪些工作</p>
-								<p style="font-size:.88rem;color:#586470;margin:0 0 .9rem;">四块能力区，每块给关键词、代表作品入口和诚实的能力边界。</p>
-								<span class="status live">4 项能力</span>
+							<div class="zm-card-body">
+								<h3>能力索引 · 能承担哪些工作</h3>
+								<p class="zm-card-sub">四块能力区 · 附代表作品与真实边界</p>
+								<p class="zm-card-desc">快速查阅能独立交付的部分、常规可用的部分，以及尚未涉足的能力边界，每项直接链接到对应实机案例。</p>
+								<div class="zm-card-foot">
+									<span class="zm-card-meta">4 项能力 · 含真实边界说明</span>
+									<span class="zm-card-arrow" aria-hidden="true">查看 →</span>
+								</div>
 							</div>
 						</a>
 					</div>
-				</section>
+				</div>
+			</section>
 
-				<section class="pf-section">
-					<span class="pf-kicker">Position</span>
-					<h2 class="pf-h2">我在什么位置</h2>
-					<p class="pf-lead">不是只提想法的人，也不是只写代码的人。我的位置在两者之间：把创意落成能跑、能看、能玩的东西。</p>
+			<!-- Position & Proof Table -->
+			<section class="zm-section zm-section--alt zm-reveal" id="position">
+				<div class="zm-wrap">
+					<h2 class="zm-h2">我在什么位置</h2>
+					<p class="zm-lead">不是只提想法的人，也不是只写代码的人。我的位置在两者之间：把创意落成能跑、能看、能玩的东西。</p>
 
-					<table class="pf-table">
-						<thead><tr><th>这条线</th><th>由哪个项目证明</th><th>最硬的数字</th></tr></thead>
+					<table class="zm-table">
+						<thead>
+							<tr><th>这条线</th><th>由哪个项目证明</th><th>最硬的数字</th></tr>
+						</thead>
 						<tbody>
-							<tr><td>系统与数值</td><td><a href="projects/fish-zaoshijie.html">我的鱼会打人 · 造世界版</a></td><td>启动 1029 次；平衡误差 65× → 3.07×</td></tr>
-							<tr><td>实现与调试</td><td><a href="projects/fish-slap-defense.html">我的鱼会打人 · 像素版</a></td><td>零依赖单文件；后处理 0.896 ms/帧</td></tr>
-							<tr><td>内容与叙事</td><td><a href="projects/imposter-hero.html">王国发钱啦</a></td><td>单结局 15 分钟；启动 12 → 518</td></tr>
-							<tr><td>平台约束下的收敛</td><td><a href="projects/chuanwaishan.html">川外山上</a></td><td>715 节点 / 29 结局 / 8 区域</td></tr>
+							<tr>
+								<td>系统与数值</td>
+								<td data-label="由哪个项目证明"><a href="projects/fish-zaoshijie.html">我的鱼会打人 · 造世界版</a></td>
+								<td data-label="最硬的数字" class="zm-metric">启动 1,029 次；平衡误差 65× → 3.07×</td>
+							</tr>
+							<tr>
+								<td>实现与调试</td>
+								<td data-label="由哪个项目证明"><a href="projects/fish-slap-defense.html">我的鱼会打人 · 像素版</a></td>
+								<td data-label="最硬的数字" class="zm-metric">零依赖单文件；后处理 0.896 ms/帧</td>
+							</tr>
+							<tr>
+								<td>叙事与状态收敛</td>
+								<td data-label="由哪个项目证明"><a href="projects/moth-eaten-dream.html">蛀梦 · Moth-Eaten Dream</a></td>
+								<td data-label="最硬的数字" class="zm-metric">2 层梦境 / 4 变量 → 5 结局（概念策划）</td>
+							</tr>
+							<tr>
+								<td>早期包装与约束练习</td>
+								<td data-label="由哪个项目证明"><a href="projects.html#archive">早期平台练习归档（2）</a></td>
+								<td data-label="最硬的数字" class="zm-metric">三件套改版启动 12 → 518；715 节点 29 结局</td>
+							</tr>
 						</tbody>
 					</table>
 
-					<div class="pf-actions" style="margin-top:2rem;">
-						<a href="mailto:superpigma@outlook.com" class="pf-btn pf-btn--solid">邮件联系</a>
-						<a href="https://github.com/suilian520" class="pf-btn">GitHub</a>
+					<div class="zm-actions">
+						<a href="mailto:superpigma@outlook.com" class="zm-btn zm-btn--solid">邮件联系</a>
+						<a href="https://github.com/suilian520" class="zm-text-link">访问 GitHub 主页 →</a>
 					</div>
-				</section>
+				</div>
+			</section>
 
+		</main>
+
+		<!-- Version Theme Strip -->
+		<div class="zm-version-bar">
+			<div class="zm-wrap">
+				<span class="zm-version-tag">VER. 01 · 蛀梦（概念企划归档）</span>
+				<span>主页主题随代表作品版本轮换 · 下一部满意作品上线后更新 VER. 02</span>
 			</div>
-
-			<footer id="footer">
-				<section class="split contact">
-					<section class="alt"><h3>位置</h3><p>中国 · 上海</p></section>
-					<section><h3>Email</h3><p><a href="mailto:superpigma@outlook.com">superpigma@outlook.com</a></p></section>
-					<section><h3>Social</h3>
-						<ul class="icons alt">
-							<li><a href="https://github.com/suilian520" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
-						</ul>
-					</section>
-				</section>
-			</footer>
-
-			<div id="copyright">
-				<ul><li>&copy; suilian520</li><li>Design: <a href="https://html5up.net">HTML5 UP</a></li></ul>
-			</div>
-
 		</div>
 
-		<script src="assets/js/jquery.min.js"></script>
-		<script src="assets/js/jquery.scrollex.min.js"></script>
-		<script src="assets/js/jquery.scrolly.min.js"></script>
-		<script src="assets/js/browser.min.js"></script>
-		<script src="assets/js/breakpoints.min.js"></script>
-		<script src="assets/js/util.js"></script>
-		<script src="assets/js/main.js"></script>
-		<script>
-		(function () {
-			var b = document.body;
-			function show() { if (b) b.classList.remove('is-preload'); }
-			if (document.readyState !== 'loading') { show(); }
-			else { document.addEventListener('DOMContentLoaded', show); }
-			setTimeout(show, 1200);
-			document.querySelectorAll('#nav li.has-sub > a').forEach(function (a) {
-				a.addEventListener('click', function (e) {
-					if (window.matchMedia('(hover: none)').matches) {
-						var li = a.parentElement;
-						if (!li.classList.contains('open')) { e.preventDefault(); li.classList.add('open'); }
-					}
-				});
-			});
-		})();
-		</script>
+		<!-- Unified Footer -->
+		<footer class="zm-footer">
+			<div class="zm-wrap">
+				<div class="zm-footer-grid">
+					<div><h3>位置</h3><p>中国 · 上海</p></div>
+					<div><h3>状态</h3><p>求职 / 实习沟通中</p></div>
+					<div><h3>邮箱</h3><p><a href="mailto:superpigma@outlook.com">superpigma@outlook.com</a></p></div>
+					<div><h3>代码仓库</h3><p><a href="https://github.com/suilian520" aria-label="访问 GitHub 主页">GitHub · @suilian520</a></p></div>
+				</div>
+				<div class="zm-copy">
+					<span>&copy; suilian520</span>
+					<span>游戏设计与制作作品集 · VER. 01 蛀梦</span>
+				</div>
+			</div>
+		</footer>
 
+		<script src="assets/js/zhumeng.js?v=3"></script>
 	</body>
 </html>

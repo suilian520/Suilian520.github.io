@@ -1,115 +1,196 @@
 ﻿<!DOCTYPE HTML>
-<!--
-	项目案例 · 川外山上（抖音「造世界」校园生活模拟）
-	Massively by HTML5 UP
--->
-<html>
+<html lang="zh-CN">
 	<head>
 		<title>川外山上 · 项目案例 | suilian520</title>
 		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<meta name="description" content="川外山上项目案例：在抖音造世界编辑器的硬性限制下做系统与内容设计——四区重合替代场景加载、八区域 715 节点、29 个结局的叙事结构。" />
-		<meta name="theme-color" content="#212931" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+		<meta name="color-scheme" content="dark" />
+		<meta name="theme-color" content="#0c0910" />
+		<meta name="description" content="川外山上项目案例：在抖音造世界编辑器的硬性限制下做系统与内容设计——八区重合替代场景加载、715 节点、29 个结局的叙事结构。" />
+		<link rel="canonical" href="https://suilian520.pages.dev/projects/chuanwaishan.html" />
+		<meta property="og:type" content="article" />
+		<meta property="og:title" content="川外山上 · 校园生活模拟 · 项目案例 | suilian520" />
+		<meta property="og:description" content="5 天 × 3 格时间约束、状态组合收敛 29 结局，无切场景接口下以 715 节点串通八区域。" />
+		<meta property="og:url" content="https://suilian520.pages.dev/projects/chuanwaishan.html" />
+		<meta property="og:image" content="https://suilian520.pages.dev/images/hero-zhumeng.jpg" />
+		<meta name="twitter:card" content="summary_large_image" />
 		<link rel="icon" type="image/svg+xml" href="../favicon.svg" />
-		<link rel="stylesheet" href="../assets/css/main.css" />
-		<link rel="stylesheet" href="../assets/css/portfolio.css?v=7" />
-		<noscript><link rel="stylesheet" href="../assets/css/noscript.css" /></noscript>
+		<link rel="stylesheet" href="../assets/css/zhumeng.css?v=6" />
 	</head>
-	<body class="is-preload">
+	<body class="zm-body">
 
-		<div id="wrapper" class="fade-in">
+		<a class="zm-skip" href="#main-content">跳到主内容</a>
 
-			<header id="header">
-				<a href="../index.html" class="logo">suilian520</a>
-			</header>
+		<div class="zm-wipe" id="zm-wipe" aria-hidden="true">
+			<div class="zm-wipe-inner">
+				<span class="zm-wipe-code">项目案例</span>
+				<span class="zm-wipe-name">川外山上</span>
+				<span class="zm-wipe-bar"></span>
+			</div>
+		</div>
 
-			<nav id="nav">
-				<ul class="links">
+		<header class="zm-topbar is-solid">
+			<div class="zm-nav-left">
+				<nav aria-label="主导航">
+					<ul class="zm-nav-links">
+						<li><a class="zm-nav-link" href="../index.html">首页</a></li>
+						<li class="zm-has-sub">
+							<a class="zm-nav-link is-active" href="../projects.html">项目集 <span class="zm-caret" aria-hidden="true">▾</span></a>
+							<ul class="zm-sub">
+								<li><a href="../projects.html#shipped">核心实机项目（2）</a></li>
+								<li><a href="fish-zaoshijie.html">我的鱼会打人 · 造世界版</a></li>
+								<li><a href="fish-slap-defense.html">我的鱼会打人 · 像素版</a></li>
+								<li class="sep"><a href="../projects.html#concepts">概念策划与预演（1）</a></li>
+								<li><a href="moth-eaten-dream.html">蛀梦 · Moth-Eaten Dream</a></li>
+								<li class="sep"><a href="../projects.html#archive">早期平台练习归档（2）</a></li>
+							</ul>
+						</li>
+						<li class="zm-has-sub">
+							<a class="zm-nav-link" href="../skills.html">能力索引 <span class="zm-caret" aria-hidden="true">▾</span></a>
+							<ul class="zm-sub">
+								<li><a href="../skills.html">全部能力</a></li>
+								<li class="sep"><a href="../skills.html#s1">01 创意与玩法设计</a></li>
+								<li><a href="../skills.html#s2">02 视觉与美术设计</a></li>
+								<li><a href="../skills.html#s3">03 系统与内容设计</a></li>
+								<li><a href="../skills.html#s4">04 技术实现与问题解决</a></li>
+							</ul>
+						</li>
+					</ul>
+				</nav>
+			</div>
+
+			<a class="zm-brand" href="../index.html">suilian520</a>
+
+			<div class="zm-nav-right">
+				<a class="zm-nav-cta" href="mailto:superpigma@outlook.com">邮件联系</a>
+				<a class="zm-icon-btn" href="https://github.com/suilian520" aria-label="访问 GitHub 主页">
+					<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 8.36 22.91c.58.1.79-.25.79-.56v-2.16c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.96 10.96 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.4-5.26 5.68.41.36.78 1.06.78 2.13v3.16c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
+				</a>
+				<button class="zm-menu-btn" id="zm-menu-btn" type="button" aria-expanded="false" aria-controls="zm-drawer" aria-label="打开菜单">
+					<svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+				</button>
+			</div>
+		</header>
+
+		<div class="zm-drawer" id="zm-drawer" role="dialog" aria-modal="true" aria-label="站点导航" aria-hidden="true">
+			<div class="zm-drawer-backdrop" id="zm-drawer-backdrop"></div>
+			<aside class="zm-drawer-panel">
+				<div class="zm-drawer-head">
+					<span class="zm-brand">suilian520</span>
+					<button class="zm-icon-btn" id="zm-drawer-close" type="button" aria-label="关闭菜单">
+						<svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+					</button>
+				</div>
+				<ul class="zm-drawer-nav">
 					<li><a href="../index.html">首页</a></li>
-					<li class="has-sub">
-						<a href="../projects.html">项目集 ▾</a>
-						<ul class="sub">
-							<li><a href="../projects.html#shipped">已落地项目（4）</a></li>
-							<li><a href="../projects/fish-zaoshijie.html">我的鱼会打人 · 造世界版</a></li>
-							<li><a href="../projects/imposter-hero.html">王国发钱啦</a></li>
-							<li><a href="../projects/fish-slap-defense.html">我的鱼会打人 · 像素版</a></li>
-							<li><a href="../projects/chuanwaishan.html">川外山上</a></li>
-							<li class="sep"><a href="../projects.html#concepts">概念策划与预演（1）</a></li>
-							<li><a href="../projects/moth-eaten-dream.html">蛀梦 · Moth-Eaten Dream</a></li>
+					<li>
+						<a href="../projects.html">项目集</a>
+						<ul class="zm-drawer-sub">
+							<li><a href="fish-zaoshijie.html">我的鱼会打人 · 造世界版</a></li>
+							<li><a href="fish-slap-defense.html">我的鱼会打人 · 像素版</a></li>
+							<li><a href="moth-eaten-dream.html">蛀梦 · 概念策划</a></li>
+							<li><a class="is-active" href="../projects.html#archive">早期平台练习归档（2）</a></li>
 						</ul>
 					</li>
-					<li class="has-sub">
-						<a href="../skills.html">能力索引 ▾</a>
-						<ul class="sub">
-							<li><a href="../skills.html">全部能力</a></li>
-							<li class="sep"><a href="../skills.html#s1">01 创意与玩法设计</a></li>
-							<li><a href="../skills.html#s2">02 视觉与美术设计</a></li>
-							<li><a href="../skills.html#s3">03 系统与内容设计</a></li>
-							<li><a href="../skills.html#s4">04 技术实现与问题解决</a></li>
-						</ul>
-					</li>
+					<li><a href="../skills.html">能力索引</a></li>
+					<li><a href="mailto:superpigma@outlook.com">邮件联系</a></li>
+					<li><a href="https://github.com/suilian520">GitHub</a></li>
 				</ul>
-				<ul class="icons">
-					<li><a href="https://github.com/suilian520" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
-					<li><a href="mailto:superpigma@outlook.com" class="icon solid fa-envelope"><span class="label">Email</span></a></li>
-				</ul>
-			</nav>
+			</aside>
+		</div>
 
-			<div id="main">
+		<section class="zm-page-head">
+			<div class="zm-wrap">
+				<nav class="zm-crumb" aria-label="面包屑导航">
+					<a href="../projects.html#archive">项目集 · 早期练习归档</a>
+					<span aria-hidden="true">/</span>
+					<span>川外山上</span>
+				</nav>
+				<div class="zm-case-head-meta">
+					<span class="zm-pill">早期平台练习归档 · 审核整改中</span>
+					<span class="zm-section-meta">内容系统策划 / 场景搭建</span>
+				</div>
+				<h1 class="zm-h1">川外山上 · 校园生活模拟</h1>
+				<p class="zm-lead" style="margin-bottom:0;">在抖音「造世界编辑器」里做的一款校园生活模拟：真实校园地标 + 校内梗，5 天 × 3 格的时间结构，29 个结局，叙事与迷你游戏 8:2。</p>
 
-				<section class="pf-section">
-
-					<span class="pf-kicker">项目案例 04 · 已完成 · 审核整改中</span>
-					<h1 class="pf-h2" style="font-size:2.3rem;">川外山上<br />校园生活模拟</h1>
-					<p class="pf-lead">在抖音「造世界编辑器」里做的一款校园生活模拟：真实校园地标 + 校内梗，5 天 × 3 格的时间结构，29 个结局，叙事与迷你游戏 8:2。</p>
-
-					<div class="pf-stats">
-						<div><strong>715</strong><span>场景节点</span></div>
-						<div><strong>77</strong><span>模型目录</span></div>
-						<div><strong>8</strong><span>可玩区域</span></div>
-						<div><strong>29</strong><span>结局</span></div>
-						<div><strong>16</strong><span>运行期 Lua 脚本</span></div>
+				<dl class="zm-tldr" aria-label="30 秒项目速览">
+					<div class="zm-tldr-item">
+						<dt>核心结论</dt>
+						<dd>在缺少场景加载接口的受限编辑器里，以「5 天 × 3 格」时间约束、状态组合收敛与八区空间重合方案，交付 29 结局校园叙事模拟。</dd>
 					</div>
+					<div class="zm-tldr-item">
+						<dt>我的职责</dt>
+						<dd>负责时间结构、事件与结局状态机设计、八区域场景搭建与动线规划、16 个运行期 Lua 交互脚本及审核整改。</dd>
+					</div>
+					<div class="zm-tldr-item">
+						<dt>最硬结果</dt>
+						<dd>715 节点串通 8 个可玩区域、29 个结局可达；已提交抖音造世界（上架名《五天毕业指南》），按审核意见逐轮整改中。</dd>
+					</div>
+				</dl>
 
-					<!-- 00 -->
-					<div class="pf-step" id="overview">
-						<span class="pf-step-no">00 / 项目概述</span>
+				<div class="zm-case-stats">
+					<div><strong>715</strong><span>场景节点</span></div>
+					<div><strong>77</strong><span>模型目录</span></div>
+					<div><strong>8</strong><span>可玩区域</span></div>
+					<div><strong>29</strong><span>结局</span></div>
+					<div><strong>16</strong><span>运行期 Lua 脚本</span></div>
+				</div>
+
+				<nav class="zm-case-toc" aria-label="章节跳转">
+					<a href="#overview">00 概述</a>
+					<a href="#origin">01 创意来源</a>
+					<a href="#goal">02 时间格约束</a>
+					<a href="#systems">03 结局收敛</a>
+					<a href="#problems">04 平台限制折中</a>
+					<a href="#iterate">05 实机排错</a>
+					<a href="#result">06 最终成果</a>
+					<a href="#retro">07 复盘与边界</a>
+					<a href="#contribution">附 个人贡献</a>
+				</nav>
+			</div>
+		</section>
+
+		<main class="zm-main" id="main-content">
+			<section class="zm-section">
+				<div class="zm-wrap zm-case-body">
+
+					<div class="zm-case-step" id="overview">
+						<span class="zm-step-tag">00 / 项目概述</span>
 						<h2>这是什么，我负责什么</h2>
 						<p>玩家在重庆川外校园里度过 5 天，每天 3 个时间格，用有限的行动次数换取不同的人物关系和结局。设计重心是<b>叙事</b>（8）而不是小游戏（2）——小游戏只是节奏调节器，不是主体。</p>
 						<p><strong>我的角色：内容与系统设计，以及场景搭建。</strong>时间结构、事件与结局的依赖关系、八个区域的布局与动线、Lua 侧交互脚本、平台限制下的技术折中，都由我完成。</p>
-						<div class="pf-quote">
-							这个项目最值钱的不是「做了 29 个结局」，而是<strong>在一个没有场景加载接口的编辑器里，硬是把八个区域串成了一条能走通的动线</strong>。
+						<div class="zm-case-quote">
+							这个项目最具挑战的不是「做了 29 个结局」，而是<strong>在一个没有场景加载接口的编辑器里，硬是把八个区域串成了一条能走通的动线</strong>。
 						</div>
 					</div>
 
-					<!-- 01 -->
-					<div class="pf-step" id="origin">
-						<span class="pf-step-no">01 / 创意来源与问题发现</span>
+					<div class="zm-case-step" id="origin">
+						<span class="zm-step-tag">01 / 创意来源与问题发现</span>
 						<h2>校园模拟类游戏普遍缺「具体」</h2>
-						<p>大多数校园题材做的是一所"虚构的学校"：教室、操场、小卖部，全是通用符号。玩过之后记不住任何地方。</p>
+						<p>大多数校园题材做的是一所“虚构的学校”：教室、操场、小卖部，全是通用符号。玩过之后记不住任何地方。</p>
 						<p>我判断真正有传播力的是<b>具体到不合理的细节</b>——哪栋楼的电梯总坏、哪个点位的公交播报、哪个摊位的阿姨认得你。所以整个项目的第一原则是：<b>地标和梗必须是真的</b>，荒诞感从真实里长出来。</p>
-						<p>问题在于：这种"具体"会带来巨大的内容量。所以第二个问题紧接着出现——<b>怎么用有限的时间格装下这么多具体？</b></p>
+						<p>问题在于：这种“具体”会带来巨大的内容量。所以第二个问题紧接着出现——<b>怎么用有限的时间格装下这么多具体？</b></p>
 					</div>
 
-					<!-- 02 -->
-					<div class="pf-step" id="goal">
-						<span class="pf-step-no">02 / 设计目标与方案选择</span>
+					<div class="zm-case-step" id="goal">
+						<span class="zm-step-tag">02 / 设计目标与方案选择</span>
 						<h2>5 天 × 3 格，是我主动加的镣铐</h2>
-						<p><strong>目标体验：</strong>每天只有三个格子，玩家必须放弃一些人和事。遗憾感来自"我没时间去"，而不是"系统不让我去"。</p>
-						<table class="pf-table">
-							<thead><tr><th>方案</th><th>为什么放弃 / 采用</th></tr></thead>
-							<tbody>
-								<tr><td>自由探索 + flag 制</td><td>玩家会乱撞，事件互相冲突、状态难收敛，29 个结局会变成 29 个 bug</td></tr>
-								<tr><td>线性剧情章节</td><td>没有选择重量，校园题材的核心乐趣被抹掉</td></tr>
-								<tr><td><strong>紧凑分区 + 时间格约束</strong></td><td><strong>采用。</strong>每个时间格只能在一个区域行动，地图分区明确，事件触发条件可穷举，结局可达性可算</td></tr>
-							</tbody>
-						</table>
+						<p><strong>目标体验：</strong>每天只有三个格子，玩家必须放弃一些人和事。遗憾感来自“我没时间去”，而不是“系统不让我去”。</p>
+						<div class="zm-table-scroll" tabindex="0">
+							<table class="zm-case-table">
+								<thead><tr><th>方案</th><th>为什么放弃 / 采用</th></tr></thead>
+								<tbody>
+									<tr><td>自由探索 + flag 制</td><td>玩家会乱撞，事件互相冲突、状态难收敛，29 个结局会变成 29 个 bug</td></tr>
+									<tr><td>线性剧情章节</td><td>没有选择重量，校园题材的核心乐趣被抹掉</td></tr>
+									<tr><td><strong>紧凑分区 + 时间格约束</strong></td><td><strong>采用。</strong>每个时间格只能在一个区域行动，地图分区明确，事件触发条件可穷举，结局可达性可算</td></tr>
+								</tbody>
+							</table>
+						</div>
 						<p>代价是玩家自由度被压窄；收益是<b>每一个结局都真的能走到</b>，而且内容量可控。这是拿自由度换可交付性。</p>
 					</div>
 
-					<!-- 03 -->
-					<div class="pf-step" id="systems">
-						<span class="pf-step-no">03 / 系统与内容设计</span>
+					<div class="zm-case-step" id="systems">
+						<span class="zm-step-tag">03 / 系统与内容设计</span>
 						<h2>事件、状态、结局怎么连起来</h2>
 
 						<h3>八个区域与动线</h3>
@@ -126,131 +207,118 @@
 						<p>29 个结局不做成一棵分叉树，而是<b>用状态组合判定</b>：少数几条主线状态 + 若干关系标记 + 关键事件是否触发，最后落到具体结局。这样内容量是乘法而不是指数。</p>
 					</div>
 
-					<!-- 04 -->
-					<div class="pf-step" id="problems">
-						<span class="pf-step-no">04 / 遇到的问题与解决</span>
+					<div class="zm-case-step" id="problems">
+						<span class="zm-step-tag">04 / 遇到的问题与解决</span>
 						<h2>平台不给你这个功能，你就换个做法</h2>
 						<p>造世界编辑器是可视化节点式工具，自由度远低于通用引擎。下面四个限制，每一个都直接改变了设计方案。</p>
 
-						<div class="pf-issue">
+						<div class="zm-issue">
 							<h4>① API 里没有「加载预制体 / 切换场景 / 卸载场景」</h4>
 							<dl>
 								<dt>问题</dt><dd>八个区域如果都摆进同一个场景，实例数爆炸、帧率崩；但平台不提供分场景加载。</dd>
-								<dt>结论</dt><dd>八个区域<b>在空间上重合并存</b>，用 <code>SetActive</code> 显隐来"假装切场景"。代价是所有区域必须同时存在于内存，因此每个区域的节点预算被严格限制——这也是为什么最终是 715 个节点，而不是三千个。</dd>
+								<dt>结论</dt><dd>八个区域<b>在空间上重合并存</b>，用 <code>SetActive</code> 显隐来“假装切场景”。代价是所有区域必须同时存在于内存，因此每个区域的节点预算被严格限制——这也是为什么最终是 715 个节点，而不是三千个。</dd>
 							</dl>
 						</div>
 
-						<div class="pf-issue">
+						<div class="zm-issue">
 							<h4>② 碰撞体只有参数，没有形状</h4>
 							<dl>
 								<dt>问题</dt><dd><code>physicsColliderData</code> 只给了参数，引擎按 mesh 自动生成凸包。结果宿舍台阶把人夹住，走不上去。</dd>
-								<dt>结论</dt><dd>不能用"精确碰撞"，只能用"覆盖式碰撞"：在台阶前额外铺一层 Ramp，用冗余几何去补贴引擎的凸包近似。</dd>
+								<dt>结论</dt><dd>不能用“精确碰撞”，只能用“覆盖式碰撞”：在台阶前额外铺一层 Ramp，用冗余几何去补贴引擎的凸包近似。</dd>
 							</dl>
 						</div>
 
-						<div class="pf-issue">
+						<div class="zm-issue">
 							<h4>③ 物理层决定能不能站</h4>
 							<dl>
-								<dt>结论</dt><dd><code>Default(0)</code> 可站立，<code>Props(6)</code> 站不住但可以被踢。所以"看起来是地面"的东西必须显式设成 Default，否则玩家会掉下去。这条写进了搭建检查清单。</dd>
+								<dt>结论</dt><dd><code>Default(0)</code> 可站立，<code>Props(6)</code> 站不住但可以被踢。所以“看起来是地面”的东西必须显式设成 Default，否则玩家会掉下去。这条写进了搭建检查清单。</dd>
 							</dl>
 						</div>
 
-						<div class="pf-issue">
+						<div class="zm-issue">
 							<h4>④ 按钮有生命周期，全局只有两个槽</h4>
 							<dl>
 								<dt>问题</dt><dd>交互按钮在 <code>OnFocus</code> 时创建，如果不在 <code>OnLostFocus</code> 里 <code>RemoveInteractorButton</code>，按钮会残留并叠在一起。另外屏幕右下只有 <code>CustomMain</code> / <code>CustomSub</code> 两个全局槽位。</dd>
-								<dt>结论</dt><dd>交互设计被迫收敛：同一时刻最多两个可交互选项。反而让"这一格我到底做什么"的抉择更清晰。</dd>
+								<dt>结论</dt><dd>交互设计被迫收敛：同一时刻最多两个可交互选项。反而让“这一格我到底做什么”的抉择更清晰。</dd>
 							</dl>
 						</div>
 					</div>
 
-					<!-- 05 -->
-					<div class="pf-step" id="iterate">
-						<span class="pf-step-no">05 / 测试与迭代</span>
-						<h2>在编辑器里"跑一遍"比写文档重要</h2>
+					<div class="zm-case-step" id="iterate">
+						<span class="zm-step-tag">05 / 测试与迭代</span>
+						<h2>在编辑器里“跑一遍”比写文档重要</h2>
 						<ul>
-							<li><b>坐标系必须核对。</b> <code>+X = 东 = 玩家朝 +Z 时的右手边</code>，<code>−X = 西 = 左手边</code>。字母广场楼序、食堂摊车、三排布局都因为把 x 轴搞反返工过。之后每次摆完先对正负再谈美观。</li>
-							<li><b>相机写入一次即生效。</b> <code>SetPitch / SetDistance / SetOffset</code> 不需要每帧写；但 <code>GetYaw / GetPitch</code> 会异常返回 nil，所有取值必须 <code>tostring</code> 兜底。</li>
-							<li><b>改配置不算数。</b> 运行期读的是 <code>package/prefab.wprefabs</code> 这个 ZIP 里的 <code>SerializePcgData.json</code>，只改外层的 <code>prefab.json</code> 而不重新打包，改动不会生效。</li>
+							<li><b>坐标系必须核对。</b><code>+X = 东 = 玩家朝 +Z 时的右手边</code>，<code>−X = 西 = 左手边</code>。字母广场楼序、食堂摊车、三排布局都因为把 x 轴搞反返工过。之后每次摆完先对正负再谈美观。</li>
+							<li><b>相机写入一次即生效。</b><code>SetPitch / SetDistance / SetOffset</code> 不需要每帧写；但 <code>GetYaw / GetPitch</code> 会异常返回 nil，所有取值必须 <code>tostring</code> 兜底。</li>
+							<li><b>改配置不算数。</b>运行期读的是 <code>package/prefab.wprefabs</code> 这个 ZIP 里的 <code>SerializePcgData.json</code>，只改外层的 <code>prefab.json</code> 而不重新打包，改动不会生效。</li>
 						</ul>
 					</div>
 
-					<!-- 06 -->
-					<div class="pf-step" id="result">
-						<span class="pf-step-no">06 / 最终成果</span>
-						<h2>上线了，有真实数据</h2>
+					<div class="zm-case-step" id="result">
+						<span class="zm-step-tag">06 / 最终成果</span>
+						<h2>已提交上架，按审核意见逐轮整改</h2>
 						<ul>
-							<li><b>已提交抖音「造世界」上架，上架名《五天毕业指南》。</b>审核状态与数据以平台作品管理页为准，本页不写未核实的数字。</li>
+							<li><b>已提交抖音「造世界」上架，上架名《五天毕业指南》。</b>当前处于审核整改阶段，审核状态与数据以平台作品管理页为准，本页不写未核实的数字。</li>
 							<li><b>多次提交、多次整改。</b>审核意见逐条处理的过程本身就是「把作品推到能交付」的证据。</li>
 							<li><b>完成度：</b>八个区域全部可进入，29 个结局可达，16 个运行期 Lua 脚本驱动交互。</li>
 							<li><b>明确缺口：</b>教学楼（关联 5 个结局）尚未建完，这是当前最大的内容缺口。</li>
 						</ul>
+						<div class="zm-case-note">
+							<strong>记录边界：</strong>实机场景截图待审核整改收尾后补档；本页重点展示受限编辑器下的时间格约束、结局状态收敛与节点预算控制。
+						</div>
 					</div>
 
-					<!-- 07 -->
-					<div class="pf-step" id="retro">
-						<span class="pf-step-no">07 / 复盘与边界</span>
-						<h2>最大的教训是"先摸平台的边界"</h2>
+					<div class="zm-case-step" id="retro">
+						<span class="zm-step-tag">07 / 复盘与边界</span>
+						<h2>最大的教训是“先摸平台的边界”</h2>
 						<ul>
-							<li>如果一开始就确认"没有场景加载接口"，我的节点预算会从一开始就按八区共享来分配，不至于中途返工。</li>
-							<li>把"内容量"当成设计变量而不是执行问题：29 个结局不是靠堆，是靠状态组合收敛出来的。</li>
+							<li>如果一开始就确认“没有场景加载接口”，我的节点预算会从一开始就按八区共享来分配，不至于中途返工。</li>
+							<li>把“内容量”当成设计变量而不是执行问题：29 个结局不是靠堆，是靠状态组合收敛出来的。</li>
 							<li>指路牌这种实体方案在节点预算下不划算，后来改成常驻地图 UI，才把预算省出来给教学楼。</li>
 						</ul>
 						<p><b>边界：</b>这是一个策划与搭建并重的项目，不含引擎代码开发；所有逻辑通过编辑器节点与 Lua 脚本实现，不能直接迁移成 Unity 工程。这一点我不含糊。</p>
 					</div>
 
-					<!-- 贡献表 -->
-					<div class="pf-step" id="contribution">
-						<span class="pf-step-no">附 / 个人贡献与 AI 使用说明</span>
+					<div class="zm-case-step" id="contribution">
+						<span class="zm-step-tag">附 / 个人贡献与 AI 使用说明</span>
 						<h2>哪些是我做的</h2>
-						<table class="pf-table">
-							<thead><tr><th>环节</th><th>说明</th></tr></thead>
-							<tbody>
-								<tr><td>个人原创</td><td>时间结构（5 天 × 3 格）、事件入口条件与状态写入规则、29 个结局的收敛方式、八区域布局与动线、平台限制下的技术折中方案</td></tr>
-								<tr><td>AI 辅助</td><td>文案与事件文本的扩写、部分脚本片段的快速迭代；结构设计由本人完成</td></tr>
-								<tr><td>外部资源</td><td>平台内置模型与材质；场景由编辑器节点搭建</td></tr>
-								<tr><td>个人处理</td><td>节点预算控制、碰撞与可站立面修正、按钮生命周期处理、审核驳回项逐条修复</td></tr>
-							</tbody>
-						</table>
+						<div class="zm-table-scroll" tabindex="0">
+							<table class="zm-case-table">
+								<thead><tr><th>环节</th><th>说明</th></tr></thead>
+								<tbody>
+									<tr><td>个人原创</td><td>时间结构（5 天 × 3 格）、事件入口条件与状态写入规则、29 个结局的收敛方式、八区域布局与动线、平台限制下的技术折中方案</td></tr>
+									<tr><td>AI 辅助</td><td>文案与事件文本的扩写、部分脚本片段的快速迭代；结构设计由本人完成</td></tr>
+									<tr><td>外部资源</td><td>平台内置模型与材质；场景由编辑器节点搭建</td></tr>
+									<tr><td>个人处理</td><td>节点预算控制、碰撞与可站立面修正、按钮生命周期处理、审核驳回项逐条修复</td></tr>
+								</tbody>
+							</table>
+						</div>
 					</div>
 
-					<div class="pf-pager">
-						<a href="fish-slap-defense.html">← 上一个：我的鱼会打人</a>
-						<a href="moth-eaten-dream.html">下一个：蛀梦 · Moth-Eaten Dream →</a>
-					</div>
+					<nav class="zm-pager" aria-label="案例切换">
+						<a href="imposter-hero.html">← 另一份早期归档：王国发钱啦</a>
+						<a href="../projects.html#archive">返回项目集归档 →</a>
+					</nav>
 
-				</section>
+				</div>
+			</section>
+		</main>
 
+		<footer class="zm-footer">
+			<div class="zm-wrap">
+				<div class="zm-footer-grid">
+					<div><h3>位置</h3><p>中国 · 上海</p></div>
+					<div><h3>状态</h3><p>求职 / 实习沟通中</p></div>
+					<div><h3>邮箱</h3><p><a href="mailto:superpigma@outlook.com">superpigma@outlook.com</a></p></div>
+					<div><h3>代码仓库</h3><p><a href="https://github.com/suilian520" aria-label="访问 GitHub 主页">GitHub · @suilian520</a></p></div>
+				</div>
+				<div class="zm-copy">
+					<span>&copy; suilian520</span>
+					<span>游戏设计与制作作品集 · VER. 01 蛀梦</span>
+				</div>
 			</div>
+		</footer>
 
-			<div id="copyright">
-				<ul><li>&copy; suilian520</li><li>Design: <a href="https://html5up.net">HTML5 UP</a></li></ul>
-			</div>
-
-		</div>
-
-		<script src="../assets/js/jquery.min.js"></script>
-		<script src="../assets/js/browser.min.js"></script>
-		<script src="../assets/js/breakpoints.min.js"></script>
-		<script src="../assets/js/util.js"></script>
-		<script src="../assets/js/main.js"></script>
-		<script>
-		(function () {
-			var b = document.body;
-			function show() { if (b) b.classList.remove('is-preload'); }
-			if (document.readyState !== 'loading') { show(); }
-			else { document.addEventListener('DOMContentLoaded', show); }
-			setTimeout(show, 1200);
-			document.querySelectorAll('#nav li.has-sub > a').forEach(function (a) {
-				a.addEventListener('click', function (e) {
-					if (window.matchMedia('(hover: none)').matches) {
-						var li = a.parentElement;
-						if (!li.classList.contains('open')) { e.preventDefault(); li.classList.add('open'); }
-					}
-				});
-			});
-		})();
-		</script>
-
+		<script src="../assets/js/zhumeng.js?v=3"></script>
 	</body>
 </html>
